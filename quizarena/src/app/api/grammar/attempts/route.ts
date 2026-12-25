@@ -102,4 +102,10 @@ export async function POST(request: Request) {
     };
   })
   .filter((row): row is NonNullable<typeof row> => row !== null);
+
+if (rows.length > 0) {
+  await supabase.from("user_question_answers").insert(rows);
+}
+
+return NextResponse.json({ saved: true, attemptId: attempt.id });
 }
