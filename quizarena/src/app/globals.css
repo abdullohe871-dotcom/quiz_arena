@@ -4,80 +4,118 @@
 
 @layer base {
   :root {
-    /* QuizArena Academic Slate, Cobalt & Signal Emerald — Light */
-    --qf-purple-primary: #1D4ED8;
-    --qf-purple-deep: #0F172A;
-    --qf-purple-dark: #1E3A8A;
-    --qf-purple-bright: #2563EB;
-    --qf-purple-gradient-mid: #2563EB;
-    --qf-purple-gradient-end: #3B82F6;
-    --qf-purple-light: #93C5FD;
-    --qf-lavender-soft: #EFF6FF;
-    --qf-lavender-tint: #DBEAFE;
+    /* QuizArena — Glacier, Carbon & Electric Iris (Light) */
+    --qf-purple-primary: #5138EE;
+    --qf-purple-deep: #0B0E14;
+    --qf-purple-dark: #3B24C7;
+    --qf-purple-bright: #5B43F5;
+    --qf-purple-gradient-mid: #5138EE;
+    --qf-purple-gradient-end: #7C68FF;
+    --qf-purple-light: #B8AEFF;
+    --qf-lavender-soft: #F2F0FE;
+    --qf-lavender-tint: #E4E0FF;
 
     --qf-emerald: #059669;
     --qf-amber: #D97706;
 
-    --qf-gradient-primary: linear-gradient(135deg, #1D4ED8, #2563EB);
-    --qf-gradient-deep: linear-gradient(135deg, #0F172A, #1E3A8A);
-    --qf-gradient-soft: linear-gradient(135deg, #EFF6FF, #DBEAFE);
+    --qf-gradient-primary: linear-gradient(135deg, #5138EE, #6C56FF);
+    --qf-gradient-deep: linear-gradient(135deg, #0B0E14, #1E2433);
+    --qf-gradient-soft: linear-gradient(135deg, #F2F0FE, #E4E0FF);
 
-    --background: 210 40% 98%;         /* #F8FAFC */
-    --foreground: 222 47% 11%;         /* #0F172A */
+    /* Brand Reference Tokens */
+    --qa-bg: #F4F5F8;
+    --qa-surface: #FFFFFF;
+    --qa-surface-2: #E8EAF0;
+    --qa-border: #DDE1E8;
+    --qa-text: #0B0E14;
+    --qa-text-secondary: #475062;
+    --qa-accent: #5138EE;
+    --qa-accent-contrast: #FFFFFF;
+    --qa-dot: rgba(11, 14, 20, 0.08);
+    --qa-glow-core: rgba(81, 56, 238, 0.14);
+    --qa-glow-mid: rgba(81, 56, 238, 0.05);
+
+    /* Tailwind / shadcn Tokens */
+    --background: 225 22% 96%;         /* #F4F5F8 */
+    --foreground: 220 29% 6%;          /* #0B0E14 */
     --card: 0 0% 100%;                 /* #FFFFFF */
-    --card-foreground: 222 47% 11%;    /* #0F172A */
+    --card-foreground: 220 29% 6%;     /* #0B0E14 */
     --popover: 0 0% 100%;
-    --popover-foreground: 222 47% 11%;
-    --primary: 224 76% 48%;            /* #1D4ED8 */
-    --primary-foreground: 0 0% 100%;
-    --secondary: 210 40% 96%;          /* #F1F5F9 */
-    --secondary-foreground: 222 47% 11%;
-    --muted: 210 40% 96%;              /* #F1F5F9 */
-    --muted-foreground: 215 16% 47%;   /* #64748B */
-    --accent: 214 100% 97%;            /* #EFF6FF */
-    --accent-foreground: 224 76% 48%;  /* #1D4ED8 */
+    --popover-foreground: 220 29% 6%;
+    --primary: 248 84% 58%;            /* #5138EE */
+    --primary-foreground: 0 0% 100%;   /* #FFFFFF */
+    --secondary: 225 22% 93%;          /* #E8EAF0 */
+    --secondary-foreground: 220 29% 6%;
+    --muted: 225 22% 93%;              /* #E8EAF0 */
+    --muted-foreground: 220 16% 33%;   /* #475062 */
+    --accent: 247 85% 96%;             /* #EEECFD */
+    --accent-foreground: 248 84% 58%;  /* #5138EE */
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
-    --border: 214 32% 91%;             /* #E2E8F0 */
-    --input: 213 27% 84%;              /* #CBD5E1 */
-    --ring: 224 76% 48%;
+    --border: 218 19% 89%;             /* #DDE1E8 */
+    --input: 218 22% 83%;              /* #CBD2DE */
+    --ring: 248 84% 58%;               /* #5138EE */
     --radius: 1rem;
 
-    --shimmer-base: rgba(241, 245, 249, 0.95);
-    --shimmer-highlight: rgba(219, 234, 254, 0.7);
+    --shimmer-base: rgba(232, 234, 240, 0.95);
+    --shimmer-highlight: rgba(228, 224, 255, 0.75);
   }
 
   .dark {
-    /* QuizArena Academic Slate, Cobalt & Signal Emerald — Dark */
+    /* QuizArena — Arena Void, Glacier & Kinetic Volt (Dark) */
+    --qf-purple-primary: #C9FF2E;
+    --qf-purple-deep: #090B10;
+    --qf-purple-dark: #1B2213;
+    --qf-purple-bright: #D4FF30;
+    --qf-purple-gradient-mid: #C4F52D;
+    --qf-purple-gradient-end: #9ED900;
+    --qf-purple-light: #E2FF80;
+    --qf-lavender-soft: rgba(201, 255, 46, 0.10);
+    --qf-lavender-tint: rgba(201, 255, 46, 0.18);
+
     --qf-emerald: #10B981;
     --qf-amber: #F59E0B;
 
-    --qf-gradient-primary: linear-gradient(135deg, #2563EB, #3B82F6);
-    --qf-gradient-deep: linear-gradient(135deg, #0B1120, #1E3A8A);
-    --qf-gradient-soft: linear-gradient(135deg, rgba(59, 130, 246, 0.16), rgba(37, 99, 235, 0.10));
+    --qf-gradient-primary: linear-gradient(135deg, #C9FF2E, #AEE600);
+    --qf-gradient-deep: linear-gradient(135deg, #090B10, #141824);
+    --qf-gradient-soft: linear-gradient(135deg, rgba(201, 255, 46, 0.14), rgba(201, 255, 46, 0.05));
 
-    --background: 222 47% 8%;          /* #0B1120 */
-    --foreground: 210 40% 98%;         /* #F8FAFC */
-    --card: 222 47% 11%;               /* #111827 */
-    --card-foreground: 210 40% 98%;
-    --popover: 217 33% 17%;            /* #1E293B */
-    --popover-foreground: 210 40% 98%;
-    --primary: 217 91% 60%;            /* #3B82F6 */
-    --primary-foreground: 0 0% 100%;
-    --secondary: 217 33% 17%;          /* #1E293B */
-    --secondary-foreground: 214 32% 91%;
-    --muted: 217 33% 17%;
-    --muted-foreground: 215 20% 65%;   /* #94A3B8 */
-    --accent: 217 33% 17%;
-    --accent-foreground: 213 94% 68%;  /* #60A5FA */
+    /* Brand Reference Tokens */
+    --qa-bg: #090B10;
+    --qa-surface: #11151E;
+    --qa-surface-2: #27292D;
+    --qa-border: #1E2433;
+    --qa-text: #F5F7FC;
+    --qa-text-secondary: #D3D5DA;
+    --qa-accent: #C9FF2E;
+    --qa-accent-contrast: #090B10;
+    --qa-dot: rgba(255, 255, 255, 0.06);
+    --qa-glow-core: rgba(201, 255, 46, 0.18); /* #252F14 blend over #090B10 */
+    --qa-glow-mid: rgba(201, 255, 46, 0.07);  /* #1B2213 blend over #090B10 */
+
+    /* Tailwind / shadcn Tokens */
+    --background: 223 28% 5%;          /* #090B10 */
+    --foreground: 223 54% 97%;         /* #F5F7FC */
+    --card: 222 27% 9%;                /* #11151E */
+    --card-foreground: 223 54% 97%;    /* #F5F7FC */
+    --popover: 225 29% 11%;            /* #141824 */
+    --popover-foreground: 223 54% 97%;
+    --primary: 75 100% 59%;            /* #C9FF2E */
+    --primary-foreground: 223 28% 5%;  /* #090B10 */
+    --secondary: 220 7% 16%;           /* #27292D */
+    --secondary-foreground: 223 54% 97%;
+    --muted: 225 29% 11%;              /* #141824 */
+    --muted-foreground: 220 15% 66%;   /* #9BA4B5 */
+    --accent: 88 28% 10%;              /* #1B2213 */
+    --accent-foreground: 75 100% 59%;  /* #C9FF2E */
     --destructive: 0 74% 58%;
     --destructive-foreground: 0 0% 100%;
-    --border: 215 28% 17%;             /* #1F2937 */
-    --input: 215 25% 27%;              /* #334155 */
-    --ring: 217 91% 60%;
+    --border: 223 26% 16%;             /* #1E2433 */
+    --input: 224 22% 20%;              /* #272D3D */
+    --ring: 75 100% 59%;               /* #C9FF2E */
 
-    --shimmer-base: rgba(30, 41, 59, 0.55);
-    --shimmer-highlight: rgba(59, 130, 246, 0.22);
+    --shimmer-base: rgba(20, 24, 36, 0.75);
+    --shimmer-highlight: rgba(201, 255, 46, 0.14);
   }
 
   * {
@@ -86,6 +124,49 @@
 
   body {
     @apply bg-background text-foreground antialiased;
+    position: relative;
+    min-height: 100vh;
+    background-color: var(--qa-bg);
+    background-image: radial-gradient(var(--qa-dot) 1px, transparent 1px);
+    background-size: 24px 24px;
+    overflow-x: hidden;
+  }
+
+  /* Soft bottom ambient lighting (responsive desktop & mobile) */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background:
+      radial-gradient(
+        ellipse 65vw 42vh at 82% 100%,
+        var(--qa-glow-core) 0%,
+        var(--qa-glow-mid) 38%,
+        transparent 74%
+      ),
+      radial-gradient(
+        ellipse 55vw 32vh at 50% 105%,
+        var(--qa-glow-mid) 0%,
+        transparent 70%
+      );
+  }
+
+  body > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  @media (max-width: 768px) {
+    body::after {
+      background: radial-gradient(
+        ellipse 95vw 38vh at 50% 102%,
+        var(--qa-glow-core) 0%,
+        var(--qa-glow-mid) 40%,
+        transparent 76%
+      );
+    }
   }
 }
 
@@ -100,10 +181,16 @@
     background-image: var(--qf-gradient-soft);
   }
   .shadow-qf {
-    box-shadow: 0 8px 24px -8px rgba(29, 78, 216, 0.30);
+    box-shadow: 0 8px 24px -8px rgba(81, 56, 238, 0.30);
+  }
+  .dark .shadow-qf {
+    box-shadow: 0 8px 28px -8px rgba(201, 255, 46, 0.28);
   }
   .shadow-qf-card {
-    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 4px 16px -8px rgba(15, 23, 42, 0.08);
+    box-shadow: 0 1px 3px rgba(11, 14, 20, 0.06), 0 4px 16px -8px rgba(11, 14, 20, 0.08);
+  }
+  .dark .shadow-qf-card {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45), 0 8px 28px -12px rgba(201, 255, 46, 0.08);
   }
 }
 
@@ -166,7 +253,6 @@
     animation: none;
   }
 }
-
 
 /* ---------- 3D Flashcard Flip Animation ---------- */
 .qf-perspective {
@@ -238,7 +324,6 @@
     animation: none;
   }
 }
-
 
 /* =====================================================================
    QuizArena Test Customization — 15 Pure CSS Animation Effects
@@ -320,26 +405,3 @@
 .qf-anim-rotate-in { animation: qfAnimRotateIn 380ms cubic-bezier(0.16, 1, 0.3, 1) both; }
 .qf-anim-elastic-entrance { animation: qfAnimElasticEntrance 520ms ease-out both; }
 .qf-anim-gradient-reveal { animation: qfAnimGradientReveal 460ms cubic-bezier(0.16, 1, 0.3, 1) both; }
-.qf-anim-floating-elements { animation: qfAnimFloatingElements 500ms ease-in-out both; }
-.qf-anim-smooth-morph { animation: qfAnimSmoothMorph 420ms cubic-bezier(0.16, 1, 0.3, 1) both; }
-.qf-anim-minimal-motion { animation: qfAnimMinimalMotion 180ms ease-out both; }
-
-@media (prefers-reduced-motion: reduce) {
-  .qf-anim-fade-in,
-  .qf-anim-slide-up,
-  .qf-anim-slide-left,
-  .qf-anim-slide-right,
-  .qf-anim-zoom-in,
-  .qf-anim-smooth-scale,
-  .qf-anim-flip-card,
-  .qf-anim-soft-bounce,
-  .qf-anim-blur-reveal,
-  .qf-anim-rotate-in,
-  .qf-anim-elastic-entrance,
-  .qf-anim-gradient-reveal,
-  .qf-anim-floating-elements,
-  .qf-anim-smooth-morph,
-  .qf-anim-minimal-motion {
-    animation: none !important;
-  }
-}
