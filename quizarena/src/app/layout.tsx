@@ -4,6 +4,7 @@ import { siteConfig } from "@/config/site";
 import { getServerLocale } from "@/lib/i18n/server";
 import { I18nProvider } from "@/lib/i18n/client";
 import { ThemeProvider } from "@/components/theme/theme-provider";
+// @ts-ignore - Next.js handles global CSS side-effect imports.
 import "./globals.css";
 
 const inter = Inter({
