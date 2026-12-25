@@ -1,0 +1,902 @@
+[
+  {
+    "word": "every morning",
+    "translation_uz": "har kuni ertalab",
+    "definition_en": "happening each day after waking",
+    "example_en": "We often use 'every morning' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «every morning» (har kuni ertalab) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 1
+  },
+  {
+    "word": "every evening",
+    "translation_uz": "har kuni kechqurun",
+    "definition_en": "happening each day around sunset",
+    "example_en": "We often use 'every evening' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «every evening» (har kuni kechqurun) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 2
+  },
+  {
+    "word": "every night",
+    "translation_uz": "har kecha",
+    "definition_en": "happening during every nighttime",
+    "example_en": "We often use 'every night' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «every night» (har kecha) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 3
+  },
+  {
+    "word": "every weekend",
+    "translation_uz": "har dam olish kuni",
+    "definition_en": "happening every Saturday and Sunday",
+    "example_en": "We often use 'every weekend' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «every weekend» (har dam olish kuni) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 4
+  },
+  {
+    "word": "every month",
+    "translation_uz": "har oy",
+    "definition_en": "happening once each calendar month",
+    "example_en": "We often use 'every month' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «every month» (har oy) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 5
+  },
+  {
+    "word": "every year",
+    "translation_uz": "har yili",
+    "definition_en": "happening once each twelve months",
+    "example_en": "We often use 'every year' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «every year» (har yili) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 6
+  },
+  {
+    "word": "this morning",
+    "translation_uz": "bugun ertalab",
+    "definition_en": "earlier during today's morning hours",
+    "example_en": "We often use 'this morning' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «this morning» (bugun ertalab) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 7
+  },
+  {
+    "word": "this afternoon",
+    "translation_uz": "bugun tushdan keyin",
+    "definition_en": "during the middle hours of today",
+    "example_en": "We often use 'this afternoon' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «this afternoon» (bugun tushdan keyin) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 8
+  },
+  {
+    "word": "this evening",
+    "translation_uz": "bugun kechqurun",
+    "definition_en": "later today as daylight fades",
+    "example_en": "We often use 'this evening' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «this evening» (bugun kechqurun) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 9
+  },
+  {
+    "word": "yesterday morning",
+    "translation_uz": "kecha ertalab",
+    "definition_en": "in the morning one day ago",
+    "example_en": "We often use 'yesterday morning' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «yesterday morning» (kecha ertalab) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 10
+  },
+  {
+    "word": "yesterday evening",
+    "translation_uz": "kecha kechqurun",
+    "definition_en": "in the evening one day ago",
+    "example_en": "We often use 'yesterday evening' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «yesterday evening» (kecha kechqurun) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 11
+  },
+  {
+    "word": "tomorrow morning",
+    "translation_uz": "ertaga ertalab",
+    "definition_en": "in the morning one day from now",
+    "example_en": "We often use 'tomorrow morning' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «tomorrow morning» (ertaga ertalab) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 12
+  },
+  {
+    "word": "tomorrow night",
+    "translation_uz": "ertaga kechasi",
+    "definition_en": "during the night one day ahead",
+    "example_en": "We often use 'tomorrow night' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «tomorrow night» (ertaga kechasi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 13
+  },
+  {
+    "word": "next week",
+    "translation_uz": "kelasi hafta",
+    "definition_en": "in the seven days after this week",
+    "example_en": "We often use 'next week' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «next week» (kelasi hafta) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 14
+  },
+  {
+    "word": "next month",
+    "translation_uz": "kelasi oy",
+    "definition_en": "in the calendar month after this one",
+    "example_en": "We often use 'next month' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «next month» (kelasi oy) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 15
+  },
+  {
+    "word": "next year",
+    "translation_uz": "kelasi yil",
+    "definition_en": "in the year following this year",
+    "example_en": "We often use 'next year' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «next year» (kelasi yil) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 16
+  },
+  {
+    "word": "last week",
+    "translation_uz": "o'tgan hafta",
+    "definition_en": "during the seven days before this week",
+    "example_en": "We often use 'last week' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «last week» (o'tgan hafta) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 17
+  },
+  {
+    "word": "last month",
+    "translation_uz": "o'tgan oy",
+    "definition_en": "during the month before this one",
+    "example_en": "We often use 'last month' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «last month» (o'tgan oy) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 18
+  },
+  {
+    "word": "last year",
+    "translation_uz": "o'tgan yil",
+    "definition_en": "during the twelve months before now",
+    "example_en": "We often use 'last year' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «last year» (o'tgan yil) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 19
+  },
+  {
+    "word": "the day before",
+    "translation_uz": "bir kun oldin",
+    "definition_en": "one calendar day earlier than a date",
+    "example_en": "We often use 'the day before' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «the day before» (bir kun oldin) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 20
+  },
+  {
+    "word": "the day after",
+    "translation_uz": "bir kun keyin",
+    "definition_en": "one calendar day later than a date",
+    "example_en": "We often use 'the day after' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «the day after» (bir kun keyin) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 21
+  },
+  {
+    "word": "two days ago",
+    "translation_uz": "ikki kun oldin",
+    "definition_en": "forty-eight hours in the past",
+    "example_en": "We often use 'two days ago' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «two days ago» (ikki kun oldin) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 22
+  },
+  {
+    "word": "in two weeks",
+    "translation_uz": "ikki haftadan keyin",
+    "definition_en": "fourteen days from the present moment",
+    "example_en": "We often use 'in two weeks' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «in two weeks» (ikki haftadan keyin) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 23
+  },
+  {
+    "word": "once a week",
+    "translation_uz": "haftada bir marta",
+    "definition_en": "one single time every seven days",
+    "example_en": "We often use 'once a week' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «once a week» (haftada bir marta) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 24
+  },
+  {
+    "word": "twice a week",
+    "translation_uz": "haftada ikki marta",
+    "definition_en": "two separate times each week",
+    "example_en": "We often use 'twice a week' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «twice a week» (haftada ikki marta) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 25
+  },
+  {
+    "word": "three times a day",
+    "translation_uz": "kuniga uch marta",
+    "definition_en": "morning, noon, and evening daily",
+    "example_en": "We often use 'three times a day' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «three times a day» (kuniga uch marta) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 26
+  },
+  {
+    "word": "once a month",
+    "translation_uz": "oyda bir marta",
+    "definition_en": "one single time each month",
+    "example_en": "We often use 'once a month' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «once a month» (oyda bir marta) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 27
+  },
+  {
+    "word": "once a year",
+    "translation_uz": "yilda bir marta",
+    "definition_en": "happening annually one time",
+    "example_en": "We often use 'once a year' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «once a year» (yilda bir marta) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 28
+  },
+  {
+    "word": "all day long",
+    "translation_uz": "kun bo'yi",
+    "definition_en": "from morning until late evening",
+    "example_en": "We often use 'all day long' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «all day long» (kun bo'yi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 29
+  },
+  {
+    "word": "all night long",
+    "translation_uz": "tun bo'yi",
+    "definition_en": "continuously until sunrise arrives",
+    "example_en": "We often use 'all night long' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «all night long» (tun bo'yi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 30
+  },
+  {
+    "word": "right now",
+    "translation_uz": "hozirgina",
+    "definition_en": "at this exact present second",
+    "example_en": "We often use 'right now' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «right now» (hozirgina) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 31
+  },
+  {
+    "word": "just now",
+    "translation_uz": "yaqinda",
+    "definition_en": "only a few moments ago",
+    "example_en": "We often use 'just now' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «just now» (yaqinda) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 32
+  },
+  {
+    "word": "very soon",
+    "translation_uz": "juda tez orada",
+    "definition_en": "in a very short time from now",
+    "example_en": "We often use 'very soon' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «very soon» (juda tez orada) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 33
+  },
+  {
+    "word": "as soon as",
+    "translation_uz": "bilanoq",
+    "definition_en": "immediately when another event happens",
+    "example_en": "We often use 'as soon as' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «as soon as» (bilanoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 34
+  },
+  {
+    "word": "in a minute",
+    "translation_uz": "bir daqiqada",
+    "definition_en": "after a very brief short pause",
+    "example_en": "We often use 'in a minute' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «in a minute» (bir daqiqada) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 35
+  },
+  {
+    "word": "in an hour",
+    "translation_uz": "bir soatdan keyin",
+    "definition_en": "sixty minutes from the present time",
+    "example_en": "We often use 'in an hour' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «in an hour» (bir soatdan keyin) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 36
+  },
+  {
+    "word": "half an hour",
+    "translation_uz": "yarim soat",
+    "definition_en": "a period of thirty minutes",
+    "example_en": "We often use 'half an hour' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «half an hour» (yarim soat) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 37
+  },
+  {
+    "word": "quarter past",
+    "translation_uz": "o'n besh daqiqa o'tgan",
+    "definition_en": "fifteen minutes after the full hour",
+    "example_en": "We often use 'quarter past' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «quarter past» (o'n besh daqiqa o'tgan) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 38
+  },
+  {
+    "word": "quarter to",
+    "translation_uz": "o'n besh daqiqa qolgan",
+    "definition_en": "fifteen minutes before the next hour",
+    "example_en": "We often use 'quarter to' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «quarter to» (o'n besh daqiqa qolgan) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 39
+  },
+  {
+    "word": "half past",
+    "translation_uz": "yarim",
+    "definition_en": "thirty minutes after a full hour",
+    "example_en": "We often use 'half past' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «half past» (yarim) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 40
+  },
+  {
+    "word": "on time",
+    "translation_uz": "o'z vaqtida",
+    "definition_en": "arriving at the exact scheduled minute",
+    "example_en": "We often use 'on time' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «on time» (o'z vaqtida) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 41
+  },
+  {
+    "word": "in time",
+    "translation_uz": "vaqtida ulgurib",
+    "definition_en": "early enough to catch something",
+    "example_en": "We often use 'in time' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «in time» (vaqtida ulgurib) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 42
+  },
+  {
+    "word": "ahead of time",
+    "translation_uz": "oldindan",
+    "definition_en": "completed earlier than the deadline",
+    "example_en": "We often use 'ahead of time' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «ahead of time» (oldindan) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 43
+  },
+  {
+    "word": "at noon",
+    "translation_uz": "peshin paytida",
+    "definition_en": "at twelve o'clock in the daytime",
+    "example_en": "We often use 'at noon' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «at noon» (peshin paytida) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 44
+  },
+  {
+    "word": "at midnight",
+    "translation_uz": "yarim tunda",
+    "definition_en": "at twelve o'clock in the night",
+    "example_en": "We often use 'at midnight' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «at midnight» (yarim tunda) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 45
+  },
+  {
+    "word": "at sunrise",
+    "translation_uz": "quyosh chiqqanda",
+    "definition_en": "when the sun first appears",
+    "example_en": "We often use 'at sunrise' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «at sunrise» (quyosh chiqqanda) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 46
+  },
+  {
+    "word": "at sunset",
+    "translation_uz": "quyosh botganda",
+    "definition_en": "when the sun drops below the horizon",
+    "example_en": "We often use 'at sunset' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «at sunset» (quyosh botganda) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 47
+  },
+  {
+    "word": "at dawn",
+    "translation_uz": "tongda",
+    "definition_en": "at the very first light of morning",
+    "example_en": "We often use 'at dawn' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «at dawn» (tongda) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 48
+  },
+  {
+    "word": "at dusk",
+    "translation_uz": "shomda",
+    "definition_en": "at the dim light after sunset",
+    "example_en": "We often use 'at dusk' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «at dusk» (shomda) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 49
+  },
+  {
+    "word": "on weekdays",
+    "translation_uz": "ish kunlarida",
+    "definition_en": "from Monday through Friday only",
+    "example_en": "We often use 'on weekdays' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «on weekdays» (ish kunlarida) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 50
+  },
+  {
+    "word": "on weekends",
+    "translation_uz": "dam olish kunlarida",
+    "definition_en": "on Saturday and Sunday specifically",
+    "example_en": "We often use 'on weekends' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «on weekends» (dam olish kunlarida) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 51
+  },
+  {
+    "word": "day off",
+    "translation_uz": "dam olish kuni",
+    "definition_en": "a weekday free from work duties",
+    "example_en": "We often use 'day off' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «day off» (dam olish kuni) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 52
+  },
+  {
+    "word": "public holiday",
+    "translation_uz": "rasmiy bayram",
+    "definition_en": "an official national non-working day",
+    "example_en": "We often use 'public holiday' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «public holiday» (rasmiy bayram) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 53
+  },
+  {
+    "word": "leap year",
+    "translation_uz": "kabisa yili",
+    "definition_en": "a year with 366 calendar days",
+    "example_en": "We often use 'leap year' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «leap year» (kabisa yili) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 54
+  },
+  {
+    "word": "decade",
+    "translation_uz": "o'n yillik",
+    "definition_en": "a period of exactly ten years",
+    "example_en": "We often use 'decade' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «decade» (o'n yillik) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 55
+  },
+  {
+    "word": "century",
+    "translation_uz": "asr",
+    "definition_en": "a period of one hundred years",
+    "example_en": "We often use 'century' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «century» (asr) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 56
+  },
+  {
+    "word": "millennium",
+    "translation_uz": "ming yillik",
+    "definition_en": "a period of one thousand years",
+    "example_en": "We often use 'millennium' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «millennium» (ming yillik) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 57
+  },
+  {
+    "word": "fortnight",
+    "translation_uz": "ikki hafta",
+    "definition_en": "a period of exactly fourteen days",
+    "example_en": "We often use 'fortnight' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «fortnight» (ikki hafta) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 58
+  },
+  {
+    "word": "midnight hour",
+    "translation_uz": "tungi soat",
+    "definition_en": "the quiet hour around twelve at night",
+    "example_en": "We often use 'midnight hour' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «midnight hour» (tungi soat) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 59
+  },
+  {
+    "word": "morning rush",
+    "translation_uz": "ertalabki shoshilish",
+    "definition_en": "busy morning travel before work starts",
+    "example_en": "We often use 'morning rush' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «morning rush» (ertalabki shoshilish) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 60
+  },
+  {
+    "word": "lunch break",
+    "translation_uz": "tushlik tanaffusi",
+    "definition_en": "short midday rest for eating a meal",
+    "example_en": "We often use 'lunch break' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «lunch break» (tushlik tanaffusi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 61
+  },
+  {
+    "word": "daytime",
+    "translation_uz": "kunduzi",
+    "definition_en": "the bright hours between sunrise and dusk",
+    "example_en": "We often use 'daytime' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «daytime» (kunduzi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 62
+  },
+  {
+    "word": "nighttime",
+    "translation_uz": "kechasi",
+    "definition_en": "the dark hours between sunset and dawn",
+    "example_en": "We often use 'nighttime' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «nighttime» (kechasi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 63
+  },
+  {
+    "word": "from now on",
+    "translation_uz": "bundan buyon",
+    "definition_en": "starting today and continuing forward",
+    "example_en": "We often use 'from now on' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «from now on» (bundan buyon) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 64
+  },
+  {
+    "word": "so far",
+    "translation_uz": "hozirgacha",
+    "definition_en": "up until this exact point in time",
+    "example_en": "We often use 'so far' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «so far» (hozirgacha) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 65
+  },
+  {
+    "word": "by then",
+    "translation_uz": "o'sha paytgacha",
+    "definition_en": "no later than that future moment",
+    "example_en": "We often use 'by then' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «by then» (o'sha paytgacha) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 66
+  },
+  {
+    "word": "at last",
+    "translation_uz": "nihoyat",
+    "definition_en": "after a long wait or delay",
+    "example_en": "We often use 'at last' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «at last» (nihoyat) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 67
+  },
+  {
+    "word": "at first",
+    "translation_uz": "dastlab",
+    "definition_en": "at the very beginning of events",
+    "example_en": "We often use 'at first' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «at first» (dastlab) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 68
+  },
+  {
+    "word": "in the meantime",
+    "translation_uz": "shu orada",
+    "definition_en": "while waiting for something else",
+    "example_en": "We often use 'in the meantime' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «in the meantime» (shu orada) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 69
+  },
+  {
+    "word": "every now and then",
+    "translation_uz": "vaqti-vaqti bilan",
+    "definition_en": "occasionally from time to time",
+    "example_en": "We often use 'every now and then' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «every now and then» (vaqti-vaqti bilan) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 70
+  },
+  {
+    "word": "time after time",
+    "translation_uz": "qayta-qayta",
+    "definition_en": "happening repeatedly many times",
+    "example_en": "We often use 'time after time' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «time after time» (qayta-qayta) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 71
+  },
+  {
+    "word": "day by day",
+    "translation_uz": "kundan-kunga",
+    "definition_en": "changing slowly each passing day",
+    "example_en": "We often use 'day by day' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «day by day» (kundan-kunga) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 72
+  },
+  {
+    "word": "step by step",
+    "translation_uz": "bosqichma-bosqich",
+    "definition_en": "progressing carefully one stage at a time",
+    "example_en": "We often use 'step by step' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «step by step» (bosqichma-bosqich) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 73
+  },
+  {
+    "word": "all the time",
+    "translation_uz": "doim",
+    "definition_en": "continuously without long pauses",
+    "example_en": "We often use 'all the time' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «all the time» (doim) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 74
+  },
+  {
+    "word": "most of the time",
+    "translation_uz": "ko'p hollarda",
+    "definition_en": "during the majority of occasions",
+    "example_en": "We often use 'most of the time' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «most of the time» (ko'p hollarda) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 75
+  },
+  {
+    "word": "hardly ever",
+    "translation_uz": "deyarli hech qachon",
+    "definition_en": "almost never happening at all",
+    "example_en": "We often use 'hardly ever' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «hardly ever» (deyarli hech qachon) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 76
+  },
+  {
+    "word": "rarely",
+    "translation_uz": "kamdan-kam",
+    "definition_en": "not happening very often",
+    "example_en": "We often use 'rarely' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «rarely» (kamdan-kam) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 77
+  },
+  {
+    "word": "frequently",
+    "translation_uz": "tez-tez",
+    "definition_en": "happening many times closely together",
+    "example_en": "We often use 'frequently' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «frequently» (tez-tez) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 78
+  },
+  {
+    "word": "occasionally",
+    "translation_uz": "ba'zan",
+    "definition_en": "happening sometimes on rare days",
+    "example_en": "We often use 'occasionally' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «occasionally» (ba'zan) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 79
+  },
+  {
+    "word": "constantly",
+    "translation_uz": "tinimsiz",
+    "definition_en": "continuing all the time without pause",
+    "example_en": "We often use 'constantly' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «constantly» (tinimsiz) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 80
+  },
+  {
+    "word": "gradually",
+    "translation_uz": "asta-sekin",
+    "definition_en": "happening slowly over a long period",
+    "example_en": "We often use 'gradually' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «gradually» (asta-sekin) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 81
+  },
+  {
+    "word": "suddenly",
+    "translation_uz": "to'satdan",
+    "definition_en": "happening quickly with no warning",
+    "example_en": "We often use 'suddenly' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «suddenly» (to'satdan) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 82
+  },
+  {
+    "word": "eventually",
+    "translation_uz": "oxir-oqibat",
+    "definition_en": "happening finally after a long wait",
+    "example_en": "We often use 'eventually' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «eventually» (oxir-oqibat) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 83
+  },
+  {
+    "word": "meanwhile",
+    "translation_uz": "bu orada",
+    "definition_en": "at the exact same moment elsewhere",
+    "example_en": "We often use 'meanwhile' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «meanwhile» (bu orada) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 84
+  },
+  {
+    "word": "nowadays",
+    "translation_uz": "hozirgi kunda",
+    "definition_en": "in the present modern time period",
+    "example_en": "We often use 'nowadays' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «nowadays» (hozirgi kunda) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 85
+  },
+  {
+    "word": "recently",
+    "translation_uz": "yaqinda",
+    "definition_en": "during the past few days or weeks",
+    "example_en": "We often use 'recently' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «recently» (yaqinda) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 86
+  },
+  {
+    "word": "lately",
+    "translation_uz": "oxirgi paytlarda",
+    "definition_en": "in the short period just before now",
+    "example_en": "We often use 'lately' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «lately» (oxirgi paytlarda) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 87
+  },
+  {
+    "word": "earlier",
+    "translation_uz": "avvalroq",
+    "definition_en": "at a time before the present moment",
+    "example_en": "We often use 'earlier' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «earlier» (avvalroq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 88
+  },
+  {
+    "word": "shortly",
+    "translation_uz": "tez orada",
+    "definition_en": "in only a few minutes from now",
+    "example_en": "We often use 'shortly' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «shortly» (tez orada) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 89
+  },
+  {
+    "word": "someday",
+    "translation_uz": "bir kun kelib",
+    "definition_en": "at an unknown time in the future",
+    "example_en": "We often use 'someday' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «someday» (bir kun kelib) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 90
+  },
+  {
+    "word": "forever",
+    "translation_uz": "abadiy",
+    "definition_en": "lasting for all future time without end",
+    "example_en": "We often use 'forever' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «forever» (abadiy) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 91
+  },
+  {
+    "word": "temporarily",
+    "translation_uz": "vaqtincha",
+    "definition_en": "lasting only for a short limited time",
+    "example_en": "We often use 'temporarily' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «temporarily» (vaqtincha) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 92
+  },
+  {
+    "word": "permanently",
+    "translation_uz": "doimiy ravishda",
+    "definition_en": "lasting forever with no planned change",
+    "example_en": "We often use 'permanently' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «permanently» (doimiy ravishda) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 93
+  },
+  {
+    "word": "daily routine",
+    "translation_uz": "kunlik tartib",
+    "definition_en": "regular tasks done every single day",
+    "example_en": "We often use 'daily routine' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «daily routine» (kunlik tartib) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 94
+  },
+  {
+    "word": "annual event",
+    "translation_uz": "yillik tadbir",
+    "definition_en": "a celebration held once each year",
+    "example_en": "We often use 'annual event' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «annual event» (yillik tadbir) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 95
+  },
+  {
+    "word": "monthly bill",
+    "translation_uz": "oylik to'lov",
+    "definition_en": "a regular payment due every month",
+    "example_en": "We often use 'monthly bill' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «monthly bill» (oylik to'lov) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 96
+  },
+  {
+    "word": "weekly meeting",
+    "translation_uz": "haftalik uchrashuv",
+    "definition_en": "a team talk held every seven days",
+    "example_en": "We often use 'weekly meeting' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «weekly meeting» (haftalik uchrashuv) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 97
+  },
+  {
+    "word": "exact time",
+    "translation_uz": "aniq vaqt",
+    "definition_en": "the precise hour and minute shown",
+    "example_en": "We often use 'exact time' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «exact time» (aniq vaqt) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 98
+  },
+  {
+    "word": "due date",
+    "translation_uz": "muddat",
+    "definition_en": "the final day to finish or pay",
+    "example_en": "We often use 'due date' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «due date» (muddat) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 99
+  },
+  {
+    "word": "time zone",
+    "translation_uz": "vaqt mintaqasi",
+    "definition_en": "a region sharing one official clock time",
+    "example_en": "We often use 'time zone' when talking about time, calendar & frequency.",
+    "example_uz": "Vaqt, taqvim va tezlik iboralari haqida gapirganda «time zone» (vaqt mintaqasi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 100
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "word": "neural network",
+    "translation_uz": "neyron tarmoq",
+    "definition_en": "layered model mimicking brain connections",
+    "example_en": "In discussions about software, ai & cybersecurity, 'neural network' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «neural network» (neyron tarmoq) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 1
+  },
+  {
+    "word": "machine learning",
+    "translation_uz": "mashinaviy o'rganish",
+    "definition_en": "software improving accuracy from training data",
+    "example_en": "In discussions about software, ai & cybersecurity, 'machine learning' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «machine learning» (mashinaviy o'rganish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 2
+  },
+  {
+    "word": "deep learning",
+    "translation_uz": "chuqur o'rganish",
+    "definition_en": "complex multi-layer neural network training",
+    "example_en": "In discussions about software, ai & cybersecurity, 'deep learning' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «deep learning» (chuqur o'rganish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 3
+  },
+  {
+    "word": "natural language",
+    "translation_uz": "tabiiy til",
+    "definition_en": "human speech processed by computer models",
+    "example_en": "In discussions about software, ai & cybersecurity, 'natural language' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «natural language» (tabiiy til) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 4
+  },
+  {
+    "word": "large language model",
+    "translation_uz": "katta til modeli",
+    "definition_en": "AI system trained on vast text",
+    "example_en": "In discussions about software, ai & cybersecurity, 'large language model' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «large language model» (katta til modeli) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 5
+  },
+  {
+    "word": "prompt engineering",
+    "translation_uz": "prompt muhandisligi",
+    "definition_en": "crafting clear instructions guiding AI outputs",
+    "example_en": "In discussions about software, ai & cybersecurity, 'prompt engineering' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «prompt engineering» (prompt muhandisligi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 6
+  },
+  {
+    "word": "token limit",
+    "translation_uz": "token chegarasi",
+    "definition_en": "maximum text length processed at once",
+    "example_en": "In discussions about software, ai & cybersecurity, 'token limit' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «token limit» (token chegarasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 7
+  },
+  {
+    "word": "fine-tuning",
+    "translation_uz": "nozik sozlash",
+    "definition_en": "adapting base models for specific tasks",
+    "example_en": "In discussions about software, ai & cybersecurity, 'fine-tuning' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «fine-tuning» (nozik sozlash) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 8
+  },
+  {
+    "word": "training dataset",
+    "translation_uz": "o'quv ma'lumotlar to'plami",
+    "definition_en": "labeled examples teaching an AI model",
+    "example_en": "In discussions about software, ai & cybersecurity, 'training dataset' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «training dataset» (o'quv ma'lumotlar to'plami) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 9
+  },
+  {
+    "word": "model bias",
+    "translation_uz": "model og'ishi",
+    "definition_en": "unfair output skew from imbalanced data",
+    "example_en": "In discussions about software, ai & cybersecurity, 'model bias' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «model bias» (model og'ishi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 10
+  },
+  {
+    "word": "vector database",
+    "translation_uz": "vektor ma'lumotlar bazasi",
+    "definition_en": "storage indexing semantic text embeddings fast",
+    "example_en": "In discussions about software, ai & cybersecurity, 'vector database' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «vector database» (vektor ma'lumotlar bazasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 11
+  },
+  {
+    "word": "semantic search",
+    "translation_uz": "ma'no bo'yicha qidiruv",
+    "definition_en": "finding results matching intent not keywords",
+    "example_en": "In discussions about software, ai & cybersecurity, 'semantic search' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «semantic search» (ma'no bo'yicha qidiruv) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 12
+  },
+  {
+    "word": "api endpoint",
+    "translation_uz": "API nuqtasi",
+    "definition_en": "URL route serving structured app requests",
+    "example_en": "In discussions about software, ai & cybersecurity, 'api endpoint' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «api endpoint» (API nuqtasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 13
+  },
+  {
+    "word": "rate limiting",
+    "translation_uz": "so'rovlar chegarasi",
+    "definition_en": "capping requests to protect server stability",
+    "example_en": "In discussions about software, ai & cybersecurity, 'rate limiting' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «rate limiting» (so'rovlar chegarasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 14
+  },
+  {
+    "word": "webhook event",
+    "translation_uz": "vebhuk hodisasi",
+    "definition_en": "automated HTTP alert sent on updates",
+    "example_en": "In discussions about software, ai & cybersecurity, 'webhook event' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «webhook event» (vebhuk hodisasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 15
+  },
+  {
+    "word": "load balancer",
+    "translation_uz": "yuklama taqsimlovchi",
+    "definition_en": "router spreading traffic across healthy servers",
+    "example_en": "In discussions about software, ai & cybersecurity, 'load balancer' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «load balancer» (yuklama taqsimlovchi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 16
+  },
+  {
+    "word": "container image",
+    "translation_uz": "konteyner obrazi",
+    "definition_en": "packaged app bundled with exact runtime",
+    "example_en": "In discussions about software, ai & cybersecurity, 'container image' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «container image» (konteyner obrazi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 17
+  },
+  {
+    "word": "cloud native",
+    "translation_uz": "bulutga mos",
+    "definition_en": "software designed specifically for elastic clouds",
+    "example_en": "In discussions about software, ai & cybersecurity, 'cloud native' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «cloud native» (bulutga mos) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 18
+  },
+  {
+    "word": "serverless function",
+    "translation_uz": "serversiz funksiya",
+    "definition_en": "short code running automatically per request",
+    "example_en": "In discussions about software, ai & cybersecurity, 'serverless function' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «serverless function» (serversiz funksiya) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 19
+  },
+  {
+    "word": "edge computing",
+    "translation_uz": "chekka hisoblash",
+    "definition_en": "processing data close to user devices",
+    "example_en": "In discussions about software, ai & cybersecurity, 'edge computing' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «edge computing» (chekka hisoblash) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 20
+  },
+  {
+    "word": "cold start",
+    "translation_uz": "sovuq ishga tushish",
+    "definition_en": "brief delay waking idle serverless code",
+    "example_en": "In discussions about software, ai & cybersecurity, 'cold start' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «cold start» (sovuq ishga tushish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 21
+  },
+  {
+    "word": "uptime guarantee",
+    "translation_uz": "uzluksiz ishlash kafolati",
+    "definition_en": "promised percentage a service stays online",
+    "example_en": "In discussions about software, ai & cybersecurity, 'uptime guarantee' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «uptime guarantee» (uzluksiz ishlash kafolati) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 22
+  },
+  {
+    "word": "failover plan",
+    "translation_uz": "zaxiraga o'tish rejasi",
+    "definition_en": "switching smoothly when primary servers crash",
+    "example_en": "In discussions about software, ai & cybersecurity, 'failover plan' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «failover plan» (zaxiraga o'tish rejasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 23
+  },
+  {
+    "word": "disaster recovery",
+    "translation_uz": "falokatdan tiklanish",
+    "definition_en": "steps restoring systems after major outages",
+    "example_en": "In discussions about software, ai & cybersecurity, 'disaster recovery' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «disaster recovery» (falokatdan tiklanish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 24
+  },
+  {
+    "word": "data pipeline",
+    "translation_uz": "ma'lumotlar quvuri",
+    "definition_en": "automated flow moving and cleaning records",
+    "example_en": "In discussions about software, ai & cybersecurity, 'data pipeline' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «data pipeline» (ma'lumotlar quvuri) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 25
+  },
+  {
+    "word": "schema migration",
+    "translation_uz": "sxema ko'chirilishi",
+    "definition_en": "safe update altering database table structure",
+    "example_en": "In discussions about software, ai & cybersecurity, 'schema migration' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «schema migration» (sxema ko'chirilishi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 26
+  },
+  {
+    "word": "query optimization",
+    "translation_uz": "so'rovni tezlashtirish",
+    "definition_en": "tuning SQL lookups for faster responses",
+    "example_en": "In discussions about software, ai & cybersecurity, 'query optimization' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «query optimization» (so'rovni tezlashtirish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 27
+  },
+  {
+    "word": "read replica",
+    "translation_uz": "o'qish nusxasi",
+    "definition_en": "synced copy sharing heavy read traffic",
+    "example_en": "In discussions about software, ai & cybersecurity, 'read replica' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «read replica» (o'qish nusxasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 28
+  },
+  {
+    "word": "index scan",
+    "translation_uz": "indeks qidiruvi",
+    "definition_en": "fast database lookup avoiding full tables",
+    "example_en": "In discussions about software, ai & cybersecurity, 'index scan' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «index scan» (indeks qidiruvi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 29
+  },
+  {
+    "word": "unit testing",
+    "translation_uz": "birlik testi",
+    "definition_en": "automated checks verifying single functions work",
+    "example_en": "In discussions about software, ai & cybersecurity, 'unit testing' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «unit testing» (birlik testi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 30
+  },
+  {
+    "word": "integration test",
+    "translation_uz": "integratsiya testi",
+    "definition_en": "verifying connected modules cooperate without errors",
+    "example_en": "In discussions about software, ai & cybersecurity, 'integration test' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «integration test» (integratsiya testi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 31
+  },
+  {
+    "word": "end-to-end test",
+    "translation_uz": "to'liq oqim testi",
+    "definition_en": "simulating real user clicks across apps",
+    "example_en": "In discussions about software, ai & cybersecurity, 'end-to-end test' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «end-to-end test» (to'liq oqim testi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 32
+  },
+  {
+    "word": "code review",
+    "translation_uz": "kod tekshiruvi",
+    "definition_en": "peers inspecting pull requests for bugs",
+    "example_en": "In discussions about software, ai & cybersecurity, 'code review' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «code review» (kod tekshiruvi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 33
+  },
+  {
+    "word": "pull request",
+    "translation_uz": "o'zgarish so'rovi",
+    "definition_en": "proposed code patch awaiting team merge",
+    "example_en": "In discussions about software, ai & cybersecurity, 'pull request' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «pull request» (o'zgarish so'rovi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 34
+  },
+  {
+    "word": "merge conflict",
+    "translation_uz": "birlashtirish ziddiyati",
+    "definition_en": "overlapping edits needing manual human resolution",
+    "example_en": "In discussions about software, ai & cybersecurity, 'merge conflict' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «merge conflict» (birlashtirish ziddiyati) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 35
+  },
+  {
+    "word": "branch protection",
+    "translation_uz": "shox himoyasi",
+    "definition_en": "rules blocking direct unreviewed main pushes",
+    "example_en": "In discussions about software, ai & cybersecurity, 'branch protection' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «branch protection» (shox himoyasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 36
+  },
+  {
+    "word": "continuous delivery",
+    "translation_uz": "uzluksiz yetkazish",
+    "definition_en": "automatically releasing tested code to users",
+    "example_en": "In discussions about software, ai & cybersecurity, 'continuous delivery' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «continuous delivery» (uzluksiz yetkazish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 37
+  },
+  {
+    "word": "feature flag",
+    "translation_uz": "funksiya bayrog'i",
+    "definition_en": "toggle enabling new tools gradually safely",
+    "example_en": "In discussions about software, ai & cybersecurity, 'feature flag' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «feature flag» (funksiya bayrog'i) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 38
+  },
+  {
+    "word": "rollback plan",
+    "translation_uz": "orqaga qaytarish rejasi",
+    "definition_en": "reverting broken deploys to stable releases",
+    "example_en": "In discussions about software, ai & cybersecurity, 'rollback plan' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «rollback plan» (orqaga qaytarish rejasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 39
+  },
+  {
+    "word": "technical debt",
+    "translation_uz": "texnik qarz",
+    "definition_en": "shortcuts taken now causing future rework",
+    "example_en": "In discussions about software, ai & cybersecurity, 'technical debt' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «technical debt» (texnik qarz) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 40
+  },
+  {
+    "word": "legacy system",
+    "translation_uz": "eski tizim",
+    "definition_en": "outdated software still running core tasks",
+    "example_en": "In discussions about software, ai & cybersecurity, 'legacy system' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «legacy system» (eski tizim) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 41
+  },
+  {
+    "word": "open source",
+    "translation_uz": "ochiq kodli",
+    "definition_en": "software shared freely for public improvement",
+    "example_en": "In discussions about software, ai & cybersecurity, 'open source' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «open source» (ochiq kodli) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 42
+  },
+  {
+    "word": "license compliance",
+    "translation_uz": "litsenziya muvofiqligi",
+    "definition_en": "respecting legal terms of borrowed libraries",
+    "example_en": "In discussions about software, ai & cybersecurity, 'license compliance' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «license compliance» (litsenziya muvofiqligi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 43
+  },
+  {
+    "word": "zero trust",
+    "translation_uz": "nol ishonch",
+    "definition_en": "verifying every user and request continuously",
+    "example_en": "In discussions about software, ai & cybersecurity, 'zero trust' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «zero trust» (nol ishonch) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 44
+  },
+  {
+    "word": "two-factor auth",
+    "translation_uz": "ikki bosqichli himoya",
+    "definition_en": "login needing password plus temporary code",
+    "example_en": "In discussions about software, ai & cybersecurity, 'two-factor auth' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «two-factor auth» (ikki bosqichli himoya) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 45
+  },
+  {
+    "word": "biometric login",
+    "translation_uz": "biometrik kirish",
+    "definition_en": "unlocking accounts via fingerprint or face",
+    "example_en": "In discussions about software, ai & cybersecurity, 'biometric login' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «biometric login» (biometrik kirish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 46
+  },
+  {
+    "word": "single sign-on",
+    "translation_uz": "yagona kirish",
+    "definition_en": "one verified login unlocking multiple apps",
+    "example_en": "In discussions about software, ai & cybersecurity, 'single sign-on' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «single sign-on» (yagona kirish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 47
+  },
+  {
+    "word": "session token",
+    "translation_uz": "sessiya kaliti",
+    "definition_en": "short-lived ticket proving active user login",
+    "example_en": "In discussions about software, ai & cybersecurity, 'session token' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «session token» (sessiya kaliti) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 48
+  },
+  {
+    "word": "access control",
+    "translation_uz": "kirish nazorati",
+    "definition_en": "rules limiting who views sensitive records",
+    "example_en": "In discussions about software, ai & cybersecurity, 'access control' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «access control» (kirish nazorati) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 49
+  },
+  {
+    "word": "least privilege",
+    "translation_uz": "eng kam vakolat",
+    "definition_en": "granting only minimal permissions truly needed",
+    "example_en": "In discussions about software, ai & cybersecurity, 'least privilege' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «least privilege» (eng kam vakolat) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 50
+  },
+  {
+    "word": "phishing attack",
+    "translation_uz": "fishing hujumi",
+    "definition_en": "fake message tricking users into sharing passwords",
+    "example_en": "In discussions about software, ai & cybersecurity, 'phishing attack' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «phishing attack» (fishing hujumi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 51
+  },
+  {
+    "word": "ransomware",
+    "translation_uz": "tovlamachi dastur",
+    "definition_en": "malware locking files demanding money payment",
+    "example_en": "In discussions about software, ai & cybersecurity, 'ransomware' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «ransomware» (tovlamachi dastur) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 52
+  },
+  {
+    "word": "sql injection",
+    "translation_uz": "SQL hujumi",
+    "definition_en": "sneaking malicious commands into input boxes",
+    "example_en": "In discussions about software, ai & cybersecurity, 'sql injection' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «sql injection» (SQL hujumi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 53
+  },
+  {
+    "word": "cross-site scripting",
+    "translation_uz": "XSS hujumi",
+    "definition_en": "injecting harmful scripts into web pages",
+    "example_en": "In discussions about software, ai & cybersecurity, 'cross-site scripting' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «cross-site scripting» (XSS hujumi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 54
+  },
+  {
+    "word": "denial of service",
+    "translation_uz": "xizmatdan to'xtatish",
+    "definition_en": "flooding servers with fake junk traffic",
+    "example_en": "In discussions about software, ai & cybersecurity, 'denial of service' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «denial of service» (xizmatdan to'xtatish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 55
+  },
+  {
+    "word": "brute force",
+    "translation_uz": "parolni terib topish",
+    "definition_en": "guessing passwords rapidly using automated scripts",
+    "example_en": "In discussions about software, ai & cybersecurity, 'brute force' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «brute force» (parolni terib topish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 56
+  },
+  {
+    "word": "zero-day flaw",
+    "translation_uz": "nolinchi kun zaifligi",
+    "definition_en": "unknown bug exploited before patches exist",
+    "example_en": "In discussions about software, ai & cybersecurity, 'zero-day flaw' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «zero-day flaw» (nolinchi kun zaifligi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 57
+  },
+  {
+    "word": "security patch",
+    "translation_uz": "xavfsizlik yamoqi",
+    "definition_en": "urgent update closing discovered system holes",
+    "example_en": "In discussions about software, ai & cybersecurity, 'security patch' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «security patch» (xavfsizlik yamoqi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 58
+  },
+  {
+    "word": "penetration test",
+    "translation_uz": "kirib ko'rish testi",
+    "definition_en": "authorized ethical hackers probing system defenses",
+    "example_en": "In discussions about software, ai & cybersecurity, 'penetration test' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «penetration test» (kirib ko'rish testi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 59
+  },
+  {
+    "word": "bug bounty",
+    "translation_uz": "zaiflik mukofoti",
+    "definition_en": "cash prize rewarding responsible flaw reports",
+    "example_en": "In discussions about software, ai & cybersecurity, 'bug bounty' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «bug bounty» (zaiflik mukofoti) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 60
+  },
+  {
+    "word": "threat model",
+    "translation_uz": "tahdid modeli",
+    "definition_en": "mapping likely risks before writing code",
+    "example_en": "In discussions about software, ai & cybersecurity, 'threat model' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «threat model» (tahdid modeli) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 61
+  },
+  {
+    "word": "audit trail",
+    "translation_uz": "audit izi",
+    "definition_en": "unalterable log recording every sensitive action",
+    "example_en": "In discussions about software, ai & cybersecurity, 'audit trail' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «audit trail» (audit izi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 62
+  },
+  {
+    "word": "end-to-end encryption",
+    "translation_uz": "to'liq shifrlash",
+    "definition_en": "scrambling messages unreadable by outside servers",
+    "example_en": "In discussions about software, ai & cybersecurity, 'end-to-end encryption' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «end-to-end encryption» (to'liq shifrlash) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 63
+  },
+  {
+    "word": "hash function",
+    "translation_uz": "xesh funksiyasi",
+    "definition_en": "one-way math protecting stored user passwords",
+    "example_en": "In discussions about software, ai & cybersecurity, 'hash function' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «hash function» (xesh funksiyasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 64
+  },
+  {
+    "word": "public key",
+    "translation_uz": "ochiq kalit",
+    "definition_en": "shareable cryptographic key used to encrypt",
+    "example_en": "In discussions about software, ai & cybersecurity, 'public key' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «public key» (ochiq kalit) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 65
+  },
+  {
+    "word": "private key",
+    "translation_uz": "yopiq kalit",
+    "definition_en": "secret key kept strictly off public code",
+    "example_en": "In discussions about software, ai & cybersecurity, 'private key' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «private key» (yopiq kalit) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 66
+  },
+  {
+    "word": "digital signature",
+    "translation_uz": "raqamli imzo",
+    "definition_en": "math proof confirming authentic file sender",
+    "example_en": "In discussions about software, ai & cybersecurity, 'digital signature' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «digital signature» (raqamli imzo) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 67
+  },
+  {
+    "word": "ssl certificate",
+    "translation_uz": "SSL sertifikati",
+    "definition_en": "verified credential enabling HTTPS encrypted browsing",
+    "example_en": "In discussions about software, ai & cybersecurity, 'ssl certificate' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «ssl certificate» (SSL sertifikati) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 68
+  },
+  {
+    "word": "firewall rule",
+    "translation_uz": "xavfsizlik devori qoidasi",
+    "definition_en": "filter blocking suspicious incoming network ports",
+    "example_en": "In discussions about software, ai & cybersecurity, 'firewall rule' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «firewall rule» (xavfsizlik devori qoidasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 69
+  },
+  {
+    "word": "sandbox mode",
+    "translation_uz": "sinov muhiti",
+    "definition_en": "safe isolated box testing untrusted code",
+    "example_en": "In discussions about software, ai & cybersecurity, 'sandbox mode' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «sandbox mode» (sinov muhiti) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 70
+  },
+  {
+    "word": "packet loss",
+    "translation_uz": "paket yo'qolishi",
+    "definition_en": "dropped data chunks slowing internet calls",
+    "example_en": "In discussions about software, ai & cybersecurity, 'packet loss' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «packet loss» (paket yo'qolishi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 71
+  },
+  {
+    "word": "latency spike",
+    "translation_uz": "kechikish sakrashi",
+    "definition_en": "sudden jump in network response time",
+    "example_en": "In discussions about software, ai & cybersecurity, 'latency spike' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «latency spike» (kechikish sakrashi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 72
+  },
+  {
+    "word": "bandwidth cap",
+    "translation_uz": "o'tkazuvchanlik limiti",
+    "definition_en": "maximum data speed allowed per second",
+    "example_en": "In discussions about software, ai & cybersecurity, 'bandwidth cap' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «bandwidth cap» (o'tkazuvchanlik limiti) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 73
+  },
+  {
+    "word": "dns record",
+    "translation_uz": "DNS yozuvi",
+    "definition_en": "directory entry mapping domains to servers",
+    "example_en": "In discussions about software, ai & cybersecurity, 'dns record' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «dns record» (DNS yozuvi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 74
+  },
+  {
+    "word": "cdn cache",
+    "translation_uz": "CDN keshi",
+    "definition_en": "nearby edge copies loading websites faster",
+    "example_en": "In discussions about software, ai & cybersecurity, 'cdn cache' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «cdn cache» (CDN keshi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 75
+  },
+  {
+    "word": "memory leak",
+    "translation_uz": "xotira oqishi",
+    "definition_en": "bug failing to release unused RAM",
+    "example_en": "In discussions about software, ai & cybersecurity, 'memory leak' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «memory leak» (xotira oqishi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 76
+  },
+  {
+    "word": "race condition",
+    "translation_uz": "poyga holati",
+    "definition_en": "timing clash when tasks update simultaneously",
+    "example_en": "In discussions about software, ai & cybersecurity, 'race condition' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «race condition» (poyga holati) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 77
+  },
+  {
+    "word": "stack trace",
+    "translation_uz": "xatolar izi",
+    "definition_en": "printed list showing exact crash location",
+    "example_en": "In discussions about software, ai & cybersecurity, 'stack trace' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «stack trace» (xatolar izi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 78
+  },
+  {
+    "word": "error boundary",
+    "translation_uz": "xato chegarasi",
+    "definition_en": "UI wrapper catching unexpected screen crashes",
+    "example_en": "In discussions about software, ai & cybersecurity, 'error boundary' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «error boundary» (xato chegarasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 79
+  },
+  {
+    "word": "observability",
+    "translation_uz": "kuzatuvchanlik",
+    "definition_en": "logs, metrics, and traces explaining live health",
+    "example_en": "In discussions about software, ai & cybersecurity, 'observability' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «observability» (kuzatuvchanlik) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 80
+  },
+  {
+    "word": "alert fatigue",
+    "translation_uz": "ogohlantirish charchog'i",
+    "definition_en": "ignoring noisy alarms from too many pings",
+    "example_en": "In discussions about software, ai & cybersecurity, 'alert fatigue' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «alert fatigue» (ogohlantirish charchog'i) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 81
+  },
+  {
+    "word": "post-incident report",
+    "translation_uz": "hodisadan keyingi hisobot",
+    "definition_en": "blameless timeline preventing repeat system outages",
+    "example_en": "In discussions about software, ai & cybersecurity, 'post-incident report' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «post-incident report» (hodisadan keyingi hisobot) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 82
+  },
+  {
+    "word": "data retention",
+    "translation_uz": "ma'lumot saqlash muddati",
+    "definition_en": "rules deciding when old records delete",
+    "example_en": "In discussions about software, ai & cybersecurity, 'data retention' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «data retention» (ma'lumot saqlash muddati) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 83
+  },
+  {
+    "word": "privacy policy",
+    "translation_uz": "maxfiylik siyosati",
+    "definition_en": "clear promise explaining how data is used",
+    "example_en": "In discussions about software, ai & cybersecurity, 'privacy policy' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «privacy policy» (maxfiylik siyosati) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 84
+  },
+  {
+    "word": "cookie consent",
+    "translation_uz": "kuki roziligi",
+    "definition_en": "banner asking permission for tracking cookies",
+    "example_en": "In discussions about software, ai & cybersecurity, 'cookie consent' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «cookie consent» (kuki roziligi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 85
+  },
+  {
+    "word": "anonymous analytics",
+    "translation_uz": "anonim tahlil",
+    "definition_en": "usage stats collected without personal identities",
+    "example_en": "In discussions about software, ai & cybersecurity, 'anonymous analytics' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «anonymous analytics» (anonim tahlil) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 86
+  },
+  {
+    "word": "dark pattern",
+    "translation_uz": "chalg'ituvchi dizayn",
+    "definition_en": "tricky layout pushing unwanted user clicks",
+    "example_en": "In discussions about software, ai & cybersecurity, 'dark pattern' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «dark pattern» (chalg'ituvchi dizayn) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 87
+  },
+  {
+    "word": "accessibility audit",
+    "translation_uz": "qulaylik tekshiruvi",
+    "definition_en": "testing apps for keyboard and screen readers",
+    "example_en": "In discussions about software, ai & cybersecurity, 'accessibility audit' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «accessibility audit» (qulaylik tekshiruvi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 88
+  },
+  {
+    "word": "color contrast",
+    "translation_uz": "rang kontrasti",
+    "definition_en": "strong brightness gap ensuring crisp readability",
+    "example_en": "In discussions about software, ai & cybersecurity, 'color contrast' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «color contrast» (rang kontrasti) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 89
+  },
+  {
+    "word": "responsive grid",
+    "translation_uz": "moslashuvchan setka",
+    "definition_en": "layout adapting cleanly across phones and desktops",
+    "example_en": "In discussions about software, ai & cybersecurity, 'responsive grid' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «responsive grid» (moslashuvchan setka) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 90
+  },
+  {
+    "word": "design system",
+    "translation_uz": "dizayn tizimi",
+    "definition_en": "reusable colors, fonts, and UI components",
+    "example_en": "In discussions about software, ai & cybersecurity, 'design system' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «design system» (dizayn tizimi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 91
+  },
+  {
+    "word": "component library",
+    "translation_uz": "komponentlar kutubxonasi",
+    "definition_en": "shared building blocks ensuring visual consistency",
+    "example_en": "In discussions about software, ai & cybersecurity, 'component library' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «component library» (komponentlar kutubxonasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 92
+  },
+  {
+    "word": "state management",
+    "translation_uz": "holat boshqaruvi",
+    "definition_en": "predictable flow syncing data across screens",
+    "example_en": "In discussions about software, ai & cybersecurity, 'state management' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «state management» (holat boshqaruvi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 93
+  },
+  {
+    "word": "lazy loading",
+    "translation_uz": "sekin yuklash",
+    "definition_en": "delaying offscreen images to speed first paint",
+    "example_en": "In discussions about software, ai & cybersecurity, 'lazy loading' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «lazy loading» (sekin yuklash) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 94
+  },
+  {
+    "word": "code splitting",
+    "translation_uz": "kodni bo'lish",
+    "definition_en": "sending only code needed for current route",
+    "example_en": "In discussions about software, ai & cybersecurity, 'code splitting' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «code splitting» (kodni bo'lish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 95
+  },
+  {
+    "word": "static export",
+    "translation_uz": "statik eksport",
+    "definition_en": "pre-building HTML pages before server deploy",
+    "example_en": "In discussions about software, ai & cybersecurity, 'static export' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «static export» (statik eksport) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 96
+  },
+  {
+    "word": "edge middleware",
+    "translation_uz": "chekka vositachi",
+    "definition_en": "fast logic running before pages render",
+    "example_en": "In discussions about software, ai & cybersecurity, 'edge middleware' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «edge middleware» (chekka vositachi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 97
+  },
+  {
+    "word": "environment variable",
+    "translation_uz": "muhit o'zgaruvchisi",
+    "definition_en": "secret setting stored outside source code",
+    "example_en": "In discussions about software, ai & cybersecurity, 'environment variable' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «environment variable» (muhit o'zgaruvchisi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 98
+  },
+  {
+    "word": "production build",
+    "translation_uz": "ishlab chiqarish yig'ilmasi",
+    "definition_en": "optimized bundle verified ready for launch",
+    "example_en": "In discussions about software, ai & cybersecurity, 'production build' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «production build» (ishlab chiqarish yig'ilmasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 99
+  },
+  {
+    "word": "prompt template",
+    "translation_uz": "prompt shabloni",
+    "definition_en": "reusable structured instruction sent to AI",
+    "example_en": "In discussions about software, ai & cybersecurity, 'prompt template' is a useful and accurate expression.",
+    "example_uz": "Dasturiy ta'minot, AI va kiberxavfsizlik bo'yicha suhbatlarda «prompt template» (prompt shabloni) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 100
+  }
+]

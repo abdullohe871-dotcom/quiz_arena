@@ -1,0 +1,902 @@
+[
+  {
+    "word": "mountain range",
+    "translation_uz": "tog' tizmasi",
+    "definition_en": "long connected chain of high peaks",
+    "example_en": "Knowing 'mountain range' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«mountain range» (tog' tizmasi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 1
+  },
+  {
+    "word": "snowy summit",
+    "translation_uz": "qorli cho'qqi",
+    "definition_en": "highest icy top of a steep mountain",
+    "example_en": "Knowing 'snowy summit' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«snowy summit» (qorli cho'qqi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 2
+  },
+  {
+    "word": "steep cliff",
+    "translation_uz": "tik qoya",
+    "definition_en": "tall vertical rock wall above sea",
+    "example_en": "Knowing 'steep cliff' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«steep cliff» (tik qoya) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 3
+  },
+  {
+    "word": "deep canyon",
+    "translation_uz": "chuqur dara",
+    "definition_en": "narrow valley carved deeply by rivers",
+    "example_en": "Knowing 'deep canyon' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«deep canyon» (chuqur dara) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 4
+  },
+  {
+    "word": "river delta",
+    "translation_uz": "daryo deltasi",
+    "definition_en": "flat triangular land at river mouth",
+    "example_en": "Knowing 'river delta' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«river delta» (daryo deltasi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 5
+  },
+  {
+    "word": "river bank",
+    "translation_uz": "daryo qirg'og'i",
+    "definition_en": "land sloping down beside flowing water",
+    "example_en": "Knowing 'river bank' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«river bank» (daryo qirg'og'i) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 6
+  },
+  {
+    "word": "waterfall pool",
+    "translation_uz": "sharshara hovuzi",
+    "definition_en": "clear basin formed under falling water",
+    "example_en": "Knowing 'waterfall pool' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«waterfall pool» (sharshara hovuzi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 7
+  },
+  {
+    "word": "freshwater lake",
+    "translation_uz": "chuchuk suvli ko'l",
+    "definition_en": "inland water filled with unsalted water",
+    "example_en": "Knowing 'freshwater lake' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«freshwater lake» (chuchuk suvli ko'l) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 8
+  },
+  {
+    "word": "salt lake",
+    "translation_uz": "sho'r ko'l",
+    "definition_en": "inland lake rich in dissolved minerals",
+    "example_en": "Knowing 'salt lake' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«salt lake» (sho'r ko'l) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 9
+  },
+  {
+    "word": "glacier ice",
+    "translation_uz": "muzlik",
+    "definition_en": "massive slow-moving river of packed ice",
+    "example_en": "Knowing 'glacier ice' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«glacier ice» (muzlik) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 10
+  },
+  {
+    "word": "iceberg",
+    "translation_uz": "aysberg",
+    "definition_en": "giant floating block of ocean ice",
+    "example_en": "Knowing 'iceberg' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«iceberg» (aysberg) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 11
+  },
+  {
+    "word": "volcanic crater",
+    "translation_uz": "vulqon krateri",
+    "definition_en": "bowl-shaped opening on top of volcano",
+    "example_en": "Knowing 'volcanic crater' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«volcanic crater» (vulqon krateri) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 12
+  },
+  {
+    "word": "lava flow",
+    "translation_uz": "lava oqimi",
+    "definition_en": "burning liquid rock pouring down slopes",
+    "example_en": "Knowing 'lava flow' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«lava flow» (lava oqimi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 13
+  },
+  {
+    "word": "hot spring",
+    "translation_uz": "issiq buloq",
+    "definition_en": "natural pool heated deep underground",
+    "example_en": "Knowing 'hot spring' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«hot spring» (issiq buloq) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 14
+  },
+  {
+    "word": "geyser",
+    "translation_uz": "geyzer",
+    "definition_en": "spring shooting boiling water skyward",
+    "example_en": "Knowing 'geyser' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«geyser» (geyzer) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 15
+  },
+  {
+    "word": "sand dune",
+    "translation_uz": "qum barhani",
+    "definition_en": "wind-shaped hill of loose desert sand",
+    "example_en": "Knowing 'sand dune' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«sand dune» (qum barhani) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 16
+  },
+  {
+    "word": "desert oasis",
+    "translation_uz": "voha",
+    "definition_en": "green fertile spot holding desert water",
+    "example_en": "Knowing 'desert oasis' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«desert oasis» (voha) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 17
+  },
+  {
+    "word": "fertile valley",
+    "translation_uz": "unumdor vodiy",
+    "definition_en": "rich low land between hills for crops",
+    "example_en": "Knowing 'fertile valley' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«fertile valley» (unumdor vodiy) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 18
+  },
+  {
+    "word": "high plateau",
+    "translation_uz": "plato",
+    "definition_en": "wide flat elevated tableland area",
+    "example_en": "Knowing 'high plateau' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«high plateau» (plato) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 19
+  },
+  {
+    "word": "grassy plain",
+    "translation_uz": "yaylov",
+    "definition_en": "broad flat land covered with grass",
+    "example_en": "Knowing 'grassy plain' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«grassy plain» (yaylov) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 20
+  },
+  {
+    "word": "tropical rainforest",
+    "translation_uz": "tropik o'rmon",
+    "definition_en": "dense warm jungle receiving heavy rain",
+    "example_en": "Knowing 'tropical rainforest' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«tropical rainforest» (tropik o'rmon) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 21
+  },
+  {
+    "word": "pine forest",
+    "translation_uz": "qarag'ay o'rmoni",
+    "definition_en": "cool woods filled with evergreen trees",
+    "example_en": "Knowing 'pine forest' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«pine forest» (qarag'ay o'rmoni) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 22
+  },
+  {
+    "word": "mangrove swamp",
+    "translation_uz": "botqoqlik o'rmoni",
+    "definition_en": "coastal trees rooted inside salty water",
+    "example_en": "Knowing 'mangrove swamp' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«mangrove swamp» (botqoqlik o'rmoni) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 23
+  },
+  {
+    "word": "coral atoll",
+    "translation_uz": "marjon oroli",
+    "definition_en": "ring-shaped reef island in clear oceans",
+    "example_en": "Knowing 'coral atoll' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«coral atoll» (marjon oroli) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 24
+  },
+  {
+    "word": "peninsula",
+    "translation_uz": "yarim orol",
+    "definition_en": "land surrounded on three sides by water",
+    "example_en": "Knowing 'peninsula' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«peninsula» (yarim orol) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 25
+  },
+  {
+    "word": "archipelago",
+    "translation_uz": "orollar guruhi",
+    "definition_en": "cluster of many islands near each other",
+    "example_en": "Knowing 'archipelago' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«archipelago» (orollar guruhi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 26
+  },
+  {
+    "word": "narrow strait",
+    "translation_uz": "bo'g'oz",
+    "definition_en": "thin water channel linking two seas",
+    "example_en": "Knowing 'narrow strait' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«narrow strait» (bo'g'oz) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 27
+  },
+  {
+    "word": "wide bay",
+    "translation_uz": "keng ko'rfaz",
+    "definition_en": "curved sea opening framed by land",
+    "example_en": "Knowing 'wide bay' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«wide bay» (keng ko'rfaz) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 28
+  },
+  {
+    "word": "sandy cove",
+    "translation_uz": "kichik qo'ltiq",
+    "definition_en": "tiny sheltered beach hidden by cliffs",
+    "example_en": "Knowing 'sandy cove' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«sandy cove» (kichik qo'ltiq) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 29
+  },
+  {
+    "word": "coastal cliff",
+    "translation_uz": "qirg'oq qoyasi",
+    "definition_en": "high rocky edge overlooking ocean waves",
+    "example_en": "Knowing 'coastal cliff' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«coastal cliff» (qirg'oq qoyasi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 30
+  },
+  {
+    "word": "ocean trench",
+    "translation_uz": "okean chuqurligi",
+    "definition_en": "deepest narrow groove under the sea",
+    "example_en": "Knowing 'ocean trench' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«ocean trench» (okean chuqurligi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 31
+  },
+  {
+    "word": "continental shelf",
+    "translation_uz": "materik sayozligi",
+    "definition_en": "shallow seabed edging a large continent",
+    "example_en": "Knowing 'continental shelf' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«continental shelf» (materik sayozligi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 32
+  },
+  {
+    "word": "equator line",
+    "translation_uz": "ekvator chizig'i",
+    "definition_en": "imaginary circle splitting Earth in half",
+    "example_en": "Knowing 'equator line' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«equator line» (ekvator chizig'i) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 33
+  },
+  {
+    "word": "north pole",
+    "translation_uz": "shimoliy qutb",
+    "definition_en": "northernmost icy point on the globe",
+    "example_en": "Knowing 'north pole' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«north pole» (shimoliy qutb) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 34
+  },
+  {
+    "word": "south pole",
+    "translation_uz": "janubiy qutb",
+    "definition_en": "southernmost frozen point of Antarctica",
+    "example_en": "Knowing 'south pole' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«south pole» (janubiy qutb) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 35
+  },
+  {
+    "word": "latitude line",
+    "translation_uz": "kenglik",
+    "definition_en": "lines measuring distance north or south",
+    "example_en": "Knowing 'latitude line' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«latitude line» (kenglik) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 36
+  },
+  {
+    "word": "longitude line",
+    "translation_uz": "uzunlik",
+    "definition_en": "lines measuring distance east or west",
+    "example_en": "Knowing 'longitude line' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«longitude line» (uzunlik) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 37
+  },
+  {
+    "word": "hemisphere",
+    "translation_uz": "yarim shar",
+    "definition_en": "either northern or southern half of Earth",
+    "example_en": "Knowing 'hemisphere' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«hemisphere» (yarim shar) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 38
+  },
+  {
+    "word": "compass rose",
+    "translation_uz": "kompas belgisi",
+    "definition_en": "map diagram showing four main directions",
+    "example_en": "Knowing 'compass rose' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«compass rose» (kompas belgisi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 39
+  },
+  {
+    "word": "map legend",
+    "translation_uz": "xarita shartli belgilari",
+    "definition_en": "box explaining symbols drawn on maps",
+    "example_en": "Knowing 'map legend' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«map legend» (xarita shartli belgilari) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 40
+  },
+  {
+    "word": "map scale",
+    "translation_uz": "xarita masshtabi",
+    "definition_en": "ratio comparing map inches to kilometers",
+    "example_en": "Knowing 'map scale' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«map scale» (xarita masshtabi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 41
+  },
+  {
+    "word": "contour line",
+    "translation_uz": "balandlik chizig'i",
+    "definition_en": "lines joining places of equal height",
+    "example_en": "Knowing 'contour line' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«contour line» (balandlik chizig'i) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 42
+  },
+  {
+    "word": "border line",
+    "translation_uz": "chegara chizig'i",
+    "definition_en": "official line separating two countries",
+    "example_en": "Knowing 'border line' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«border line» (chegara chizig'i) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 43
+  },
+  {
+    "word": "capital city",
+    "translation_uz": "poytaxt",
+    "definition_en": "main seat of a nation's government",
+    "example_en": "Knowing 'capital city' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«capital city» (poytaxt) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 44
+  },
+  {
+    "word": "landlocked state",
+    "translation_uz": "dengizga chiqmaydigan davlat",
+    "definition_en": "country completely surrounded by neighbors",
+    "example_en": "Knowing 'landlocked state' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«landlocked state» (dengizga chiqmaydigan davlat) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 45
+  },
+  {
+    "word": "coastal town",
+    "translation_uz": "qirg'oq shahri",
+    "definition_en": "settlement built directly beside the sea",
+    "example_en": "Knowing 'coastal town' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«coastal town» (qirg'oq shahri) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 46
+  },
+  {
+    "word": "mountain pass",
+    "translation_uz": "dovon",
+    "definition_en": "safe lower route crossing between peaks",
+    "example_en": "Knowing 'mountain pass' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«mountain pass» (dovon) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 47
+  },
+  {
+    "word": "underground cave",
+    "translation_uz": "yer osti g'ori",
+    "definition_en": "hollow stone chamber beneath a hill",
+    "example_en": "Knowing 'underground cave' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«underground cave» (yer osti g'ori) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 48
+  },
+  {
+    "word": "limestone rock",
+    "translation_uz": "ohaktosh",
+    "definition_en": "pale soft rock formed from ancient shells",
+    "example_en": "Knowing 'limestone rock' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«limestone rock» (ohaktosh) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 49
+  },
+  {
+    "word": "granite peak",
+    "translation_uz": "granit cho'qqi",
+    "definition_en": "hard speckled rock resisting wind erosion",
+    "example_en": "Knowing 'granite peak' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«granite peak» (granit cho'qqi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 50
+  },
+  {
+    "word": "topsoil layer",
+    "translation_uz": "unumdor tuproq",
+    "definition_en": "rich dark upper earth nourishing plants",
+    "example_en": "Knowing 'topsoil layer' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«topsoil layer» (unumdor tuproq) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 51
+  },
+  {
+    "word": "rock erosion",
+    "translation_uz": "tosh yemirilishi",
+    "definition_en": "slow wearing away by wind or rain",
+    "example_en": "Knowing 'rock erosion' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«rock erosion» (tosh yemirilishi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 52
+  },
+  {
+    "word": "seismic zone",
+    "translation_uz": "seysmik zona",
+    "definition_en": "region where earthquakes happen frequently",
+    "example_en": "Knowing 'seismic zone' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«seismic zone» (seysmik zona) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 53
+  },
+  {
+    "word": "fault line",
+    "translation_uz": "yer yoriqlari",
+    "definition_en": "crack in Earth's crust shifting rocks",
+    "example_en": "Knowing 'fault line' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«fault line» (yer yoriqlari) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 54
+  },
+  {
+    "word": "tidal wave",
+    "translation_uz": "suv to'lqini",
+    "definition_en": "unusually high ocean wave reaching shore",
+    "example_en": "Knowing 'tidal wave' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«tidal wave» (suv to'lqini) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 55
+  },
+  {
+    "word": "low tide",
+    "translation_uz": "suv qaytishi",
+    "definition_en": "daily drop exposing wet beach sands",
+    "example_en": "Knowing 'low tide' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«low tide» (suv qaytishi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 56
+  },
+  {
+    "word": "high tide",
+    "translation_uz": "suv ko'tarilishi",
+    "definition_en": "daily rise pushing sea waves inland",
+    "example_en": "Knowing 'high tide' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«high tide» (suv ko'tarilishi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 57
+  },
+  {
+    "word": "sea level",
+    "translation_uz": "dengiz sathidan",
+    "definition_en": "average ocean height measuring hills",
+    "example_en": "Knowing 'sea level' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«sea level» (dengiz sathidan) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 58
+  },
+  {
+    "word": "arctic tundra",
+    "translation_uz": "tundra",
+    "definition_en": "treeless frozen flat plain of the north",
+    "example_en": "Knowing 'arctic tundra' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«arctic tundra» (tundra) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 59
+  },
+  {
+    "word": "temperate zone",
+    "translation_uz": "mo'tadil mintaqa",
+    "definition_en": "mild climate with four clear seasons",
+    "example_en": "Knowing 'temperate zone' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«temperate zone» (mo'tadil mintaqa) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 60
+  },
+  {
+    "word": "arid climate",
+    "translation_uz": "quruq iqlim",
+    "definition_en": "region receiving very little yearly rain",
+    "example_en": "Knowing 'arid climate' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«arid climate» (quruq iqlim) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 61
+  },
+  {
+    "word": "humid tropics",
+    "translation_uz": "nam tropiklar",
+    "definition_en": "warm coastal belt thick with moisture",
+    "example_en": "Knowing 'humid tropics' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«humid tropics» (nam tropiklar) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 62
+  },
+  {
+    "word": "monsoon season",
+    "translation_uz": "musson mavsumi",
+    "definition_en": "yearly wind bringing heavy summer rains",
+    "example_en": "Knowing 'monsoon season' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«monsoon season» (musson mavsumi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 63
+  },
+  {
+    "word": "drought spell",
+    "translation_uz": "qurg'oqchilik",
+    "definition_en": "long dry weeks without falling rain",
+    "example_en": "Knowing 'drought spell' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«drought spell» (qurg'oqchilik) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 64
+  },
+  {
+    "word": "flood plain",
+    "translation_uz": "suv bosish zonasi",
+    "definition_en": "low flat river edge prone to flooding",
+    "example_en": "Knowing 'flood plain' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«flood plain» (suv bosish zonasi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 65
+  },
+  {
+    "word": "drainage basin",
+    "translation_uz": "daryo havzasi",
+    "definition_en": "land area feeding water into one river",
+    "example_en": "Knowing 'drainage basin' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«drainage basin» (daryo havzasi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 66
+  },
+  {
+    "word": "river source",
+    "translation_uz": "daryo boshlanishi",
+    "definition_en": "high mountain spring starting a river",
+    "example_en": "Knowing 'river source' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«river source» (daryo boshlanishi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 67
+  },
+  {
+    "word": "river mouth",
+    "translation_uz": "daryo quyilishi",
+    "definition_en": "spot where river joins the open sea",
+    "example_en": "Knowing 'river mouth' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«river mouth» (daryo quyilishi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 68
+  },
+  {
+    "word": "tributary",
+    "translation_uz": "irmoq",
+    "definition_en": "smaller stream flowing into main river",
+    "example_en": "Knowing 'tributary' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«tributary» (irmoq) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 69
+  },
+  {
+    "word": "dam wall",
+    "translation_uz": "to'g'on",
+    "definition_en": "tall concrete barrier holding river water",
+    "example_en": "Knowing 'dam wall' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«dam wall» (to'g'on) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 70
+  },
+  {
+    "word": "canal lock",
+    "translation_uz": "kanal shlyuzi",
+    "definition_en": "water chamber raising boats across levels",
+    "example_en": "Knowing 'canal lock' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«canal lock» (kanal shlyuzi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 71
+  },
+  {
+    "word": "marsh land",
+    "translation_uz": "botqoq yer",
+    "definition_en": "wet grassy area supporting wild birds",
+    "example_en": "Knowing 'marsh land' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«marsh land» (botqoq yer) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 72
+  },
+  {
+    "word": "savanna",
+    "translation_uz": "savanna",
+    "definition_en": "wide warm grassland dotted with trees",
+    "example_en": "Knowing 'savanna' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«savanna» (savanna) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 73
+  },
+  {
+    "word": "steppe",
+    "translation_uz": "dasht",
+    "definition_en": "vast dry treeless plain across Eurasia",
+    "example_en": "Knowing 'steppe' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«steppe» (dasht) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 74
+  },
+  {
+    "word": "canyon rim",
+    "translation_uz": "dara cheti",
+    "definition_en": "high dramatic edge looking down valleys",
+    "example_en": "Knowing 'canyon rim' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«canyon rim» (dara cheti) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 75
+  },
+  {
+    "word": "fjord coast",
+    "translation_uz": "fyord",
+    "definition_en": "deep narrow sea inlet between steep cliffs",
+    "example_en": "Knowing 'fjord coast' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«fjord coast» (fyord) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 76
+  },
+  {
+    "word": "lagoon",
+    "translation_uz": "laguna",
+    "definition_en": "calm shallow sea pool behind a reef",
+    "example_en": "Knowing 'lagoon' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«lagoon» (laguna) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 77
+  },
+  {
+    "word": "sandbar",
+    "translation_uz": "qum sayozligi",
+    "definition_en": "raised sand ridge lying near shore",
+    "example_en": "Knowing 'sandbar' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«sandbar» (qum sayozligi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 78
+  },
+  {
+    "word": "shipping lane",
+    "translation_uz": "kemalar yo'li",
+    "definition_en": "busy sea route used by cargo ships",
+    "example_en": "Knowing 'shipping lane' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«shipping lane» (kemalar yo'li) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 79
+  },
+  {
+    "word": "trade wind",
+    "translation_uz": "passat shamoli",
+    "definition_en": "steady tropical wind blowing toward equator",
+    "example_en": "Knowing 'trade wind' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«trade wind» (passat shamoli) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 80
+  },
+  {
+    "word": "jet stream",
+    "translation_uz": "havo oqimi",
+    "definition_en": "fast high-altitude wind guiding storms",
+    "example_en": "Knowing 'jet stream' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«jet stream» (havo oqimi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 81
+  },
+  {
+    "word": "cloud bank",
+    "translation_uz": "bulutlar to'dasi",
+    "definition_en": "thick wall of gray rain clouds",
+    "example_en": "Knowing 'cloud bank' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«cloud bank» (bulutlar to'dasi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 82
+  },
+  {
+    "word": "morning fog",
+    "translation_uz": "ertalabki tuman",
+    "definition_en": "low mist reducing visibility over fields",
+    "example_en": "Knowing 'morning fog' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«morning fog» (ertalabki tuman) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 83
+  },
+  {
+    "word": "heavy frost",
+    "translation_uz": "qirov",
+    "definition_en": "white icy crystals coating cold grass",
+    "example_en": "Knowing 'heavy frost' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«heavy frost» (qirov) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 84
+  },
+  {
+    "word": "mountain echo",
+    "translation_uz": "tog' aks-sadosi",
+    "definition_en": "sound bouncing back off rocky walls",
+    "example_en": "Knowing 'mountain echo' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«mountain echo» (tog' aks-sadosi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 85
+  },
+  {
+    "word": "national park",
+    "translation_uz": "milliy bog'",
+    "definition_en": "protected wild land open for visitors",
+    "example_en": "Knowing 'national park' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«national park» (milliy bog') so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 86
+  },
+  {
+    "word": "nature reserve",
+    "translation_uz": "qo'riqxona",
+    "definition_en": "strictly guarded habitat saving rare species",
+    "example_en": "Knowing 'nature reserve' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«nature reserve» (qo'riqxona) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 87
+  },
+  {
+    "word": "scenic route",
+    "translation_uz": "manzarali yo'l",
+    "definition_en": "slower road offering wide gorgeous views",
+    "example_en": "Knowing 'scenic route' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«scenic route» (manzarali yo'l) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 88
+  },
+  {
+    "word": "remote village",
+    "translation_uz": "olis qishloq",
+    "definition_en": "small quiet settlement far from cities",
+    "example_en": "Knowing 'remote village' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«remote village» (olis qishloq) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 89
+  },
+  {
+    "word": "population map",
+    "translation_uz": "aholi xaritasi",
+    "definition_en": "map showing where most people live",
+    "example_en": "Knowing 'population map' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«population map» (aholi xaritasi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 90
+  },
+  {
+    "word": "natural border",
+    "translation_uz": "tabiiy chegara",
+    "definition_en": "river or mountain dividing two lands",
+    "example_en": "Knowing 'natural border' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«natural border» (tabiiy chegara) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 91
+  },
+  {
+    "word": "time meridian",
+    "translation_uz": "bosh meridian",
+    "definition_en": "zero longitude line passing through Greenwich",
+    "example_en": "Knowing 'time meridian' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«time meridian» (bosh meridian) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 92
+  },
+  {
+    "word": "atlas index",
+    "translation_uz": "atlas ko'rsatkichi",
+    "definition_en": "alphabetical list locating world cities",
+    "example_en": "Knowing 'atlas index' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«atlas index» (atlas ko'rsatkichi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 93
+  },
+  {
+    "word": "field survey",
+    "translation_uz": "dala tadqiqoti",
+    "definition_en": "measuring real land outdoors with tools",
+    "example_en": "Knowing 'field survey' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«field survey» (dala tadqiqoti) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 94
+  },
+  {
+    "word": "satellite view",
+    "translation_uz": "sun'iy yo'ldosh ko'rinishi",
+    "definition_en": "photo of Earth taken from orbit",
+    "example_en": "Knowing 'satellite view' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«satellite view» (sun'iy yo'ldosh ko'rinishi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 95
+  },
+  {
+    "word": "terrain map",
+    "translation_uz": "relyef xaritasi",
+    "definition_en": "map shading hills, valleys, and flats",
+    "example_en": "Knowing 'terrain map' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«terrain map» (relyef xaritasi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 96
+  },
+  {
+    "word": "compass needle",
+    "translation_uz": "kompas mili",
+    "definition_en": "magnetic pointer always facing true north",
+    "example_en": "Knowing 'compass needle' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«compass needle» (kompas mili) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 97
+  },
+  {
+    "word": "river bend",
+    "translation_uz": "daryo burilishi",
+    "definition_en": "gentle curve winding along flat plains",
+    "example_en": "Knowing 'river bend' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«river bend» (daryo burilishi) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 98
+  },
+  {
+    "word": "steep slope",
+    "translation_uz": "tik qiyalik",
+    "definition_en": "hillside rising sharply at high angle",
+    "example_en": "Knowing 'steep slope' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«steep slope» (tik qiyalik) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 99
+  },
+  {
+    "word": "rocky shore",
+    "translation_uz": "toshloq qirg'oq",
+    "definition_en": "coast covered in smooth worn boulders",
+    "example_en": "Knowing 'rocky shore' helps you express ideas clearly about geography & landforms.",
+    "example_uz": "«rocky shore» (toshloq qirg'oq) so'zini bilish geografiya va yer shakllari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 100
+  }
+]

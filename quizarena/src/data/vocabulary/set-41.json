@@ -1,0 +1,902 @@
+[
+  {
+    "word": "close friend",
+    "translation_uz": "yaqin do'st",
+    "definition_en": "someone you trust deeply and share with",
+    "example_en": "Knowing 'close friend' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«close friend» (yaqin do'st) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 1
+  },
+  {
+    "word": "childhood friend",
+    "translation_uz": "bolalik do'sti",
+    "definition_en": "a friend known since early school years",
+    "example_en": "Knowing 'childhood friend' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«childhood friend» (bolalik do'sti) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 2
+  },
+  {
+    "word": "pen pal",
+    "translation_uz": "xat orqali do'st",
+    "definition_en": "a friend living abroad you write regularly",
+    "example_en": "Knowing 'pen pal' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«pen pal» (xat orqali do'st) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 3
+  },
+  {
+    "word": "best man",
+    "translation_uz": "kuyov jo'ra",
+    "definition_en": "the groom's main helper at a wedding",
+    "example_en": "Knowing 'best man' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«best man» (kuyov jo'ra) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 4
+  },
+  {
+    "word": "bridesmaid",
+    "translation_uz": "kelin dugonasi",
+    "definition_en": "a close friend standing beside the bride",
+    "example_en": "Knowing 'bridesmaid' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«bridesmaid» (kelin dugonasi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 5
+  },
+  {
+    "word": "housewarming",
+    "translation_uz": "uy to'yi",
+    "definition_en": "a joyful party welcoming a new home",
+    "example_en": "Knowing 'housewarming' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«housewarming» (uy to'yi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 6
+  },
+  {
+    "word": "family reunion",
+    "translation_uz": "oila yig'ilishi",
+    "definition_en": "relatives gathering from faraway cities",
+    "example_en": "Knowing 'family reunion' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«family reunion» (oila yig'ilishi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 7
+  },
+  {
+    "word": "dinner party",
+    "translation_uz": "kechki ziyofat",
+    "definition_en": "a hosted meal inviting friends at home",
+    "example_en": "Knowing 'dinner party' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«dinner party» (kechki ziyofat) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 8
+  },
+  {
+    "word": "surprise party",
+    "translation_uz": "kutilmagan bazm",
+    "definition_en": "a secret celebration planned for someone",
+    "example_en": "Knowing 'surprise party' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«surprise party» (kutilmagan bazm) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 9
+  },
+  {
+    "word": "farewell party",
+    "translation_uz": "xayrlashuv kechasi",
+    "definition_en": "a gathering saying goodbye before moving",
+    "example_en": "Knowing 'farewell party' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«farewell party» (xayrlashuv kechasi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 10
+  },
+  {
+    "word": "birthday toast",
+    "translation_uz": "tug'ilgan kun tilagi",
+    "definition_en": "raising glasses to wish someone well",
+    "example_en": "Knowing 'birthday toast' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«birthday toast» (tug'ilgan kun tilagi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 11
+  },
+  {
+    "word": "anniversary gift",
+    "translation_uz": "yubiley sovg'asi",
+    "definition_en": "a special present marking years together",
+    "example_en": "Knowing 'anniversary gift' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«anniversary gift» (yubiley sovg'asi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 12
+  },
+  {
+    "word": "wedding vow",
+    "translation_uz": "nikoh qasamyodi",
+    "definition_en": "promises spoken aloud during marriage",
+    "example_en": "Knowing 'wedding vow' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«wedding vow» (nikoh qasamyodi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 13
+  },
+  {
+    "word": "guest list",
+    "translation_uz": "mehmonlar ro'yxati",
+    "definition_en": "names of everyone invited to an event",
+    "example_en": "Knowing 'guest list' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«guest list» (mehmonlar ro'yxati) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 14
+  },
+  {
+    "word": "invitation card",
+    "translation_uz": "taklifnoma",
+    "definition_en": "a printed note asking someone to attend",
+    "example_en": "Knowing 'invitation card' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«invitation card» (taklifnoma) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 15
+  },
+  {
+    "word": "dress code",
+    "translation_uz": "kiyim tartibi",
+    "definition_en": "rules stating formal or casual outfits",
+    "example_en": "Knowing 'dress code' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«dress code» (kiyim tartibi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 16
+  },
+  {
+    "word": "warm welcome",
+    "translation_uz": "iliq kutib olish",
+    "definition_en": "friendly greeting making guests comfortable",
+    "example_en": "Knowing 'warm welcome' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«warm welcome» (iliq kutib olish) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 17
+  },
+  {
+    "word": "small talk",
+    "translation_uz": "qisqa suhbat",
+    "definition_en": "light polite chat about weather or sports",
+    "example_en": "Knowing 'small talk' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«small talk» (qisqa suhbat) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 18
+  },
+  {
+    "word": "ice breaker",
+    "translation_uz": "muhitni yumshatuvchi",
+    "definition_en": "a fun question helping strangers relax",
+    "example_en": "Knowing 'ice breaker' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«ice breaker» (muhitni yumshatuvchi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 19
+  },
+  {
+    "word": "inner circle",
+    "translation_uz": "yaqin doira",
+    "definition_en": "the smallest group of closest friends",
+    "example_en": "Knowing 'inner circle' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«inner circle» (yaqin doira) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 20
+  },
+  {
+    "word": "common ground",
+    "translation_uz": "umumiy fikr",
+    "definition_en": "shared interests bringing two people closer",
+    "example_en": "Knowing 'common ground' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«common ground» (umumiy fikr) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 21
+  },
+  {
+    "word": "shared interest",
+    "translation_uz": "umumiy qiziqish",
+    "definition_en": "a hobby enjoyed equally by both friends",
+    "example_en": "Knowing 'shared interest' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«shared interest» (umumiy qiziqish) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 22
+  },
+  {
+    "word": "good company",
+    "translation_uz": "yaxshi hamrohlik",
+    "definition_en": "pleasant friendly people to spend time with",
+    "example_en": "Knowing 'good company' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«good company» (yaxshi hamrohlik) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 23
+  },
+  {
+    "word": "life of the party",
+    "translation_uz": "davra guli",
+    "definition_en": "someone making every gathering lively",
+    "example_en": "Knowing 'life of the party' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«life of the party» (davra guli) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 24
+  },
+  {
+    "word": "social butterfly",
+    "translation_uz": "kirishimli odam",
+    "definition_en": "someone easily chatting with new faces",
+    "example_en": "Knowing 'social butterfly' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«social butterfly» (kirishimli odam) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 25
+  },
+  {
+    "word": "quiet type",
+    "translation_uz": "kamgap odam",
+    "definition_en": "someone who listens more than speaks",
+    "example_en": "Knowing 'quiet type' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«quiet type» (kamgap odam) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 26
+  },
+  {
+    "word": "sense of humor",
+    "translation_uz": "hazil tuyg'usi",
+    "definition_en": "ability to enjoy jokes and smile easily",
+    "example_en": "Knowing 'sense of humor' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«sense of humor» (hazil tuyg'usi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 27
+  },
+  {
+    "word": "inside joke",
+    "translation_uz": "o'zaro hazil",
+    "definition_en": "a funny phrase only close friends grasp",
+    "example_en": "Knowing 'inside joke' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«inside joke» (o'zaro hazil) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 28
+  },
+  {
+    "word": "white lie",
+    "translation_uz": "zararsiz yolg'on",
+    "definition_en": "a tiny fib told to avoid hurting feelings",
+    "example_en": "Knowing 'white lie' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«white lie» (zararsiz yolg'on) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 29
+  },
+  {
+    "word": "honest advice",
+    "translation_uz": "xolis maslahat",
+    "definition_en": "truthful guidance given out of care",
+    "example_en": "Knowing 'honest advice' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«honest advice» (xolis maslahat) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 30
+  },
+  {
+    "word": "moral support",
+    "translation_uz": "ma'naviy yordam",
+    "definition_en": "encouraging someone during hard moments",
+    "example_en": "Knowing 'moral support' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«moral support» (ma'naviy yordam) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 31
+  },
+  {
+    "word": "lend a hand",
+    "translation_uz": "yordam qo'lini cho'zmoq",
+    "definition_en": "offer quick practical help to someone",
+    "example_en": "Knowing 'lend a hand' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«lend a hand» (yordam qo'lini cho'zmoq) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 32
+  },
+  {
+    "word": "shoulder to cry on",
+    "translation_uz": "dardkash",
+    "definition_en": "a caring friend who listens when sad",
+    "example_en": "Knowing 'shoulder to cry on' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«shoulder to cry on» (dardkash) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 33
+  },
+  {
+    "word": "quality time",
+    "translation_uz": "sifatli vaqt",
+    "definition_en": "focused undivided moments spent together",
+    "example_en": "Knowing 'quality time' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«quality time» (sifatli vaqt) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 34
+  },
+  {
+    "word": "catch up with",
+    "translation_uz": "hol-ahvol so'ramoq",
+    "definition_en": "chat about recent life news after months",
+    "example_en": "Knowing 'catch up with' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«catch up with» (hol-ahvol so'ramoq) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 35
+  },
+  {
+    "word": "drift apart",
+    "translation_uz": "uzoqlashmoq",
+    "definition_en": "slowly lose closeness over many years",
+    "example_en": "Knowing 'drift apart' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«drift apart» (uzoqlashmoq) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 36
+  },
+  {
+    "word": "fall out with",
+    "translation_uz": "arazlashmoq",
+    "definition_en": "stop speaking after a serious argument",
+    "example_en": "Knowing 'fall out with' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«fall out with» (arazlashmoq) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 37
+  },
+  {
+    "word": "clear the air",
+    "translation_uz": "tushunmovchilikni hal qilmoq",
+    "definition_en": "discuss anger honestly to restore peace",
+    "example_en": "Knowing 'clear the air' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«clear the air» (tushunmovchilikni hal qilmoq) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 38
+  },
+  {
+    "word": "forgive and forget",
+    "translation_uz": "kechirib unutmoq",
+    "definition_en": "stop holding anger after someone apologizes",
+    "example_en": "Knowing 'forgive and forget' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«forgive and forget» (kechirib unutmoq) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 39
+  },
+  {
+    "word": "make amends",
+    "translation_uz": "xatoni tuzatmoq",
+    "definition_en": "do something kind after hurting a friend",
+    "example_en": "Knowing 'make amends' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«make amends» (xatoni tuzatmoq) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 40
+  },
+  {
+    "word": "mutual respect",
+    "translation_uz": "o'zaro hurmat",
+    "definition_en": "both people valuing each other equally",
+    "example_en": "Knowing 'mutual respect' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«mutual respect» (o'zaro hurmat) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 41
+  },
+  {
+    "word": "blind trust",
+    "translation_uz": "ko'r-ko'rona ishonch",
+    "definition_en": "complete faith placed without questioning",
+    "example_en": "Knowing 'blind trust' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«blind trust» (ko'r-ko'rona ishonch) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 42
+  },
+  {
+    "word": "broken promise",
+    "translation_uz": "bajarilmagan va'da",
+    "definition_en": "failing to keep an agreed commitment",
+    "example_en": "Knowing 'broken promise' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«broken promise» (bajarilmagan va'da) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 43
+  },
+  {
+    "word": "peer pressure",
+    "translation_uz": "tengdoshlar bosimi",
+    "definition_en": "feeling pushed to copy friends' choices",
+    "example_en": "Knowing 'peer pressure' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«peer pressure» (tengdoshlar bosimi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 44
+  },
+  {
+    "word": "good influence",
+    "translation_uz": "yaxshi ta'sir",
+    "definition_en": "someone inspiring better daily habits",
+    "example_en": "Knowing 'good influence' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«good influence» (yaxshi ta'sir) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 45
+  },
+  {
+    "word": "bad crowd",
+    "translation_uz": "yomon davra",
+    "definition_en": "friends encouraging risky foolish choices",
+    "example_en": "Knowing 'bad crowd' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«bad crowd» (yomon davra) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 46
+  },
+  {
+    "word": "group chat",
+    "translation_uz": "guruh chati",
+    "definition_en": "an ongoing message thread with friends",
+    "example_en": "Knowing 'group chat' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«group chat» (guruh chati) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 47
+  },
+  {
+    "word": "voice note",
+    "translation_uz": "ovozli xabar",
+    "definition_en": "a short spoken recording sent in chat",
+    "example_en": "Knowing 'voice note' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«voice note» (ovozli xabar) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 48
+  },
+  {
+    "word": "emoji reaction",
+    "translation_uz": "emoji javob",
+    "definition_en": "a tiny icon showing feelings to a message",
+    "example_en": "Knowing 'emoji reaction' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«emoji reaction» (emoji javob) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 49
+  },
+  {
+    "word": "block user",
+    "translation_uz": "foydalanuvchini bloklash",
+    "definition_en": "stop unwanted messages from an account",
+    "example_en": "Knowing 'block user' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«block user» (foydalanuvchini bloklash) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 50
+  },
+  {
+    "word": "online friendship",
+    "translation_uz": "onlayn do'stlik",
+    "definition_en": "bond built purely through internet chat",
+    "example_en": "Knowing 'online friendship' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«online friendship» (onlayn do'stlik) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 51
+  },
+  {
+    "word": "long-distance",
+    "translation_uz": "uzoq masofali",
+    "definition_en": "maintaining love or friendship across cities",
+    "example_en": "Knowing 'long-distance' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«long-distance» (uzoq masofali) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 52
+  },
+  {
+    "word": "pen name",
+    "translation_uz": "taxallus",
+    "definition_en": "a false name used by shy writers",
+    "example_en": "Knowing 'pen name' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«pen name» (taxallus) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 53
+  },
+  {
+    "word": "nickname",
+    "translation_uz": "laqab",
+    "definition_en": "an affectionate short name for a friend",
+    "example_en": "Knowing 'nickname' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«nickname» (laqab) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 54
+  },
+  {
+    "word": "first name",
+    "translation_uz": "ism",
+    "definition_en": "the personal given name of a person",
+    "example_en": "Knowing 'first name' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«first name» (ism) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 55
+  },
+  {
+    "word": "last name",
+    "translation_uz": "familiya",
+    "definition_en": "the shared family surname of relatives",
+    "example_en": "Knowing 'last name' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«last name» (familiya) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 56
+  },
+  {
+    "word": "family tree",
+    "translation_uz": "shajara",
+    "definition_en": "a chart mapping generations of relatives",
+    "example_en": "Knowing 'family tree' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«family tree» (shajara) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 57
+  },
+  {
+    "word": "twin sibling",
+    "translation_uz": "egizak",
+    "definition_en": "one of two babies born together",
+    "example_en": "Knowing 'twin sibling' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«twin sibling» (egizak) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 58
+  },
+  {
+    "word": "godparent",
+    "translation_uz": "cho'qintirgan ota-ona",
+    "definition_en": "an adult chosen to support a child",
+    "example_en": "Knowing 'godparent' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«godparent» (cho'qintirgan ota-ona) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 59
+  },
+  {
+    "word": "brother-in-law",
+    "translation_uz": "qayniaka",
+    "definition_en": "the brother of a husband or wife",
+    "example_en": "Knowing 'brother-in-law' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«brother-in-law» (qayniaka) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 60
+  },
+  {
+    "word": "sister-in-law",
+    "translation_uz": "qaynisingil",
+    "definition_en": "the sister of a husband or wife",
+    "example_en": "Knowing 'sister-in-law' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«sister-in-law» (qaynisingil) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 61
+  },
+  {
+    "word": "father-in-law",
+    "translation_uz": "qaynota",
+    "definition_en": "the father of a husband or wife",
+    "example_en": "Knowing 'father-in-law' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«father-in-law» (qaynota) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 62
+  },
+  {
+    "word": "mother-in-law",
+    "translation_uz": "qaynona",
+    "definition_en": "the mother of a husband or wife",
+    "example_en": "Knowing 'mother-in-law' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«mother-in-law» (qaynona) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 63
+  },
+  {
+    "word": "family tradition",
+    "translation_uz": "oilaviy an'ana",
+    "definition_en": "customs repeated warmly every single year",
+    "example_en": "Knowing 'family tradition' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«family tradition» (oilaviy an'ana) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 64
+  },
+  {
+    "word": "holiday feast",
+    "translation_uz": "bayram dasturxoni",
+    "definition_en": "a huge joyful meal shared on holidays",
+    "example_en": "Knowing 'holiday feast' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«holiday feast» (bayram dasturxoni) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 65
+  },
+  {
+    "word": "fireworks show",
+    "translation_uz": "mushakbozlik",
+    "definition_en": "bright colorful sparks lighting night skies",
+    "example_en": "Knowing 'fireworks show' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«fireworks show» (mushakbozlik) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 66
+  },
+  {
+    "word": "lantern parade",
+    "translation_uz": "fonusli yurish",
+    "definition_en": "people carrying glowing lights at night",
+    "example_en": "Knowing 'lantern parade' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«lantern parade» (fonusli yurish) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 67
+  },
+  {
+    "word": "street carnival",
+    "translation_uz": "ko'cha karnavali",
+    "definition_en": "lively music, dance, and bright costumes",
+    "example_en": "Knowing 'street carnival' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«street carnival» (ko'cha karnavali) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 68
+  },
+  {
+    "word": "folk dance",
+    "translation_uz": "xalq raqsi",
+    "definition_en": "traditional group dance from local culture",
+    "example_en": "Knowing 'folk dance' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«folk dance» (xalq raqsi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 69
+  },
+  {
+    "word": "potluck dinner",
+    "translation_uz": "hamjihatlik ziyofati",
+    "definition_en": "dinner where every guest brings one dish",
+    "example_en": "Knowing 'potluck dinner' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«potluck dinner» (hamjihatlik ziyofati) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 70
+  },
+  {
+    "word": "barbecue grill",
+    "translation_uz": "mangal",
+    "definition_en": "outdoor rack cooking seasoned meat slowly",
+    "example_en": "Knowing 'barbecue grill' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«barbecue grill» (mangal) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 71
+  },
+  {
+    "word": "board night",
+    "translation_uz": "o'yin kechasi",
+    "definition_en": "evening playing strategy games with friends",
+    "example_en": "Knowing 'board night' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«board night» (o'yin kechasi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 72
+  },
+  {
+    "word": "movie night",
+    "translation_uz": "kino kechasi",
+    "definition_en": "watching favorite films together on sofas",
+    "example_en": "Knowing 'movie night' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«movie night» (kino kechasi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 73
+  },
+  {
+    "word": "karaoke bar",
+    "translation_uz": "karaoke",
+    "definition_en": "spot singing popular songs with lyrics",
+    "example_en": "Knowing 'karaoke bar' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«karaoke bar» (karaoke) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 74
+  },
+  {
+    "word": "book club",
+    "translation_uz": "kitob klubi",
+    "definition_en": "group reading and discussing one novel monthly",
+    "example_en": "Knowing 'book club' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«book club» (kitob klubi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 75
+  },
+  {
+    "word": "volunteer group",
+    "translation_uz": "ko'ngillilar guruhi",
+    "definition_en": "friends helping local parks or elders freely",
+    "example_en": "Knowing 'volunteer group' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«volunteer group» (ko'ngillilar guruhi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 76
+  },
+  {
+    "word": "charity run",
+    "translation_uz": "xayriya yugurishi",
+    "definition_en": "race raising money for a good cause",
+    "example_en": "Knowing 'charity run' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«charity run» (xayriya yugurishi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 77
+  },
+  {
+    "word": "community center",
+    "translation_uz": "mahalla markazi",
+    "definition_en": "public hall hosting local classes and events",
+    "example_en": "Knowing 'community center' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«community center» (mahalla markazi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 78
+  },
+  {
+    "word": "neighborhood watch",
+    "translation_uz": "mahalla posboni",
+    "definition_en": "neighbors helping keep their street safe",
+    "example_en": "Knowing 'neighborhood watch' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«neighborhood watch» (mahalla posboni) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 79
+  },
+  {
+    "word": "hospitality",
+    "translation_uz": "mehmondo'stlik",
+    "definition_en": "warm generous care shown to visiting guests",
+    "example_en": "Knowing 'hospitality' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«hospitality» (mehmondo'stlik) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 80
+  },
+  {
+    "word": "good manners",
+    "translation_uz": "yaxshi odob",
+    "definition_en": "polite habits showing care for others",
+    "example_en": "Knowing 'good manners' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«good manners» (yaxshi odob) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 81
+  },
+  {
+    "word": "table manners",
+    "translation_uz": "dasturxon odobi",
+    "definition_en": "polite behavior while eating a meal",
+    "example_en": "Knowing 'table manners' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«table manners» (dasturxon odobi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 82
+  },
+  {
+    "word": "eye contact",
+    "translation_uz": "ko'z aloqasi",
+    "definition_en": "looking warmly at someone while talking",
+    "example_en": "Knowing 'eye contact' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«eye contact» (ko'z aloqasi) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 83
+  },
+  {
+    "word": "firm handshake",
+    "translation_uz": "qat'iy qo'l siqish",
+    "definition_en": "confident polite greeting with right hand",
+    "example_en": "Knowing 'firm handshake' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«firm handshake» (qat'iy qo'l siqish) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 84
+  },
+  {
+    "word": "bow gently",
+    "translation_uz": "ta'zim qilmoq",
+    "definition_en": "lowering the head slightly in respect",
+    "example_en": "Knowing 'bow gently' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«bow gently» (ta'zim qilmoq) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 85
+  },
+  {
+    "word": "warm hug",
+    "translation_uz": "iliq quchoq",
+    "definition_en": "holding a loved one warmly in arms",
+    "example_en": "Knowing 'warm hug' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«warm hug» (iliq quchoq) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 86
+  },
+  {
+    "word": "thank-you note",
+    "translation_uz": "minnatdorchilik xati",
+    "definition_en": "a brief card appreciating a kind gift",
+    "example_en": "Knowing 'thank-you note' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«thank-you note» (minnatdorchilik xati) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 87
+  },
+  {
+    "word": "apology letter",
+    "translation_uz": "uzr xati",
+    "definition_en": "written note saying sorry sincerely",
+    "example_en": "Knowing 'apology letter' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«apology letter» (uzr xati) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 88
+  },
+  {
+    "word": "congratulations",
+    "translation_uz": "tabriklar",
+    "definition_en": "warm words celebrating someone's success",
+    "example_en": "Knowing 'congratulations' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«congratulations» (tabriklar) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 89
+  },
+  {
+    "word": "best wishes",
+    "translation_uz": "ezgu tilaklar",
+    "definition_en": "kind hopes sent for health and joy",
+    "example_en": "Knowing 'best wishes' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«best wishes» (ezgu tilaklar) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 90
+  },
+  {
+    "word": "safe travels",
+    "translation_uz": "yaxshi yetib boring",
+    "definition_en": "polite wish sent before a friend leaves",
+    "example_en": "Knowing 'safe travels' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«safe travels» (yaxshi yetib boring) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 91
+  },
+  {
+    "word": "get well soon",
+    "translation_uz": "tezroq sog'ayib keting",
+    "definition_en": "kind message wishing recovery from illness",
+    "example_en": "Knowing 'get well soon' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«get well soon» (tezroq sog'ayib keting) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 92
+  },
+  {
+    "word": "good luck charm",
+    "translation_uz": "omad tumori",
+    "definition_en": "a tiny object thought to bring luck",
+    "example_en": "Knowing 'good luck charm' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«good luck charm» (omad tumori) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 93
+  },
+  {
+    "word": "memorable night",
+    "translation_uz": "unutilmas kecha",
+    "definition_en": "an evening remembered warmly for years",
+    "example_en": "Knowing 'memorable night' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«memorable night» (unutilmas kecha) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 94
+  },
+  {
+    "word": "loud applause",
+    "translation_uz": "gulduros qarsaklar",
+    "definition_en": "strong clapping praising a great speech",
+    "example_en": "Knowing 'loud applause' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«loud applause» (gulduros qarsaklar) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 95
+  },
+  {
+    "word": "group photo",
+    "translation_uz": "jamoaviy surat",
+    "definition_en": "picture capturing all guests smiling together",
+    "example_en": "Knowing 'group photo' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«group photo» (jamoaviy surat) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 96
+  },
+  {
+    "word": "fond memory",
+    "translation_uz": "shirin xotira",
+    "definition_en": "a happy moment remembered with warmth",
+    "example_en": "Knowing 'fond memory' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«fond memory» (shirin xotira) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 97
+  },
+  {
+    "word": "kind gesture",
+    "translation_uz": "ezgu harakat",
+    "definition_en": "a small thoughtful act showing care",
+    "example_en": "Knowing 'kind gesture' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«kind gesture» (ezgu harakat) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 98
+  },
+  {
+    "word": "warm greeting",
+    "translation_uz": "samimiy salom",
+    "definition_en": "friendly words spoken upon meeting",
+    "example_en": "Knowing 'warm greeting' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«warm greeting» (samimiy salom) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 99
+  },
+  {
+    "word": "loyal companion",
+    "translation_uz": "sadoqatli hamroh",
+    "definition_en": "a faithful friend staying beside you",
+    "example_en": "Knowing 'loyal companion' helps you express ideas clearly about social life & celebrations.",
+    "example_uz": "«loyal companion» (sadoqatli hamroh) so'zini bilish ijtimoiy hayot va bayramlar haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 100
+  }
+]

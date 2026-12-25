@@ -1,0 +1,902 @@
+[
+  {
+    "word": "make a mistake",
+    "translation_uz": "xato qilmoq",
+    "definition_en": "do something wrong by accident",
+    "example_en": "We often use 'make a mistake' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «make a mistake» (xato qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 1
+  },
+  {
+    "word": "make friends",
+    "translation_uz": "do'st orttirmoq",
+    "definition_en": "meet and build new friendships",
+    "example_en": "We often use 'make friends' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «make friends» (do'st orttirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 2
+  },
+  {
+    "word": "make breakfast",
+    "translation_uz": "nonushta tayyorlamoq",
+    "definition_en": "cook the first meal of the day",
+    "example_en": "We often use 'make breakfast' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «make breakfast» (nonushta tayyorlamoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 3
+  },
+  {
+    "word": "make a wish",
+    "translation_uz": "tilak tilamoq",
+    "definition_en": "hope silently for something good",
+    "example_en": "We often use 'make a wish' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «make a wish» (tilak tilamoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 4
+  },
+  {
+    "word": "make a noise",
+    "translation_uz": "shovqin solmoq",
+    "definition_en": "create a loud unwanted sound",
+    "example_en": "We often use 'make a noise' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «make a noise» (shovqin solmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 5
+  },
+  {
+    "word": "make a phone call",
+    "translation_uz": "qo'ng'iroq qilmoq",
+    "definition_en": "ring someone using a telephone",
+    "example_en": "We often use 'make a phone call' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «make a phone call» (qo'ng'iroq qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 6
+  },
+  {
+    "word": "make plans",
+    "translation_uz": "reja tuzmoq",
+    "definition_en": "decide future activities together",
+    "example_en": "We often use 'make plans' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «make plans» (reja tuzmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 7
+  },
+  {
+    "word": "make sure",
+    "translation_uz": "ishonch hosil qilmoq",
+    "definition_en": "check carefully to be certain",
+    "example_en": "We often use 'make sure' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «make sure» (ishonch hosil qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 8
+  },
+  {
+    "word": "make the bed",
+    "translation_uz": "o'rinni yig'moq",
+    "definition_en": "tidy blankets and pillows neatly",
+    "example_en": "We often use 'make the bed' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «make the bed» (o'rinni yig'moq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 9
+  },
+  {
+    "word": "make a choice",
+    "translation_uz": "tanlov qilmoq",
+    "definition_en": "pick one option among several",
+    "example_en": "We often use 'make a choice' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «make a choice» (tanlov qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 10
+  },
+  {
+    "word": "do homework",
+    "translation_uz": "uy vazifasini qilmoq",
+    "definition_en": "complete assigned school exercises",
+    "example_en": "We often use 'do homework' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «do homework» (uy vazifasini qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 11
+  },
+  {
+    "word": "do the dishes",
+    "translation_uz": "idish yuvmoq",
+    "definition_en": "wash plates and cups after eating",
+    "example_en": "We often use 'do the dishes' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «do the dishes» (idish yuvmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 12
+  },
+  {
+    "word": "do the laundry",
+    "translation_uz": "kir yuvmoq",
+    "definition_en": "wash and fold dirty clothes",
+    "example_en": "We often use 'do the laundry' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «do the laundry» (kir yuvmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 13
+  },
+  {
+    "word": "do the shopping",
+    "translation_uz": "xarid qilmoq",
+    "definition_en": "buy food and items at stores",
+    "example_en": "We often use 'do the shopping' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «do the shopping» (xarid qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 14
+  },
+  {
+    "word": "do your best",
+    "translation_uz": "qo'ldan kelgancha harakat qilmoq",
+    "definition_en": "try as hard as you can",
+    "example_en": "We often use 'do your best' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «do your best» (qo'ldan kelgancha harakat qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 15
+  },
+  {
+    "word": "do a favor",
+    "translation_uz": "yordam qilmoq",
+    "definition_en": "perform a kind helpful act",
+    "example_en": "We often use 'do a favor' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «do a favor» (yordam qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 16
+  },
+  {
+    "word": "do exercise",
+    "translation_uz": "jismoniy mashq qilmoq",
+    "definition_en": "move actively to stay healthy",
+    "example_en": "We often use 'do exercise' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «do exercise» (jismoniy mashq qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 17
+  },
+  {
+    "word": "do housework",
+    "translation_uz": "uy ishlarini qilmoq",
+    "definition_en": "clean and organize home rooms",
+    "example_en": "We often use 'do housework' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «do housework» (uy ishlarini qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 18
+  },
+  {
+    "word": "do business",
+    "translation_uz": "biznes yuritmoq",
+    "definition_en": "trade goods or offer services",
+    "example_en": "We often use 'do business' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «do business» (biznes yuritmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 19
+  },
+  {
+    "word": "do research",
+    "translation_uz": "tadqiqot o'tkazmoq",
+    "definition_en": "study a topic to gather facts",
+    "example_en": "We often use 'do research' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «do research» (tadqiqot o'tkazmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 20
+  },
+  {
+    "word": "take a break",
+    "translation_uz": "tanaffus qilmoq",
+    "definition_en": "rest briefly during hard work",
+    "example_en": "We often use 'take a break' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «take a break» (tanaffus qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 21
+  },
+  {
+    "word": "take a shower",
+    "translation_uz": "dush qabul qilmoq",
+    "definition_en": "wash your body under running water",
+    "example_en": "We often use 'take a shower' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «take a shower» (dush qabul qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 22
+  },
+  {
+    "word": "take a bath",
+    "translation_uz": "vanna qabul qilmoq",
+    "definition_en": "relax inside a warm bathtub",
+    "example_en": "We often use 'take a bath' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «take a bath» (vanna qabul qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 23
+  },
+  {
+    "word": "take a walk",
+    "translation_uz": "sayr qilmoq",
+    "definition_en": "go outside walking for pleasure",
+    "example_en": "We often use 'take a walk' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «take a walk» (sayr qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 24
+  },
+  {
+    "word": "take a nap",
+    "translation_uz": "mizg'ib olmoq",
+    "definition_en": "sleep lightly for a short time",
+    "example_en": "We often use 'take a nap' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «take a nap» (mizg'ib olmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 25
+  },
+  {
+    "word": "take a photo",
+    "translation_uz": "suratga olmoq",
+    "definition_en": "capture an image with a camera",
+    "example_en": "We often use 'take a photo' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «take a photo» (suratga olmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 26
+  },
+  {
+    "word": "take notes",
+    "translation_uz": "qaydlar yozmoq",
+    "definition_en": "write key points during lessons",
+    "example_en": "We often use 'take notes' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «take notes» (qaydlar yozmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 27
+  },
+  {
+    "word": "take a taxi",
+    "translation_uz": "taksi chaqirmoq",
+    "definition_en": "ride in a hired city car",
+    "example_en": "We often use 'take a taxi' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «take a taxi» (taksi chaqirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 28
+  },
+  {
+    "word": "take medicine",
+    "translation_uz": "dori ichmoq",
+    "definition_en": "swallow pills to feel better",
+    "example_en": "We often use 'take medicine' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «take medicine» (dori ichmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 29
+  },
+  {
+    "word": "take a seat",
+    "translation_uz": "o'tirmoq",
+    "definition_en": "sit down comfortably in a chair",
+    "example_en": "We often use 'take a seat' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «take a seat» (o'tirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 30
+  },
+  {
+    "word": "have a look",
+    "translation_uz": "qarab ko'rmoq",
+    "definition_en": "check or inspect something quickly",
+    "example_en": "We often use 'have a look' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «have a look» (qarab ko'rmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 31
+  },
+  {
+    "word": "have a snack",
+    "translation_uz": "tamaddi qilmoq",
+    "definition_en": "eat a small light meal",
+    "example_en": "We often use 'have a snack' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «have a snack» (tamaddi qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 32
+  },
+  {
+    "word": "have a rest",
+    "translation_uz": "dam olmoq",
+    "definition_en": "stop working to recover energy",
+    "example_en": "We often use 'have a rest' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «have a rest» (dam olmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 33
+  },
+  {
+    "word": "have a chat",
+    "translation_uz": "suhbatlashmoq",
+    "definition_en": "talk casually with a friend",
+    "example_en": "We often use 'have a chat' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «have a chat» (suhbatlashmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 34
+  },
+  {
+    "word": "have a good time",
+    "translation_uz": "vaqtni yaxshi o'tkazmoq",
+    "definition_en": "enjoy yourself at an event",
+    "example_en": "We often use 'have a good time' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «have a good time» (vaqtni yaxshi o'tkazmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 35
+  },
+  {
+    "word": "have a headache",
+    "translation_uz": "boshi og'rimoq",
+    "definition_en": "feel pain inside your head",
+    "example_en": "We often use 'have a headache' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «have a headache» (boshi og'rimoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 36
+  },
+  {
+    "word": "have a cold",
+    "translation_uz": "shamollamoq",
+    "definition_en": "catch a mild runny nose virus",
+    "example_en": "We often use 'have a cold' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «have a cold» (shamollamoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 37
+  },
+  {
+    "word": "have fun",
+    "translation_uz": "xursand bo'lmoq",
+    "definition_en": "feel joyful while playing or chatting",
+    "example_en": "We often use 'have fun' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «have fun» (xursand bo'lmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 38
+  },
+  {
+    "word": "have lunch",
+    "translation_uz": "tushlik qilmoq",
+    "definition_en": "eat the midday meal together",
+    "example_en": "We often use 'have lunch' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «have lunch» (tushlik qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 39
+  },
+  {
+    "word": "have dinner",
+    "translation_uz": "kechki ovqat yemoq",
+    "definition_en": "eat the main evening meal",
+    "example_en": "We often use 'have dinner' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «have dinner» (kechki ovqat yemoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 40
+  },
+  {
+    "word": "go shopping",
+    "translation_uz": "xaridga bormoq",
+    "definition_en": "visit stores looking for goods",
+    "example_en": "We often use 'go shopping' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «go shopping» (xaridga bormoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 41
+  },
+  {
+    "word": "go swimming",
+    "translation_uz": "suzishga bormoq",
+    "definition_en": "visit a pool or beach to swim",
+    "example_en": "We often use 'go swimming' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «go swimming» (suzishga bormoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 42
+  },
+  {
+    "word": "go camping",
+    "translation_uz": "lagerga bormoq",
+    "definition_en": "sleep outdoors inside a tent",
+    "example_en": "We often use 'go camping' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «go camping» (lagerga bormoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 43
+  },
+  {
+    "word": "go fishing",
+    "translation_uz": "baliq oviga bormoq",
+    "definition_en": "head out to catch river fish",
+    "example_en": "We often use 'go fishing' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «go fishing» (baliq oviga bormoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 44
+  },
+  {
+    "word": "go sightseeing",
+    "translation_uz": "diqqatga sazovor joylarni ko'rmoq",
+    "definition_en": "visit famous places as a tourist",
+    "example_en": "We often use 'go sightseeing' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «go sightseeing» (diqqatga sazovor joylarni ko'rmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 45
+  },
+  {
+    "word": "go abroad",
+    "translation_uz": "chet elga bormoq",
+    "definition_en": "travel to another foreign country",
+    "example_en": "We often use 'go abroad' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «go abroad» (chet elga bormoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 46
+  },
+  {
+    "word": "go home",
+    "translation_uz": "uyga ketmoq",
+    "definition_en": "return to where you live",
+    "example_en": "We often use 'go home' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «go home» (uyga ketmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 47
+  },
+  {
+    "word": "go to sleep",
+    "translation_uz": "uxlashga ketmoq",
+    "definition_en": "close eyes and begin sleeping",
+    "example_en": "We often use 'go to sleep' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «go to sleep» (uxlashga ketmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 48
+  },
+  {
+    "word": "go online",
+    "translation_uz": "internetga kirmoq",
+    "definition_en": "connect to websites on a device",
+    "example_en": "We often use 'go online' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «go online» (internetga kirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 49
+  },
+  {
+    "word": "go jogging",
+    "translation_uz": "yugurishga chiqmoq",
+    "definition_en": "run slowly outdoors for fitness",
+    "example_en": "We often use 'go jogging' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «go jogging» (yugurishga chiqmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 50
+  },
+  {
+    "word": "get ready",
+    "translation_uz": "tayyorlanmoq",
+    "definition_en": "prepare clothes and bags to leave",
+    "example_en": "We often use 'get ready' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «get ready» (tayyorlanmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 51
+  },
+  {
+    "word": "get lost",
+    "translation_uz": "adashib qolmoq",
+    "definition_en": "lose your way in a new place",
+    "example_en": "We often use 'get lost' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «get lost» (adashib qolmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 52
+  },
+  {
+    "word": "get married",
+    "translation_uz": "turmush qurmoq",
+    "definition_en": "join together as husband and wife",
+    "example_en": "We often use 'get married' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «get married» (turmush qurmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 53
+  },
+  {
+    "word": "get dressed",
+    "translation_uz": "kiyinmoq",
+    "definition_en": "put on your clothes for the day",
+    "example_en": "We often use 'get dressed' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «get dressed» (kiyinmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 54
+  },
+  {
+    "word": "get better",
+    "translation_uz": "yaxshilanmoq",
+    "definition_en": "recover health or improve skill",
+    "example_en": "We often use 'get better' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «get better» (yaxshilanmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 55
+  },
+  {
+    "word": "get angry",
+    "translation_uz": "jahli chiqmoq",
+    "definition_en": "start feeling upset or mad",
+    "example_en": "We often use 'get angry' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «get angry» (jahli chiqmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 56
+  },
+  {
+    "word": "get tired",
+    "translation_uz": "charchamoq",
+    "definition_en": "begin running low on energy",
+    "example_en": "We often use 'get tired' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «get tired» (charchamoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 57
+  },
+  {
+    "word": "get home",
+    "translation_uz": "uyga yetib kelmoq",
+    "definition_en": "arrive back inside your house",
+    "example_en": "We often use 'get home' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «get home» (uyga yetib kelmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 58
+  },
+  {
+    "word": "get a job",
+    "translation_uz": "ishga kirmoq",
+    "definition_en": "be hired for paid employment",
+    "example_en": "We often use 'get a job' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «get a job» (ishga kirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 59
+  },
+  {
+    "word": "get a ticket",
+    "translation_uz": "chipta olmoq",
+    "definition_en": "buy entry for a bus or movie",
+    "example_en": "We often use 'get a ticket' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «get a ticket» (chipta olmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 60
+  },
+  {
+    "word": "catch a bus",
+    "translation_uz": "avtobusga ulgurmoq",
+    "definition_en": "reach and board a moving route bus",
+    "example_en": "We often use 'catch a bus' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «catch a bus» (avtobusga ulgurmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 61
+  },
+  {
+    "word": "catch a train",
+    "translation_uz": "poyezdga ulgurmoq",
+    "definition_en": "board a train before it departs",
+    "example_en": "We often use 'catch a train' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «catch a train» (poyezdga ulgurmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 62
+  },
+  {
+    "word": "catch a cold",
+    "translation_uz": "shamollab qolmoq",
+    "definition_en": "become ill with a seasonal virus",
+    "example_en": "We often use 'catch a cold' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «catch a cold» (shamollab qolmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 63
+  },
+  {
+    "word": "miss a flight",
+    "translation_uz": "parvozga kechikmoq",
+    "definition_en": "arrive too late for your plane",
+    "example_en": "We often use 'miss a flight' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «miss a flight» (parvozga kechikmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 64
+  },
+  {
+    "word": "miss a class",
+    "translation_uz": "darsni qoldirmoq",
+    "definition_en": "fail to attend a scheduled lesson",
+    "example_en": "We often use 'miss a class' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «miss a class» (darsni qoldirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 65
+  },
+  {
+    "word": "keep a secret",
+    "translation_uz": "sir saqlamoq",
+    "definition_en": "never share private news with others",
+    "example_en": "We often use 'keep a secret' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «keep a secret» (sir saqlamoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 66
+  },
+  {
+    "word": "keep in touch",
+    "translation_uz": "aloqada bo'lmoq",
+    "definition_en": "stay connected by call or message",
+    "example_en": "We often use 'keep in touch' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «keep in touch» (aloqada bo'lmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 67
+  },
+  {
+    "word": "keep a promise",
+    "translation_uz": "va'dani bajarmoq",
+    "definition_en": "do exactly what you said you would",
+    "example_en": "We often use 'keep a promise' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «keep a promise» (va'dani bajarmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 68
+  },
+  {
+    "word": "save money",
+    "translation_uz": "pul tejamoq",
+    "definition_en": "spend less so funds grow safely",
+    "example_en": "We often use 'save money' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «save money» (pul tejamoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 69
+  },
+  {
+    "word": "spend time",
+    "translation_uz": "vaqt o'tkazmoq",
+    "definition_en": "use hours doing a specific activity",
+    "example_en": "We often use 'spend time' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «spend time» (vaqt o'tkazmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 70
+  },
+  {
+    "word": "waste time",
+    "translation_uz": "vaqtni behuda sarflamoq",
+    "definition_en": "spend hours doing nothing useful",
+    "example_en": "We often use 'waste time' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «waste time» (vaqtni behuda sarflamoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 71
+  },
+  {
+    "word": "tell the truth",
+    "translation_uz": "rostini aytmoq",
+    "definition_en": "speak honestly without hiding facts",
+    "example_en": "We often use 'tell the truth' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «tell the truth» (rostini aytmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 72
+  },
+  {
+    "word": "tell a joke",
+    "translation_uz": "latifa aytmoq",
+    "definition_en": "share a funny story to laugh",
+    "example_en": "We often use 'tell a joke' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «tell a joke» (latifa aytmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 73
+  },
+  {
+    "word": "tell a lie",
+    "translation_uz": "yolg'on gapirmoq",
+    "definition_en": "say something untrue on purpose",
+    "example_en": "We often use 'tell a lie' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «tell a lie» (yolg'on gapirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 74
+  },
+  {
+    "word": "pay attention",
+    "translation_uz": "e'tibor bermoq",
+    "definition_en": "listen and watch very carefully",
+    "example_en": "We often use 'pay attention' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «pay attention» (e'tibor bermoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 75
+  },
+  {
+    "word": "break a record",
+    "translation_uz": "rekordni yangilamoq",
+    "definition_en": "achieve the best score ever seen",
+    "example_en": "We often use 'break a record' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «break a record» (rekordni yangilamoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 76
+  },
+  {
+    "word": "break a promise",
+    "translation_uz": "va'dani buzmoq",
+    "definition_en": "fail to do what you promised",
+    "example_en": "We often use 'break a promise' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «break a promise» (va'dani buzmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 77
+  },
+  {
+    "word": "fast food",
+    "translation_uz": "tez ovqat",
+    "definition_en": "quick meals served at burger shops",
+    "example_en": "We often use 'fast food' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «fast food» (tez ovqat) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 78
+  },
+  {
+    "word": "heavy rain",
+    "translation_uz": "kuchli yomg'ir",
+    "definition_en": "very thick falling rainwater storm",
+    "example_en": "We often use 'heavy rain' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «heavy rain» (kuchli yomg'ir) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 79
+  },
+  {
+    "word": "strong wind",
+    "translation_uz": "kuchli shamol",
+    "definition_en": "fast blowing air moving branches",
+    "example_en": "We often use 'strong wind' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «strong wind» (kuchli shamol) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 80
+  },
+  {
+    "word": "deep sleep",
+    "translation_uz": "chuqur uyqu",
+    "definition_en": "calm restful sleep without waking",
+    "example_en": "We often use 'deep sleep' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «deep sleep» (chuqur uyqu) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 81
+  },
+  {
+    "word": "good mood",
+    "translation_uz": "yaxshi kayfiyat",
+    "definition_en": "feeling cheerful, calm, and upbeat",
+    "example_en": "We often use 'good mood' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «good mood» (yaxshi kayfiyat) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 82
+  },
+  {
+    "word": "bad luck",
+    "translation_uz": "omadsizlik",
+    "definition_en": "an unlucky unhappy surprise event",
+    "example_en": "We often use 'bad luck' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «bad luck» (omadsizlik) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 83
+  },
+  {
+    "word": "free time",
+    "translation_uz": "bo'sh vaqt",
+    "definition_en": "hours with no work or classes",
+    "example_en": "We often use 'free time' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «free time» (bo'sh vaqt) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 84
+  },
+  {
+    "word": "big smile",
+    "translation_uz": "keng tabassum",
+    "definition_en": "a wide happy expression on face",
+    "example_en": "We often use 'big smile' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «big smile» (keng tabassum) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 85
+  },
+  {
+    "word": "loud voice",
+    "translation_uz": "baland ovoz",
+    "definition_en": "strong sound easy to hear far",
+    "example_en": "We often use 'loud voice' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «loud voice» (baland ovoz) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 86
+  },
+  {
+    "word": "soft pillow",
+    "translation_uz": "yumshoq yostiq",
+    "definition_en": "a gentle cushion for sleeping comfortably",
+    "example_en": "We often use 'soft pillow' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «soft pillow» (yumshoq yostiq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 87
+  },
+  {
+    "word": "warm coat",
+    "translation_uz": "issiq palto",
+    "definition_en": "a thick jacket made for winter",
+    "example_en": "We often use 'warm coat' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «warm coat» (issiq palto) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 88
+  },
+  {
+    "word": "fresh air",
+    "translation_uz": "toza havo",
+    "definition_en": "clean outdoor breeze good for lungs",
+    "example_en": "We often use 'fresh air' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «fresh air» (toza havo) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 89
+  },
+  {
+    "word": "cold drink",
+    "translation_uz": "sovuq ichimlik",
+    "definition_en": "chilled water or juice with ice",
+    "example_en": "We often use 'cold drink' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «cold drink» (sovuq ichimlik) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 90
+  },
+  {
+    "word": "hot tea",
+    "translation_uz": "issiq choy",
+    "definition_en": "freshly brewed warm tea in cups",
+    "example_en": "We often use 'hot tea' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «hot tea» (issiq choy) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 91
+  },
+  {
+    "word": "early start",
+    "translation_uz": "erta boshlash",
+    "definition_en": "beginning work or travel very early",
+    "example_en": "We often use 'early start' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «early start» (erta boshlash) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 92
+  },
+  {
+    "word": "late night",
+    "translation_uz": "kech tun",
+    "definition_en": "staying awake past midnight hours",
+    "example_en": "We often use 'late night' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «late night» (kech tun) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 93
+  },
+  {
+    "word": "long story",
+    "translation_uz": "uzun hikoya",
+    "definition_en": "an event taking many words to tell",
+    "example_en": "We often use 'long story' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «long story» (uzun hikoya) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 94
+  },
+  {
+    "word": "short walk",
+    "translation_uz": "qisqa sayr",
+    "definition_en": "a quick ten-minute stroll outside",
+    "example_en": "We often use 'short walk' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «short walk» (qisqa sayr) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 95
+  },
+  {
+    "word": "clear sky",
+    "translation_uz": "musaffo osmon",
+    "definition_en": "bright blue sky with zero clouds",
+    "example_en": "We often use 'clear sky' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «clear sky» (musaffo osmon) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 96
+  },
+  {
+    "word": "busy street",
+    "translation_uz": "gavjum ko'cha",
+    "definition_en": "a lively road full of cars",
+    "example_en": "We often use 'busy street' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «busy street» (gavjum ko'cha) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 97
+  },
+  {
+    "word": "quiet room",
+    "translation_uz": "tinch xona",
+    "definition_en": "a peaceful room with no noise",
+    "example_en": "We often use 'quiet room' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «quiet room» (tinch xona) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 98
+  },
+  {
+    "word": "kind heart",
+    "translation_uz": "mehribon yurak",
+    "definition_en": "a gentle caring nature toward all",
+    "example_en": "We often use 'kind heart' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «kind heart» (mehribon yurak) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 99
+  },
+  {
+    "word": "true friend",
+    "translation_uz": "haqiqiy do'st",
+    "definition_en": "a loyal person always beside you",
+    "example_en": "We often use 'true friend' when talking about useful everyday collocations.",
+    "example_uz": "Kundalik foydali iboralar haqida gapirganda «true friend» (haqiqiy do'st) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 100
+  }
+]

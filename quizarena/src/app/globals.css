@@ -1,0 +1,345 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* QuizArena Academic Slate, Cobalt & Signal Emerald — Light */
+    --qf-purple-primary: #1D4ED8;
+    --qf-purple-deep: #0F172A;
+    --qf-purple-dark: #1E3A8A;
+    --qf-purple-bright: #2563EB;
+    --qf-purple-gradient-mid: #2563EB;
+    --qf-purple-gradient-end: #3B82F6;
+    --qf-purple-light: #93C5FD;
+    --qf-lavender-soft: #EFF6FF;
+    --qf-lavender-tint: #DBEAFE;
+
+    --qf-emerald: #059669;
+    --qf-amber: #D97706;
+
+    --qf-gradient-primary: linear-gradient(135deg, #1D4ED8, #2563EB);
+    --qf-gradient-deep: linear-gradient(135deg, #0F172A, #1E3A8A);
+    --qf-gradient-soft: linear-gradient(135deg, #EFF6FF, #DBEAFE);
+
+    --background: 210 40% 98%;         /* #F8FAFC */
+    --foreground: 222 47% 11%;         /* #0F172A */
+    --card: 0 0% 100%;                 /* #FFFFFF */
+    --card-foreground: 222 47% 11%;    /* #0F172A */
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 224 76% 48%;            /* #1D4ED8 */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96%;          /* #F1F5F9 */
+    --secondary-foreground: 222 47% 11%;
+    --muted: 210 40% 96%;              /* #F1F5F9 */
+    --muted-foreground: 215 16% 47%;   /* #64748B */
+    --accent: 214 100% 97%;            /* #EFF6FF */
+    --accent-foreground: 224 76% 48%;  /* #1D4ED8 */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 91%;             /* #E2E8F0 */
+    --input: 213 27% 84%;              /* #CBD5E1 */
+    --ring: 224 76% 48%;
+    --radius: 1rem;
+
+    --shimmer-base: rgba(241, 245, 249, 0.95);
+    --shimmer-highlight: rgba(219, 234, 254, 0.7);
+  }
+
+  .dark {
+    /* QuizArena Academic Slate, Cobalt & Signal Emerald — Dark */
+    --qf-emerald: #10B981;
+    --qf-amber: #F59E0B;
+
+    --qf-gradient-primary: linear-gradient(135deg, #2563EB, #3B82F6);
+    --qf-gradient-deep: linear-gradient(135deg, #0B1120, #1E3A8A);
+    --qf-gradient-soft: linear-gradient(135deg, rgba(59, 130, 246, 0.16), rgba(37, 99, 235, 0.10));
+
+    --background: 222 47% 8%;          /* #0B1120 */
+    --foreground: 210 40% 98%;         /* #F8FAFC */
+    --card: 222 47% 11%;               /* #111827 */
+    --card-foreground: 210 40% 98%;
+    --popover: 217 33% 17%;            /* #1E293B */
+    --popover-foreground: 210 40% 98%;
+    --primary: 217 91% 60%;            /* #3B82F6 */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 217 33% 17%;          /* #1E293B */
+    --secondary-foreground: 214 32% 91%;
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;   /* #94A3B8 */
+    --accent: 217 33% 17%;
+    --accent-foreground: 213 94% 68%;  /* #60A5FA */
+    --destructive: 0 74% 58%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 215 28% 17%;             /* #1F2937 */
+    --input: 215 25% 27%;              /* #334155 */
+    --ring: 217 91% 60%;
+
+    --shimmer-base: rgba(30, 41, 59, 0.55);
+    --shimmer-highlight: rgba(59, 130, 246, 0.22);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+@layer utilities {
+  .bg-qf-primary {
+    background-image: var(--qf-gradient-primary);
+  }
+  .bg-qf-deep {
+    background-image: var(--qf-gradient-deep);
+  }
+  .bg-qf-soft {
+    background-image: var(--qf-gradient-soft);
+  }
+  .shadow-qf {
+    box-shadow: 0 8px 24px -8px rgba(29, 78, 216, 0.30);
+  }
+  .shadow-qf-card {
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 4px 16px -8px rgba(15, 23, 42, 0.08);
+  }
+}
+
+/* ---------- View Transition API Circular Theme Reveal ---------- */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 9999;
+}
+
+/* ---------- Skeleton Shimmer & Smooth Content Reveal ---------- */
+@keyframes qf-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.qf-skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--shimmer-base) 25%,
+    var(--shimmer-highlight) 50%,
+    var(--shimmer-base) 75%
+  );
+  background-size: 200% 100%;
+  animation: qf-shimmer 1.8s ease-in-out infinite;
+}
+
+@keyframes qf-content-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.qf-reveal-in {
+  animation: qf-content-in 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .qf-skeleton {
+    animation: none;
+  }
+  .qf-reveal-in {
+    animation: none;
+  }
+}
+
+
+/* ---------- 3D Flashcard Flip Animation ---------- */
+.qf-perspective {
+  perspective: 1200px;
+}
+
+.qf-flip-card {
+  position: relative;
+  width: 100%;
+  min-height: 360px;
+  transform-style: preserve-3d;
+  transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: pointer;
+}
+
+.qf-flip-card.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.qf-flip-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 1.25rem;
+}
+
+.qf-flip-back {
+  transform: rotateY(180deg);
+}
+
+/* ---------- Grammar Question Smooth Slide & Fade ---------- */
+@keyframes qf-slide-in-right {
+  from {
+    opacity: 0;
+    transform: translate3d(18px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes qf-slide-in-left {
+  from {
+    opacity: 0;
+    transform: translate3d(-18px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.qf-slide-next {
+  animation: qf-slide-in-right 340ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.qf-slide-prev {
+  animation: qf-slide-in-left 340ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .qf-flip-card {
+    transition: none;
+  }
+  .qf-slide-next,
+  .qf-slide-prev {
+    animation: none;
+  }
+}
+
+
+/* =====================================================================
+   QuizArena Test Customization — 15 Pure CSS Animation Effects
+   ===================================================================== */
+@keyframes qfAnimFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes qfAnimSlideUp {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes qfAnimSlideLeft {
+  from { opacity: 0; transform: translateX(30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes qfAnimSlideRight {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes qfAnimZoomIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes qfAnimSmoothScale {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes qfAnimFlipCard {
+  from { opacity: 0; transform: perspective(900px) rotateY(-14deg); }
+  to { opacity: 1; transform: perspective(900px) rotateY(0); }
+}
+@keyframes qfAnimSoftBounce {
+  0% { opacity: 0; transform: translateY(18px) scale(0.97); }
+  65% { opacity: 1; transform: translateY(-4px) scale(1.01); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes qfAnimBlurReveal {
+  from { opacity: 0; filter: blur(8px); transform: scale(0.99); }
+  to { opacity: 1; filter: blur(0); transform: scale(1); }
+}
+@keyframes qfAnimRotateIn {
+  from { opacity: 0; transform: rotate(-2deg) scale(0.96); }
+  to { opacity: 1; transform: rotate(0) scale(1); }
+}
+@keyframes qfAnimElasticEntrance {
+  0% { opacity: 0; transform: scale(0.88); }
+  55% { opacity: 1; transform: scale(1.03); }
+  80% { transform: scale(0.99); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes qfAnimGradientReveal {
+  from { opacity: 0; clip-path: inset(0 100% 0 0 round 16px); }
+  to { opacity: 1; clip-path: inset(0 0 0 0 round 16px); }
+}
+@keyframes qfAnimFloatingElements {
+  0% { opacity: 0; transform: translateY(14px); }
+  50% { opacity: 1; transform: translateY(-3px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes qfAnimSmoothMorph {
+  0% { opacity: 0; transform: scale(0.94, 1.04); border-radius: 28px; }
+  100% { opacity: 1; transform: scale(1, 1); border-radius: 16px; }
+}
+@keyframes qfAnimMinimalMotion {
+  from { opacity: 0.72; }
+  to { opacity: 1; }
+}
+
+.qf-anim-fade-in { animation: qfAnimFadeIn 320ms ease-out both; }
+.qf-anim-slide-up { animation: qfAnimSlideUp 380ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.qf-anim-slide-left { animation: qfAnimSlideLeft 360ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.qf-anim-slide-right { animation: qfAnimSlideRight 360ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.qf-anim-zoom-in { animation: qfAnimZoomIn 340ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.qf-anim-smooth-scale { animation: qfAnimSmoothScale 360ms ease-out both; }
+.qf-anim-flip-card { animation: qfAnimFlipCard 480ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.qf-anim-soft-bounce { animation: qfAnimSoftBounce 480ms ease-out both; }
+.qf-anim-blur-reveal { animation: qfAnimBlurReveal 420ms ease-out both; }
+.qf-anim-rotate-in { animation: qfAnimRotateIn 380ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.qf-anim-elastic-entrance { animation: qfAnimElasticEntrance 520ms ease-out both; }
+.qf-anim-gradient-reveal { animation: qfAnimGradientReveal 460ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.qf-anim-floating-elements { animation: qfAnimFloatingElements 500ms ease-in-out both; }
+.qf-anim-smooth-morph { animation: qfAnimSmoothMorph 420ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.qf-anim-minimal-motion { animation: qfAnimMinimalMotion 180ms ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .qf-anim-fade-in,
+  .qf-anim-slide-up,
+  .qf-anim-slide-left,
+  .qf-anim-slide-right,
+  .qf-anim-zoom-in,
+  .qf-anim-smooth-scale,
+  .qf-anim-flip-card,
+  .qf-anim-soft-bounce,
+  .qf-anim-blur-reveal,
+  .qf-anim-rotate-in,
+  .qf-anim-elastic-entrance,
+  .qf-anim-gradient-reveal,
+  .qf-anim-floating-elements,
+  .qf-anim-smooth-morph,
+  .qf-anim-minimal-motion {
+    animation: none !important;
+  }
+}

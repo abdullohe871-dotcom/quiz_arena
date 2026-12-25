@@ -1,0 +1,902 @@
+[
+  {
+    "word": "baker",
+    "translation_uz": "novvoy",
+    "definition_en": "a worker baking fresh bread every morning",
+    "example_en": "We often use 'baker' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «baker» (novvoy) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 1
+  },
+  {
+    "word": "bookseller",
+    "translation_uz": "kitob sotuvchi",
+    "definition_en": "a shop worker selling novels and textbooks",
+    "example_en": "We often use 'bookseller' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «bookseller» (kitob sotuvchi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 2
+  },
+  {
+    "word": "bricklayer",
+    "translation_uz": "g'isht teruvchi",
+    "definition_en": "a builder stacking bricks straight with mortar",
+    "example_en": "We often use 'bricklayer' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «bricklayer» (g'isht teruvchi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 3
+  },
+  {
+    "word": "carpenter",
+    "translation_uz": "duradgor",
+    "definition_en": "a craftsperson making tables and doors from wood",
+    "example_en": "We often use 'carpenter' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «carpenter» (duradgor) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 4
+  },
+  {
+    "word": "chef",
+    "translation_uz": "oshpaz",
+    "definition_en": "a trained cook leading a restaurant kitchen",
+    "example_en": "We often use 'chef' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «chef» (oshpaz) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 5
+  },
+  {
+    "word": "cleaner",
+    "translation_uz": "tozalovchi",
+    "definition_en": "a worker keeping rooms neat and spotless",
+    "example_en": "We often use 'cleaner' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «cleaner» (tozalovchi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 6
+  },
+  {
+    "word": "delivery driver",
+    "translation_uz": "yetkazib beruvchi",
+    "definition_en": "a driver bringing parcels directly to homes",
+    "example_en": "We often use 'delivery driver' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «delivery driver» (yetkazib beruvchi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 7
+  },
+  {
+    "word": "electrician",
+    "translation_uz": "elektrik",
+    "definition_en": "a technician installing and fixing power wires",
+    "example_en": "We often use 'electrician' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «electrician» (elektrik) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 8
+  },
+  {
+    "word": "farmer",
+    "translation_uz": "dehqon",
+    "definition_en": "a person growing crops and raising farm animals",
+    "example_en": "We often use 'farmer' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «farmer» (dehqon) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 9
+  },
+  {
+    "word": "firefighter",
+    "translation_uz": "o't o'chiruvchi",
+    "definition_en": "a brave rescuer putting out dangerous fires",
+    "example_en": "We often use 'firefighter' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «firefighter» (o't o'chiruvchi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 10
+  },
+  {
+    "word": "fisherman",
+    "translation_uz": "baliqchi",
+    "definition_en": "a worker catching fish from boats or rivers",
+    "example_en": "We often use 'fisherman' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «fisherman» (baliqchi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 11
+  },
+  {
+    "word": "florist worker",
+    "translation_uz": "gulchi",
+    "definition_en": "a person arranging bright flowers in a shop",
+    "example_en": "We often use 'florist worker' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «florist worker» (gulchi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 12
+  },
+  {
+    "word": "gardener",
+    "translation_uz": "bog'bon",
+    "definition_en": "a worker planting and caring for gardens",
+    "example_en": "We often use 'gardener' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «gardener» (bog'bon) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 13
+  },
+  {
+    "word": "hairdresser",
+    "translation_uz": "stilist",
+    "definition_en": "a specialist washing, cutting, and coloring hair",
+    "example_en": "We often use 'hairdresser' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «hairdresser» (stilist) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 14
+  },
+  {
+    "word": "janitor",
+    "translation_uz": "farrosh",
+    "definition_en": "a caretaker maintaining clean school hallways",
+    "example_en": "We often use 'janitor' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «janitor» (farrosh) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 15
+  },
+  {
+    "word": "jeweler",
+    "translation_uz": "zargar",
+    "definition_en": "a craftsperson shaping gold and silver rings",
+    "example_en": "We often use 'jeweler' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «jeweler» (zargar) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 16
+  },
+  {
+    "word": "miner",
+    "translation_uz": "konchi",
+    "definition_en": "a worker digging coal or ore underground",
+    "example_en": "We often use 'miner' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «miner» (konchi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 17
+  },
+  {
+    "word": "optician",
+    "translation_uz": "optik",
+    "definition_en": "a specialist checking eyes and fitting glasses",
+    "example_en": "We often use 'optician' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «optician» (optik) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 18
+  },
+  {
+    "word": "painter",
+    "translation_uz": "bo'yoqchi",
+    "definition_en": "a worker painting room walls or fine pictures",
+    "example_en": "We often use 'painter' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «painter» (bo'yoqchi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 19
+  },
+  {
+    "word": "paramedic",
+    "translation_uz": "tez yordam xodimi",
+    "definition_en": "an emergency medic giving care in ambulances",
+    "example_en": "We often use 'paramedic' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «paramedic» (tez yordam xodimi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 20
+  },
+  {
+    "word": "plasterer",
+    "translation_uz": "suvoqchi",
+    "definition_en": "a builder smoothing wet plaster onto walls",
+    "example_en": "We often use 'plasterer' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «plasterer» (suvoqchi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 21
+  },
+  {
+    "word": "police officer",
+    "translation_uz": "politsiyachi",
+    "definition_en": "an officer protecting safety and keeping order",
+    "example_en": "We often use 'police officer' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «police officer» (politsiyachi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 22
+  },
+  {
+    "word": "postman",
+    "translation_uz": "pochtachi",
+    "definition_en": "a carrier delivering letters to doorsteps",
+    "example_en": "We often use 'postman' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «postman» (pochtachi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 23
+  },
+  {
+    "word": "sailor",
+    "translation_uz": "dengizchi",
+    "definition_en": "a crew member working aboard ocean ships",
+    "example_en": "We often use 'sailor' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «sailor» (dengizchi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 24
+  },
+  {
+    "word": "scientist",
+    "translation_uz": "olim",
+    "definition_en": "a researcher studying nature through experiments",
+    "example_en": "We often use 'scientist' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «scientist» (olim) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 25
+  },
+  {
+    "word": "security guard",
+    "translation_uz": "qo'riqchi",
+    "definition_en": "a guard watching entrances and building safety",
+    "example_en": "We often use 'security guard' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «security guard» (qo'riqchi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 26
+  },
+  {
+    "word": "shopkeeper",
+    "translation_uz": "do'kondor",
+    "definition_en": "a small store owner serving local neighbors",
+    "example_en": "We often use 'shopkeeper' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «shopkeeper» (do'kondor) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 27
+  },
+  {
+    "word": "soldier",
+    "translation_uz": "askar",
+    "definition_en": "a trained member serving in the armed forces",
+    "example_en": "We often use 'soldier' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «soldier» (askar) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 28
+  },
+  {
+    "word": "taxi driver",
+    "translation_uz": "taksi haydovchisi",
+    "definition_en": "a driver taking passengers around the city",
+    "example_en": "We often use 'taxi driver' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «taxi driver» (taksi haydovchisi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 29
+  },
+  {
+    "word": "travel agent",
+    "translation_uz": "sayohat agenti",
+    "definition_en": "a planner booking flights, visas, and hotels",
+    "example_en": "We often use 'travel agent' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «travel agent» (sayohat agenti) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 30
+  },
+  {
+    "word": "vet",
+    "translation_uz": "veterinar",
+    "definition_en": "a doctor treating sick pets and farm animals",
+    "example_en": "We often use 'vet' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «vet» (veterinar) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 31
+  },
+  {
+    "word": "waiter",
+    "translation_uz": "ofitsiant",
+    "definition_en": "a server bringing food and drinks to tables",
+    "example_en": "We often use 'waiter' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «waiter» (ofitsiant) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 32
+  },
+  {
+    "word": "waitress",
+    "translation_uz": "ofitsiantka",
+    "definition_en": "a female server caring for restaurant guests",
+    "example_en": "We often use 'waitress' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «waitress» (ofitsiantka) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 33
+  },
+  {
+    "word": "welder",
+    "translation_uz": "payvandchi",
+    "definition_en": "a technician joining metal pieces with heat",
+    "example_en": "We often use 'welder' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «welder» (payvandchi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 34
+  },
+  {
+    "word": "office block",
+    "translation_uz": "ofis binosi",
+    "definition_en": "a tall building housing many company desks",
+    "example_en": "We often use 'office block' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «office block» (ofis binosi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 35
+  },
+  {
+    "word": "construction site",
+    "translation_uz": "qurilish maydoni",
+    "definition_en": "an active area where new buildings rise",
+    "example_en": "We often use 'construction site' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «construction site» (qurilish maydoni) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 36
+  },
+  {
+    "word": "power plant",
+    "translation_uz": "elektr stansiya",
+    "definition_en": "a large facility generating electrical power",
+    "example_en": "We often use 'power plant' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «power plant» (elektr stansiya) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 37
+  },
+  {
+    "word": "hard hat",
+    "translation_uz": "qurilish kaskasi",
+    "definition_en": "a tough helmet protecting workers on sites",
+    "example_en": "We often use 'hard hat' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «hard hat» (qurilish kaskasi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 38
+  },
+  {
+    "word": "safety vest",
+    "translation_uz": "himoya nimchasi",
+    "definition_en": "a bright jacket helping drivers spot workers",
+    "example_en": "We often use 'safety vest' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «safety vest» (himoya nimchasi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 39
+  },
+  {
+    "word": "work gloves",
+    "translation_uz": "ish qo'lqoplari",
+    "definition_en": "thick gloves shielding hands from rough tools",
+    "example_en": "We often use 'work gloves' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «work gloves» (ish qo'lqoplari) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 40
+  },
+  {
+    "word": "drill machine",
+    "translation_uz": "drel",
+    "definition_en": "a power tool spinning bits to make holes",
+    "example_en": "We often use 'drill machine' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «drill machine» (drel) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 41
+  },
+  {
+    "word": "saw blade",
+    "translation_uz": "arra",
+    "definition_en": "a toothed metal tool used to cut wood",
+    "example_en": "We often use 'saw blade' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «saw blade» (arra) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 42
+  },
+  {
+    "word": "tape roll",
+    "translation_uz": "skotch",
+    "definition_en": "a sticky strip used for sealing cardboard boxes",
+    "example_en": "We often use 'tape roll' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «tape roll» (skotch) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 43
+  },
+  {
+    "word": "sandpaper",
+    "translation_uz": "qum qog'oz",
+    "definition_en": "rough paper used to polish wooden edges",
+    "example_en": "We often use 'sandpaper' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «sandpaper» (qum qog'oz) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 44
+  },
+  {
+    "word": "level tool",
+    "translation_uz": "tarozi chizg'ich",
+    "definition_en": "a bubble bar checking if shelves are flat",
+    "example_en": "We often use 'level tool' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «level tool» (tarozi chizg'ich) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 45
+  },
+  {
+    "word": "crowbar",
+    "translation_uz": "lom",
+    "definition_en": "a strong metal bar used to lift heavy boards",
+    "example_en": "We often use 'crowbar' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «crowbar» (lom) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 46
+  },
+  {
+    "word": "chisel",
+    "translation_uz": "iskana",
+    "definition_en": "a sharp flat blade for carving neat wood grooves",
+    "example_en": "We often use 'chisel' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «chisel» (iskana) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 47
+  },
+  {
+    "word": "shovel",
+    "translation_uz": "belkurak",
+    "definition_en": "a wide scoop tool used to dig loose soil",
+    "example_en": "We often use 'shovel' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «shovel» (belkurak) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 48
+  },
+  {
+    "word": "rake",
+    "translation_uz": "xaskash",
+    "definition_en": "a long toothed tool for gathering dry leaves",
+    "example_en": "We often use 'rake' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «rake» (xaskash) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 49
+  },
+  {
+    "word": "hoe",
+    "translation_uz": "ketmon",
+    "definition_en": "a curved garden blade for weeding soft earth",
+    "example_en": "We often use 'hoe' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «hoe» (ketmon) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 50
+  },
+  {
+    "word": "pruning shears",
+    "translation_uz": "bog' qaychisi",
+    "definition_en": "strong small scissors for cutting plant stems",
+    "example_en": "We often use 'pruning shears' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «pruning shears» (bog' qaychisi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 51
+  },
+  {
+    "word": "watering can",
+    "translation_uz": "suv sepgich",
+    "definition_en": "a spouted jug used to water potted flowers",
+    "example_en": "We often use 'watering can' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «watering can» (suv sepgich) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 52
+  },
+  {
+    "word": "glue gun",
+    "translation_uz": "yelim pistoleti",
+    "definition_en": "a heated tool melting sticks of strong glue",
+    "example_en": "We often use 'glue gun' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «glue gun» (yelim pistoleti) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 53
+  },
+  {
+    "word": "utility knife",
+    "translation_uz": "qurilish pichog'i",
+    "definition_en": "a sliding sharp blade for cutting thick boxes",
+    "example_en": "We often use 'utility knife' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «utility knife» (qurilish pichog'i) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 54
+  },
+  {
+    "word": "wire cutter",
+    "translation_uz": "sim qirqgich",
+    "definition_en": "small sharp pliers made for snipping wires",
+    "example_en": "We often use 'wire cutter' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «wire cutter» (sim qirqgich) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 55
+  },
+  {
+    "word": "paint roller",
+    "translation_uz": "valik",
+    "definition_en": "a spinning soft tube for painting wide walls",
+    "example_en": "We often use 'paint roller' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «paint roller» (valik) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 56
+  },
+  {
+    "word": "step ladder",
+    "translation_uz": "kichik narvon",
+    "definition_en": "a short folding frame for reaching top shelves",
+    "example_en": "We often use 'step ladder' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «step ladder» (kichik narvon) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 57
+  },
+  {
+    "word": "screw",
+    "translation_uz": "vint",
+    "definition_en": "a metal fastener twisted neatly into wood",
+    "example_en": "We often use 'screw' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «screw» (vint) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 58
+  },
+  {
+    "word": "bolt",
+    "translation_uz": "bolt",
+    "definition_en": "a thick metal rod fastened with a square nut",
+    "example_en": "We often use 'bolt' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «bolt» (bolt) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 59
+  },
+  {
+    "word": "nut fastener",
+    "translation_uz": "gayka",
+    "definition_en": "a small metal ring twisting onto a bolt",
+    "example_en": "We often use 'nut fastener' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «nut fastener» (gayka) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 60
+  },
+  {
+    "word": "washer ring",
+    "translation_uz": "shayba",
+    "definition_en": "a flat metal disc spreading pressure under bolts",
+    "example_en": "We often use 'washer ring' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «washer ring» (shayba) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 61
+  },
+  {
+    "word": "bracket",
+    "translation_uz": "kronshteyn",
+    "definition_en": "an angled support holding shelves firmly up",
+    "example_en": "We often use 'bracket' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «bracket» (kronshteyn) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 62
+  },
+  {
+    "word": "clamp",
+    "translation_uz": "qisqich asbob",
+    "definition_en": "a tight gripping tool holding glued wood still",
+    "example_en": "We often use 'clamp' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «clamp» (qisqich asbob) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 63
+  },
+  {
+    "word": "anvil",
+    "translation_uz": "sandon",
+    "definition_en": "a heavy iron block used by blacksmiths",
+    "example_en": "We often use 'anvil' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «anvil» (sandon) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 64
+  },
+  {
+    "word": "trowel",
+    "translation_uz": "kurakcha asbob",
+    "definition_en": "a flat small blade spreading cement neatly",
+    "example_en": "We often use 'trowel' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «trowel» (kurakcha asbob) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 65
+  },
+  {
+    "word": "mallet",
+    "translation_uz": "yog'och bolg'a",
+    "definition_en": "a soft-headed hammer gentle on delicate wood",
+    "example_en": "We often use 'mallet' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «mallet» (yog'och bolg'a) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 66
+  },
+  {
+    "word": "plunger",
+    "translation_uz": "vantuz",
+    "definition_en": "a rubber suction cup clearing blocked sinks",
+    "example_en": "We often use 'plunger' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «plunger» (vantuz) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 67
+  },
+  {
+    "word": "sewer pipe",
+    "translation_uz": "kanalizatsiya quvuri",
+    "definition_en": "a wide underground pipe carrying waste water",
+    "example_en": "We often use 'sewer pipe' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «sewer pipe» (kanalizatsiya quvuri) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 68
+  },
+  {
+    "word": "brick",
+    "translation_uz": "g'isht",
+    "definition_en": "a hard baked clay block used in walls",
+    "example_en": "We often use 'brick' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «brick» (g'isht) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 69
+  },
+  {
+    "word": "cement",
+    "translation_uz": "sement",
+    "definition_en": "a gray powder mixing with water to harden",
+    "example_en": "We often use 'cement' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «cement» (sement) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 70
+  },
+  {
+    "word": "steel beam",
+    "translation_uz": "po'lat balka",
+    "definition_en": "a heavy strong bar supporting tall floors",
+    "example_en": "We often use 'steel beam' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «steel beam» (po'lat balka) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 71
+  },
+  {
+    "word": "wire cable",
+    "translation_uz": "kabel",
+    "definition_en": "a thick insulated bundle carrying electricity",
+    "example_en": "We often use 'wire cable' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «wire cable» (kabel) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 72
+  },
+  {
+    "word": "fuse box",
+    "translation_uz": "elektr shit",
+    "definition_en": "a wall panel controlling household power circuits",
+    "example_en": "We often use 'fuse box' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «fuse box» (elektr shit) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 73
+  },
+  {
+    "word": "generator",
+    "translation_uz": "generator",
+    "definition_en": "a backup machine producing power during outages",
+    "example_en": "We often use 'generator' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «generator» (generator) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 74
+  },
+  {
+    "word": "toolkit",
+    "translation_uz": "asboblar to'plami",
+    "definition_en": "a handy bag containing basic repair tools",
+    "example_en": "We often use 'toolkit' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «toolkit» (asboblar to'plami) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 75
+  },
+  {
+    "word": "car mechanic",
+    "translation_uz": "avto mexanik",
+    "definition_en": "a technician fixing cars in a garage",
+    "example_en": "We often use 'car mechanic' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «car mechanic» (avto mexanik) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 76
+  },
+  {
+    "word": "auto shop",
+    "translation_uz": "avtoservis",
+    "definition_en": "a garage where cars are checked and repaired",
+    "example_en": "We often use 'auto shop' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «auto shop» (avtoservis) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 77
+  },
+  {
+    "word": "dental nurse",
+    "translation_uz": "stomatolog yordamchisi",
+    "definition_en": "an assistant helping a dentist during checkups",
+    "example_en": "We often use 'dental nurse' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «dental nurse» (stomatolog yordamchisi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 78
+  },
+  {
+    "word": "tour guide",
+    "translation_uz": "gid",
+    "definition_en": "a specialist showing visitors around landmarks",
+    "example_en": "We often use 'tour guide' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «tour guide» (gid) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 79
+  },
+  {
+    "word": "flight attendant",
+    "translation_uz": "styuardessa",
+    "definition_en": "crew helping passengers stay safe on planes",
+    "example_en": "We often use 'flight attendant' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «flight attendant» (styuardessa) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 80
+  },
+  {
+    "word": "lifeguard",
+    "translation_uz": "qutqaruvchi",
+    "definition_en": "a swimmer watching beaches and pools for safety",
+    "example_en": "We often use 'lifeguard' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «lifeguard» (qutqaruvchi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 81
+  },
+  {
+    "word": "hair salon",
+    "translation_uz": "sartaroshxona",
+    "definition_en": "a local shop where hair is cut and styled",
+    "example_en": "We often use 'hair salon' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «hair salon» (sartaroshxona) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 82
+  },
+  {
+    "word": "hardware store",
+    "translation_uz": "qurilish do'koni",
+    "definition_en": "a store selling nails, paint, and hand tools",
+    "example_en": "We often use 'hardware store' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «hardware store» (qurilish do'koni) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 83
+  },
+  {
+    "word": "print shop",
+    "translation_uz": "bosmaxona",
+    "definition_en": "a small business printing posters and booklets",
+    "example_en": "We often use 'print shop' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «print shop» (bosmaxona) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 84
+  },
+  {
+    "word": "call center",
+    "translation_uz": "aloqa markazi",
+    "definition_en": "an office answering customer phone calls",
+    "example_en": "We often use 'call center' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «call center» (aloqa markazi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 85
+  },
+  {
+    "word": "night shift",
+    "translation_uz": "tungi smena",
+    "definition_en": "working hours scheduled during the late night",
+    "example_en": "We often use 'night shift' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «night shift» (tungi smena) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 86
+  },
+  {
+    "word": "day shift",
+    "translation_uz": "kunduzgi smena",
+    "definition_en": "working hours scheduled during normal daylight",
+    "example_en": "We often use 'day shift' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «day shift» (kunduzgi smena) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 87
+  },
+  {
+    "word": "part-time job",
+    "translation_uz": "yarim kunlik ish",
+    "definition_en": "employment requiring fewer hours each week",
+    "example_en": "We often use 'part-time job' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «part-time job» (yarim kunlik ish) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 88
+  },
+  {
+    "word": "full-time job",
+    "translation_uz": "to'liq kunlik ish",
+    "definition_en": "employment working standard weekly hours",
+    "example_en": "We often use 'full-time job' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «full-time job» (to'liq kunlik ish) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 89
+  },
+  {
+    "word": "tool belt",
+    "translation_uz": "asboblar kamari",
+    "definition_en": "a sturdy belt holding hammers and screwdrivers",
+    "example_en": "We often use 'tool belt' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «tool belt» (asboblar kamari) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 90
+  },
+  {
+    "word": "work bench",
+    "translation_uz": "ish stoli",
+    "definition_en": "a heavy wooden table for cutting and repairs",
+    "example_en": "We often use 'work bench' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «work bench» (ish stoli) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 91
+  },
+  {
+    "word": "safety goggles",
+    "translation_uz": "himoya ko'zoynagi",
+    "definition_en": "clear glasses protecting eyes from sparks",
+    "example_en": "We often use 'safety goggles' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «safety goggles» (himoya ko'zoynagi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 92
+  },
+  {
+    "word": "earplugs",
+    "translation_uz": "quloq tiqich",
+    "definition_en": "soft foam plugs reducing loud machine noise",
+    "example_en": "We often use 'earplugs' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «earplugs» (quloq tiqich) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 93
+  },
+  {
+    "word": "steel-toe boot",
+    "translation_uz": "temir uchli etik",
+    "definition_en": "sturdy work shoes protecting toes from weight",
+    "example_en": "We often use 'steel-toe boot' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «steel-toe boot» (temir uchli etik) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 94
+  },
+  {
+    "word": "power drill",
+    "translation_uz": "elektr drel",
+    "definition_en": "a cordless machine drilling neat screw holes",
+    "example_en": "We often use 'power drill' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «power drill» (elektr drel) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 95
+  },
+  {
+    "word": "hand saw",
+    "translation_uz": "qo'l arrasi",
+    "definition_en": "a manual blade tool for cutting wood planks",
+    "example_en": "We often use 'hand saw' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «hand saw» (qo'l arrasi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 96
+  },
+  {
+    "word": "paint tray",
+    "translation_uz": "bo'yoq idishi",
+    "definition_en": "a flat sloped tray holding wet wall paint",
+    "example_en": "We often use 'paint tray' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «paint tray» (bo'yoq idishi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 97
+  },
+  {
+    "word": "masking tape",
+    "translation_uz": "qog'oz skotch",
+    "definition_en": "easy-peel tape protecting edges while painting",
+    "example_en": "We often use 'masking tape' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «masking tape» (qog'oz skotch) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 98
+  },
+  {
+    "word": "bubble level",
+    "translation_uz": "suvli tarozi",
+    "definition_en": "a straight tool showing horizontal balance",
+    "example_en": "We often use 'bubble level' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «bubble level» (suvli tarozi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 99
+  },
+  {
+    "word": "duct tape",
+    "translation_uz": "kuchli yopishqoq lenta",
+    "definition_en": "strong cloth-backed tape for quick repairs",
+    "example_en": "We often use 'duct tape' when talking about workplaces, trades & tools.",
+    "example_uz": "Kasblar, ish joylari va asboblar haqida gapirganda «duct tape» (kuchli yopishqoq lenta) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 100
+  }
+]

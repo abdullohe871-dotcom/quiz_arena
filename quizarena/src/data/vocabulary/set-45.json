@@ -1,0 +1,902 @@
+[
+  {
+    "word": "flower seed",
+    "translation_uz": "gul urug'i",
+    "definition_en": "tiny hard grain growing into flowers",
+    "example_en": "Knowing 'flower seed' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«flower seed» (gul urug'i) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 1
+  },
+  {
+    "word": "vegetable patch",
+    "translation_uz": "sabzavot polizi",
+    "definition_en": "garden bed planted with fresh crops",
+    "example_en": "Knowing 'vegetable patch' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«vegetable patch» (sabzavot polizi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 2
+  },
+  {
+    "word": "herb garden",
+    "translation_uz": "ko'katlar bog'i",
+    "definition_en": "sunny box growing mint and basil",
+    "example_en": "Knowing 'herb garden' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«herb garden» (ko'katlar bog'i) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 3
+  },
+  {
+    "word": "raised bed",
+    "translation_uz": "baland ekish qutisi",
+    "definition_en": "framed wooden soil box for easy gardening",
+    "example_en": "Knowing 'raised bed' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«raised bed» (baland ekish qutisi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 4
+  },
+  {
+    "word": "potting soil",
+    "translation_uz": "gul tuprog'i",
+    "definition_en": "soft rich earth mixed for indoor pots",
+    "example_en": "Knowing 'potting soil' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«potting soil» (gul tuprog'i) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 5
+  },
+  {
+    "word": "compost bin",
+    "translation_uz": "kompost qutisi",
+    "definition_en": "container turning food scraps into soil",
+    "example_en": "Knowing 'compost bin' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«compost bin» (kompost qutisi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 6
+  },
+  {
+    "word": "natural mulch",
+    "translation_uz": "tabiiy qoplama",
+    "definition_en": "bark chips keeping roots cool and damp",
+    "example_en": "Knowing 'natural mulch' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«natural mulch» (tabiiy qoplama) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 7
+  },
+  {
+    "word": "plant food",
+    "translation_uz": "o'simlik o'g'iti",
+    "definition_en": "nutrients helping leaves grow green and strong",
+    "example_en": "Knowing 'plant food' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«plant food» (o'simlik o'g'iti) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 8
+  },
+  {
+    "word": "organic fertilizer",
+    "translation_uz": "organik o'g'it",
+    "definition_en": "safe natural feed enriching tired dirt",
+    "example_en": "Knowing 'organic fertilizer' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«organic fertilizer» (organik o'g'it) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 9
+  },
+  {
+    "word": "root system",
+    "translation_uz": "ildiz tizimi",
+    "definition_en": "underground network drinking water and minerals",
+    "example_en": "Knowing 'root system' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«root system» (ildiz tizimi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 10
+  },
+  {
+    "word": "main stem",
+    "translation_uz": "asosiy poya",
+    "definition_en": "sturdy stalk holding leaves up high",
+    "example_en": "Knowing 'main stem' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«main stem» (asosiy poya) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 11
+  },
+  {
+    "word": "leaf vein",
+    "translation_uz": "barg tomiri",
+    "definition_en": "thin tubes carrying water across leaves",
+    "example_en": "Knowing 'leaf vein' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«leaf vein» (barg tomiri) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 12
+  },
+  {
+    "word": "flower bud",
+    "translation_uz": "g'uncha",
+    "definition_en": "closed young blossom ready to open",
+    "example_en": "Knowing 'flower bud' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«flower bud» (g'uncha) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 13
+  },
+  {
+    "word": "soft petal",
+    "translation_uz": "gul yaprog'i",
+    "definition_en": "colorful delicate outer leaf of flower",
+    "example_en": "Knowing 'soft petal' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«soft petal» (gul yaprog'i) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 14
+  },
+  {
+    "word": "yellow pollen",
+    "translation_uz": "gul changi",
+    "definition_en": "fine powder moved by busy bees",
+    "example_en": "Knowing 'yellow pollen' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«yellow pollen» (gul changi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 15
+  },
+  {
+    "word": "nectar drop",
+    "translation_uz": "nektar",
+    "definition_en": "sweet juice attracting bees and butterflies",
+    "example_en": "Knowing 'nectar drop' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«nectar drop» (nektar) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 16
+  },
+  {
+    "word": "seed pod",
+    "translation_uz": "urug' qutichasi",
+    "definition_en": "dry shell holding ripe future seeds",
+    "example_en": "Knowing 'seed pod' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«seed pod» (urug' qutichasi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 17
+  },
+  {
+    "word": "tree bark",
+    "translation_uz": "daraxt po'stlog'i",
+    "definition_en": "tough rough outer skin protecting trunks",
+    "example_en": "Knowing 'tree bark' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«tree bark» (daraxt po'stlog'i) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 18
+  },
+  {
+    "word": "tree ring",
+    "translation_uz": "daraxt halqasi",
+    "definition_en": "yearly growth circle inside cut trunks",
+    "example_en": "Knowing 'tree ring' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«tree ring» (daraxt halqasi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 19
+  },
+  {
+    "word": "deep shade",
+    "translation_uz": "qalin soya",
+    "definition_en": "cool dark spot shielded from sunlight",
+    "example_en": "Knowing 'deep shade' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«deep shade» (qalin soya) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 20
+  },
+  {
+    "word": "full sun",
+    "translation_uz": "to'liq quyosh",
+    "definition_en": "bright garden area getting six hours light",
+    "example_en": "Knowing 'full sun' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«full sun» (to'liq quyosh) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 21
+  },
+  {
+    "word": "partial shade",
+    "translation_uz": "yarim soya",
+    "definition_en": "spot getting gentle morning sun only",
+    "example_en": "Knowing 'partial shade' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«partial shade» (yarim soya) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 22
+  },
+  {
+    "word": "drip irrigation",
+    "translation_uz": "tomchilatib sug'orish",
+    "definition_en": "slow tube watering straight at roots",
+    "example_en": "Knowing 'drip irrigation' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«drip irrigation» (tomchilatib sug'orish) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 23
+  },
+  {
+    "word": "garden hose",
+    "translation_uz": "bog' shlangi",
+    "definition_en": "long rubber pipe spraying water outdoors",
+    "example_en": "Knowing 'garden hose' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«garden hose» (bog' shlangi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 24
+  },
+  {
+    "word": "sprinkler head",
+    "translation_uz": "purkagich",
+    "definition_en": "nozzle spinning water evenly over lawns",
+    "example_en": "Knowing 'sprinkler head' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«sprinkler head» (purkagich) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 25
+  },
+  {
+    "word": "deep watering",
+    "translation_uz": "chuqur sug'orish",
+    "definition_en": "soaking soil thoroughly twice every week",
+    "example_en": "Knowing 'deep watering' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«deep watering» (chuqur sug'orish) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 26
+  },
+  {
+    "word": "plant cutting",
+    "translation_uz": "qalamcha",
+    "definition_en": "small snipped branch grown into new plant",
+    "example_en": "Knowing 'plant cutting' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«plant cutting» (qalamcha) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 27
+  },
+  {
+    "word": "sprout shoot",
+    "translation_uz": "nihol",
+    "definition_en": "tiny first green stem exiting soil",
+    "example_en": "Knowing 'sprout shoot' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«sprout shoot» (nihol) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 28
+  },
+  {
+    "word": "seedling tray",
+    "translation_uz": "ko'chat qutisi",
+    "definition_en": "small grid starting seeds safely indoors",
+    "example_en": "Knowing 'seedling tray' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«seedling tray» (ko'chat qutisi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 29
+  },
+  {
+    "word": "repot plant",
+    "translation_uz": "boshqa tuvakka ko'chirish",
+    "definition_en": "moving a grown plant to bigger pot",
+    "example_en": "Knowing 'repot plant' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«repot plant» (boshqa tuvakka ko'chirish) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 30
+  },
+  {
+    "word": "trim hedges",
+    "translation_uz": "buta qirqish",
+    "definition_en": "shaping green garden bushes cleanly",
+    "example_en": "Knowing 'trim hedges' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«trim hedges» (buta qirqish) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 31
+  },
+  {
+    "word": "deadhead blooms",
+    "translation_uz": "qurigan gullarni uzish",
+    "definition_en": "snipping faded flowers to spark new buds",
+    "example_en": "Knowing 'deadhead blooms' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«deadhead blooms» (qurigan gullarni uzish) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 32
+  },
+  {
+    "word": "pull weeds",
+    "translation_uz": "begona o'tlarni yulish",
+    "definition_en": "removing unwanted plants stealing soil water",
+    "example_en": "Knowing 'pull weeds' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«pull weeds» (begona o'tlarni yulish) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 33
+  },
+  {
+    "word": "rake leaves",
+    "translation_uz": "xazon tozalash",
+    "definition_en": "gathering fallen autumn leaves off grass",
+    "example_en": "Knowing 'rake leaves' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«rake leaves» (xazon tozalash) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 34
+  },
+  {
+    "word": "mow lawn",
+    "translation_uz": "maysa o'rish",
+    "definition_en": "cutting backyard grass short and neat",
+    "example_en": "Knowing 'mow lawn' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«mow lawn» (maysa o'rish) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 35
+  },
+  {
+    "word": "sow seeds",
+    "translation_uz": "urug' sepish",
+    "definition_en": "scattering seeds gently into damp rows",
+    "example_en": "Knowing 'sow seeds' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«sow seeds» (urug' sepish) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 36
+  },
+  {
+    "word": "harvest crop",
+    "translation_uz": "hosil yig'ish",
+    "definition_en": "picking ripe fruit or vegetables cleanly",
+    "example_en": "Knowing 'harvest crop' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«harvest crop» (hosil yig'ish) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 37
+  },
+  {
+    "word": "blooming season",
+    "translation_uz": "gullash mavsumi",
+    "definition_en": "weeks when garden bursts with color",
+    "example_en": "Knowing 'blooming season' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«blooming season» (gullash mavsumi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 38
+  },
+  {
+    "word": "evergreen tree",
+    "translation_uz": "doim yashil daraxt",
+    "definition_en": "tree keeping green needles all winter",
+    "example_en": "Knowing 'evergreen tree' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«evergreen tree» (doim yashil daraxt) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 39
+  },
+  {
+    "word": "deciduous tree",
+    "translation_uz": "barg to'kuvchi daraxt",
+    "definition_en": "tree dropping yellow leaves every autumn",
+    "example_en": "Knowing 'deciduous tree' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«deciduous tree» (barg to'kuvchi daraxt) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 40
+  },
+  {
+    "word": "apple orchard",
+    "translation_uz": "olma bog'i",
+    "definition_en": "wide rows of fruit-bearing apple trees",
+    "example_en": "Knowing 'apple orchard' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«apple orchard» (olma bog'i) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 41
+  },
+  {
+    "word": "olive grove",
+    "translation_uz": "zaytunzor",
+    "definition_en": "sunny hillside planted with olive trees",
+    "example_en": "Knowing 'olive grove' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«olive grove» (zaytunzor) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 42
+  },
+  {
+    "word": "vineyard",
+    "translation_uz": "uzumzor",
+    "definition_en": "neat rows growing grapes for harvest",
+    "example_en": "Knowing 'vineyard' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«vineyard» (uzumzor) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 43
+  },
+  {
+    "word": "climbing vine",
+    "translation_uz": "chirmovuq",
+    "definition_en": "long plant curling upward along fences",
+    "example_en": "Knowing 'climbing vine' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«climbing vine» (chirmovuq) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 44
+  },
+  {
+    "word": "cactus spine",
+    "translation_uz": "kaktus tikani",
+    "definition_en": "sharp needle protecting desert water storage",
+    "example_en": "Knowing 'cactus spine' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«cactus spine» (kaktus tikani) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 45
+  },
+  {
+    "word": "fern leaf",
+    "translation_uz": "qirqquloq",
+    "definition_en": "feathery green plant loving shady woods",
+    "example_en": "Knowing 'fern leaf' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«fern leaf» (qirqquloq) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 46
+  },
+  {
+    "word": "moss carpet",
+    "translation_uz": "mox qoplami",
+    "definition_en": "soft damp green growth covering stones",
+    "example_en": "Knowing 'moss carpet' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«moss carpet» (mox qoplami) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 47
+  },
+  {
+    "word": "wild daisy",
+    "translation_uz": "romashka",
+    "definition_en": "bright white meadow flower with yellow heart",
+    "example_en": "Knowing 'wild daisy' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«wild daisy» (romashka) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 48
+  },
+  {
+    "word": "red tulip",
+    "translation_uz": "qizil lola",
+    "definition_en": "cup-shaped spring flower loved across Central Asia",
+    "example_en": "Knowing 'red tulip' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«red tulip» (qizil lola) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 49
+  },
+  {
+    "word": "sunflower",
+    "translation_uz": "kungaboqar",
+    "definition_en": "tall golden flower turning toward sunlight",
+    "example_en": "Knowing 'sunflower' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«sunflower» (kungaboqar) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 50
+  },
+  {
+    "word": "rose bush",
+    "translation_uz": "atirgul butasi",
+    "definition_en": "thorny plant blooming fragrant layered petals",
+    "example_en": "Knowing 'rose bush' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«rose bush» (atirgul butasi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 51
+  },
+  {
+    "word": "lavender",
+    "translation_uz": "lavanda",
+    "definition_en": "purple herb calming stress with sweet scent",
+    "example_en": "Knowing 'lavender' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«lavender» (lavanda) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 52
+  },
+  {
+    "word": "aloe vera",
+    "translation_uz": "aloe",
+    "definition_en": "thick-leaved succulent soothing minor burns",
+    "example_en": "Knowing 'aloe vera' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«aloe vera» (aloe) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 53
+  },
+  {
+    "word": "bamboo stalk",
+    "translation_uz": "bambuk",
+    "definition_en": "fast-growing hollow grass forming strong poles",
+    "example_en": "Knowing 'bamboo stalk' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«bamboo stalk» (bambuk) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 54
+  },
+  {
+    "word": "ivy wall",
+    "translation_uz": "pechak devor",
+    "definition_en": "evergreen leaves climbing neatly over bricks",
+    "example_en": "Knowing 'ivy wall' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«ivy wall» (pechak devor) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 55
+  },
+  {
+    "word": "oak tree",
+    "translation_uz": "eman daraxti",
+    "definition_en": "massive sturdy tree dropping small acorns",
+    "example_en": "Knowing 'oak tree' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«oak tree» (eman daraxti) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 56
+  },
+  {
+    "word": "willow tree",
+    "translation_uz": "majnuntol",
+    "definition_en": "graceful tree drooping branches near streams",
+    "example_en": "Knowing 'willow tree' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«willow tree» (majnuntol) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 57
+  },
+  {
+    "word": "birch tree",
+    "translation_uz": "qayin",
+    "definition_en": "tall northern tree with smooth white bark",
+    "example_en": "Knowing 'birch tree' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«birch tree» (qayin) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 58
+  },
+  {
+    "word": "maple leaf",
+    "translation_uz": "zarang bargi",
+    "definition_en": "lobed leaf turning bright red in fall",
+    "example_en": "Knowing 'maple leaf' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«maple leaf» (zarang bargi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 59
+  },
+  {
+    "word": "cedar wood",
+    "translation_uz": "kedr yog'ochi",
+    "definition_en": "fragrant strong timber repelling moths",
+    "example_en": "Knowing 'cedar wood' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«cedar wood» (kedr yog'ochi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 60
+  },
+  {
+    "word": "acorn nut",
+    "translation_uz": "eman yong'og'i",
+    "definition_en": "tiny capped seed dropped by oaks",
+    "example_en": "Knowing 'acorn nut' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«acorn nut» (eman yong'og'i) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 61
+  },
+  {
+    "word": "pine cone",
+    "translation_uz": "qarag'ay g'o'zasi",
+    "definition_en": "woody scaled cone shielding pine seeds",
+    "example_en": "Knowing 'pine cone' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«pine cone» (qarag'ay g'o'zasi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 62
+  },
+  {
+    "word": "fallen petal",
+    "translation_uz": "to'kilgan yaproq",
+    "definition_en": "soft blossom resting on garden grass",
+    "example_en": "Knowing 'fallen petal' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«fallen petal» (to'kilgan yaproq) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 63
+  },
+  {
+    "word": "garden path",
+    "translation_uz": "bog' yo'lagi",
+    "definition_en": "stone trail winding past flowerbeds",
+    "example_en": "Knowing 'garden path' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«garden path» (bog' yo'lagi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 64
+  },
+  {
+    "word": "wooden trellis",
+    "translation_uz": "yog'och panjara",
+    "definition_en": "lattice frame supporting climbing roses",
+    "example_en": "Knowing 'wooden trellis' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«wooden trellis» (yog'och panjara) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 65
+  },
+  {
+    "word": "bird feeder",
+    "translation_uz": "qush oziqlantirgich",
+    "definition_en": "hanging tray holding seeds for sparrows",
+    "example_en": "Knowing 'bird feeder' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«bird feeder» (qush oziqlantirgich) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 66
+  },
+  {
+    "word": "garden pest",
+    "translation_uz": "zararkunanda",
+    "definition_en": "tiny bug chewing fresh green leaves",
+    "example_en": "Knowing 'garden pest' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«garden pest» (zararkunanda) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 67
+  },
+  {
+    "word": "aphid cluster",
+    "translation_uz": "o'simlik bitlari",
+    "definition_en": "soft green insects feeding on stems",
+    "example_en": "Knowing 'aphid cluster' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«aphid cluster» (o'simlik bitlari) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 68
+  },
+  {
+    "word": "natural spray",
+    "translation_uz": "tabiiy dori",
+    "definition_en": "safe soapy mix protecting garden leaves",
+    "example_en": "Knowing 'natural spray' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«natural spray» (tabiiy dori) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 69
+  },
+  {
+    "word": "plant disease",
+    "translation_uz": "o'simlik kasalligi",
+    "definition_en": "fungus spotting leaves in damp weather",
+    "example_en": "Knowing 'plant disease' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«plant disease» (o'simlik kasalligi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 70
+  },
+  {
+    "word": "root rot",
+    "translation_uz": "ildiz chirishi",
+    "definition_en": "decay caused by overwatering heavy pots",
+    "example_en": "Knowing 'root rot' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«root rot» (ildiz chirishi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 71
+  },
+  {
+    "word": "wilted leaf",
+    "translation_uz": "so'ligan barg",
+    "definition_en": "drooping leaf begging for fresh water",
+    "example_en": "Knowing 'wilted leaf' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«wilted leaf» (so'ligan barg) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 72
+  },
+  {
+    "word": "dry soil",
+    "translation_uz": "quruq tuproq",
+    "definition_en": "dusty earth pulling away from pot rim",
+    "example_en": "Knowing 'dry soil' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«dry soil» (quruq tuproq) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 73
+  },
+  {
+    "word": "rich loam",
+    "translation_uz": "unumdor qumloq",
+    "definition_en": "ideal balanced mix draining water well",
+    "example_en": "Knowing 'rich loam' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«rich loam» (unumdor qumloq) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 74
+  },
+  {
+    "word": "peat moss",
+    "translation_uz": "torf",
+    "definition_en": "spongy dark fiber holding steady moisture",
+    "example_en": "Knowing 'peat moss' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«peat moss» (torf) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 75
+  },
+  {
+    "word": "clay pot",
+    "translation_uz": "loy tuvak",
+    "definition_en": "breathable terracotta pot preventing soggy roots",
+    "example_en": "Knowing 'clay pot' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«clay pot» (loy tuvak) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 76
+  },
+  {
+    "word": "drainage hole",
+    "translation_uz": "suv chiqish teshigi",
+    "definition_en": "opening under pot letting excess drain",
+    "example_en": "Knowing 'drainage hole' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«drainage hole» (suv chiqish teshigi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 77
+  },
+  {
+    "word": "water tray",
+    "translation_uz": "tuvak tagligi",
+    "definition_en": "shallow saucer catching extra dripping water",
+    "example_en": "Knowing 'water tray' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«water tray» (tuvak tagligi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 78
+  },
+  {
+    "word": "plant label",
+    "translation_uz": "o'simlik yorlig'i",
+    "definition_en": "small plastic stick naming planted seeds",
+    "example_en": "Knowing 'plant label' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«plant label» (o'simlik yorlig'i) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 79
+  },
+  {
+    "word": "grow light",
+    "translation_uz": "o'stirish chirog'i",
+    "definition_en": "special lamp feeding light inside winter homes",
+    "example_en": "Knowing 'grow light' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«grow light» (o'stirish chirog'i) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 80
+  },
+  {
+    "word": "indoor jungle",
+    "translation_uz": "uy o'rmoni",
+    "definition_en": "cozy room packed with leafy houseplants",
+    "example_en": "Knowing 'indoor jungle' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«indoor jungle» (uy o'rmoni) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 81
+  },
+  {
+    "word": "botanical garden",
+    "translation_uz": "botanika bog'i",
+    "definition_en": "public park studying rare world plants",
+    "example_en": "Knowing 'botanical garden' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«botanical garden» (botanika bog'i) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 82
+  },
+  {
+    "word": "chlorophyll",
+    "translation_uz": "xlorofill",
+    "definition_en": "green pigment capturing warm sunlight",
+    "example_en": "Knowing 'chlorophyll' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«chlorophyll» (xlorofill) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 83
+  },
+  {
+    "word": "pollen count",
+    "translation_uz": "gul changi miqdori",
+    "definition_en": "daily report tracking allergy air levels",
+    "example_en": "Knowing 'pollen count' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«pollen count» (gul changi miqdori) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 84
+  },
+  {
+    "word": "native species",
+    "translation_uz": "mahalliy tur",
+    "definition_en": "plants growing naturally without human help",
+    "example_en": "Knowing 'native species' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«native species» (mahalliy tur) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 85
+  },
+  {
+    "word": "invasive weed",
+    "translation_uz": "begona o't",
+    "definition_en": "fast wild plant crowding out local crops",
+    "example_en": "Knowing 'invasive weed' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«invasive weed» (begona o't) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 86
+  },
+  {
+    "word": "crop rotation",
+    "translation_uz": "almashlab ekish",
+    "definition_en": "switching planted crops to save soil",
+    "example_en": "Knowing 'crop rotation' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«crop rotation» (almashlab ekish) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 87
+  },
+  {
+    "word": "spring thaw",
+    "translation_uz": "bahorgi erish",
+    "definition_en": "warm days melting winter frost off beds",
+    "example_en": "Knowing 'spring thaw' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«spring thaw» (bahorgi erish) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 88
+  },
+  {
+    "word": "autumn mulch",
+    "translation_uz": "kuzgi himoya",
+    "definition_en": "thick leaf blanket shielding cold roots",
+    "example_en": "Knowing 'autumn mulch' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«autumn mulch» (kuzgi himoya) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 89
+  },
+  {
+    "word": "winter dormancy",
+    "translation_uz": "qishki uyqu",
+    "definition_en": "quiet season when trees pause growing",
+    "example_en": "Knowing 'winter dormancy' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«winter dormancy» (qishki uyqu) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 90
+  },
+  {
+    "word": "pruning cut",
+    "translation_uz": "shox kesish",
+    "definition_en": "clean angled snip keeping branches healthy",
+    "example_en": "Knowing 'pruning cut' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«pruning cut» (shox kesish) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 91
+  },
+  {
+    "word": "healthy bloom",
+    "translation_uz": "sog'lom gullash",
+    "definition_en": "bright vibrant flower opening right on time",
+    "example_en": "Knowing 'healthy bloom' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«healthy bloom» (sog'lom gullash) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 92
+  },
+  {
+    "word": "fresh sprout",
+    "translation_uz": "yangi kurtak",
+    "definition_en": "tender green bud signaling spring growth",
+    "example_en": "Knowing 'fresh sprout' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«fresh sprout» (yangi kurtak) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 93
+  },
+  {
+    "word": "green thumb",
+    "translation_uz": "yashil qo'l",
+    "definition_en": "natural talent helping any plant thrive",
+    "example_en": "Knowing 'green thumb' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«green thumb» (yashil qo'l) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 94
+  },
+  {
+    "word": "seed swap",
+    "translation_uz": "urug' almashish",
+    "definition_en": "neighbors trading spare packets each spring",
+    "example_en": "Knowing 'seed swap' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«seed swap» (urug' almashish) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 95
+  },
+  {
+    "word": "herb drying",
+    "translation_uz": "ko'kat quritish",
+    "definition_en": "hanging tied mint upside down indoors",
+    "example_en": "Knowing 'herb drying' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«herb drying» (ko'kat quritish) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 96
+  },
+  {
+    "word": "tea harvest",
+    "translation_uz": "choy terimi",
+    "definition_en": "picking tender top leaves for brewing",
+    "example_en": "Knowing 'tea harvest' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«tea harvest» (choy terimi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 97
+  },
+  {
+    "word": "garden journal",
+    "translation_uz": "bog' daftari",
+    "definition_en": "notebook tracking planting dates and rainfall",
+    "example_en": "Knowing 'garden journal' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«garden journal» (bog' daftari) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 98
+  },
+  {
+    "word": "seed packet",
+    "translation_uz": "urug' qog'ozi",
+    "definition_en": "small printed envelope holding garden seeds",
+    "example_en": "Knowing 'seed packet' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«seed packet» (urug' qog'ozi) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 99
+  },
+  {
+    "word": "leaf compost",
+    "translation_uz": "barg komposti",
+    "definition_en": "rich earth decayed from autumn leaves",
+    "example_en": "Knowing 'leaf compost' helps you express ideas clearly about plants, gardening & botany.",
+    "example_uz": "«leaf compost» (barg komposti) so'zini bilish o'simliklar va bog'dorchilik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 100
+  }
+]

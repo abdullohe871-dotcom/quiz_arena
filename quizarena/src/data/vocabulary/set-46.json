@@ -1,0 +1,902 @@
+[
+  {
+    "word": "remote job",
+    "translation_uz": "masofaviy ish",
+    "definition_en": "paid role done fully from home",
+    "example_en": "Knowing 'remote job' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«remote job» (masofaviy ish) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 1
+  },
+  {
+    "word": "hybrid schedule",
+    "translation_uz": "aralash jadval",
+    "definition_en": "splitting work between office and home",
+    "example_en": "Knowing 'hybrid schedule' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«hybrid schedule» (aralash jadval) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 2
+  },
+  {
+    "word": "home office",
+    "translation_uz": "uy ofisi",
+    "definition_en": "quiet desk corner set up for work",
+    "example_en": "Knowing 'home office' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«home office» (uy ofisi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 3
+  },
+  {
+    "word": "video call",
+    "translation_uz": "video qo'ng'iroq",
+    "definition_en": "face-to-face meeting held over webcam",
+    "example_en": "Knowing 'video call' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«video call» (video qo'ng'iroq) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 4
+  },
+  {
+    "word": "mute button",
+    "translation_uz": "ovozni o'chirish",
+    "definition_en": "control silencing your mic during calls",
+    "example_en": "Knowing 'mute button' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«mute button» (ovozni o'chirish) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 5
+  },
+  {
+    "word": "screen share",
+    "translation_uz": "ekran ulashish",
+    "definition_en": "showing live slides to remote teammates",
+    "example_en": "Knowing 'screen share' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«screen share» (ekran ulashish) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 6
+  },
+  {
+    "word": "breakout room",
+    "translation_uz": "kichik muhokama xonasi",
+    "definition_en": "separate mini-call for small group talks",
+    "example_en": "Knowing 'breakout room' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«breakout room» (kichik muhokama xonasi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 7
+  },
+  {
+    "word": "meeting agenda",
+    "translation_uz": "yig'ilish kun tartibi",
+    "definition_en": "bullet list guiding topics to discuss",
+    "example_en": "Knowing 'meeting agenda' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«meeting agenda» (yig'ilish kun tartibi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 8
+  },
+  {
+    "word": "action items",
+    "translation_uz": "bajariladigan vazifalar",
+    "definition_en": "specific tasks assigned after a meeting",
+    "example_en": "Knowing 'action items' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«action items» (bajariladigan vazifalar) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 9
+  },
+  {
+    "word": "follow-up email",
+    "translation_uz": "yakuniy xat",
+    "definition_en": "brief recap sent right after a call",
+    "example_en": "Knowing 'follow-up email' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«follow-up email» (yakuniy xat) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 10
+  },
+  {
+    "word": "status update",
+    "translation_uz": "holat hisoboti",
+    "definition_en": "short note sharing daily task progress",
+    "example_en": "Knowing 'status update' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«status update» (holat hisoboti) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 11
+  },
+  {
+    "word": "daily standup",
+    "translation_uz": "kunlik qisqa yig'ilish",
+    "definition_en": "ten-minute sync covering blockers and plans",
+    "example_en": "Knowing 'daily standup' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«daily standup» (kunlik qisqa yig'ilish) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 12
+  },
+  {
+    "word": "sprint cycle",
+    "translation_uz": "sprint davri",
+    "definition_en": "two-week stretch completing agreed goals",
+    "example_en": "Knowing 'sprint cycle' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«sprint cycle» (sprint davri) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 13
+  },
+  {
+    "word": "task board",
+    "translation_uz": "vazifalar taxtasi",
+    "definition_en": "columns tracking todo, active, and done",
+    "example_en": "Knowing 'task board' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«task board» (vazifalar taxtasi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 14
+  },
+  {
+    "word": "kanban card",
+    "translation_uz": "kanban kartasi",
+    "definition_en": "movable ticket representing one work task",
+    "example_en": "Knowing 'kanban card' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«kanban card» (kanban kartasi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 15
+  },
+  {
+    "word": "hard deadline",
+    "translation_uz": "qat'iy muddat",
+    "definition_en": "fixed due date that cannot slip",
+    "example_en": "Knowing 'hard deadline' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«hard deadline» (qat'iy muddat) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 16
+  },
+  {
+    "word": "soft deadline",
+    "translation_uz": "moslashuvchan muddat",
+    "definition_en": "target date allowing minor extra buffer",
+    "example_en": "Knowing 'soft deadline' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«soft deadline» (moslashuvchan muddat) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 17
+  },
+  {
+    "word": "time block",
+    "translation_uz": "vaqt bloki",
+    "definition_en": "calendar chunk reserved for deep focus",
+    "example_en": "Knowing 'time block' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«time block» (vaqt bloki) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 18
+  },
+  {
+    "word": "deep work",
+    "translation_uz": "chuqur ish",
+    "definition_en": "distraction-free hours for complex tasks",
+    "example_en": "Knowing 'deep work' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«deep work» (chuqur ish) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 19
+  },
+  {
+    "word": "quick sync",
+    "translation_uz": "tezkor kelishuv",
+    "definition_en": "five-minute chat resolving one small question",
+    "example_en": "Knowing 'quick sync' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«quick sync» (tezkor kelishuv) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 20
+  },
+  {
+    "word": "coffee chat",
+    "translation_uz": "norasmiy suhbat",
+    "definition_en": "casual video talk building team bonds",
+    "example_en": "Knowing 'coffee chat' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«coffee chat» (norasmiy suhbat) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 21
+  },
+  {
+    "word": "onboarding kit",
+    "translation_uz": "moslashuv to'plami",
+    "definition_en": "guides helping new hires start smoothly",
+    "example_en": "Knowing 'onboarding kit' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«onboarding kit» (moslashuv to'plami) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 22
+  },
+  {
+    "word": "team handbook",
+    "translation_uz": "jamoa qo'llanmasi",
+    "definition_en": "shared doc explaining office rules clearly",
+    "example_en": "Knowing 'team handbook' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«team handbook» (jamoa qo'llanmasi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 23
+  },
+  {
+    "word": "shared folder",
+    "translation_uz": "umumiy papka",
+    "definition_en": "cloud space holding files for everyone",
+    "example_en": "Knowing 'shared folder' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«shared folder» (umumiy papka) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 24
+  },
+  {
+    "word": "cloud backup",
+    "translation_uz": "bulutli zaxira",
+    "definition_en": "auto-saving files safely online",
+    "example_en": "Knowing 'cloud backup' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«cloud backup» (bulutli zaxira) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 25
+  },
+  {
+    "word": "version history",
+    "translation_uz": "versiyalar tarixi",
+    "definition_en": "log letting users restore older edits",
+    "example_en": "Knowing 'version history' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«version history» (versiyalar tarixi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 26
+  },
+  {
+    "word": "comment thread",
+    "translation_uz": "izohlar zanjiri",
+    "definition_en": "notes debating changes beside a draft",
+    "example_en": "Knowing 'comment thread' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«comment thread» (izohlar zanjiri) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 27
+  },
+  {
+    "word": "track changes",
+    "translation_uz": "o'zgarishlarni kuzatish",
+    "definition_en": "marking edits visibly for team review",
+    "example_en": "Knowing 'track changes' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«track changes» (o'zgarishlarni kuzatish) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 28
+  },
+  {
+    "word": "final approval",
+    "translation_uz": "yakuniy tasdiq",
+    "definition_en": "official green light to publish work",
+    "example_en": "Knowing 'final approval' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«final approval» (yakuniy tasdiq) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 29
+  },
+  {
+    "word": "bug report",
+    "translation_uz": "xato hisoboti",
+    "definition_en": "clear note describing a broken feature",
+    "example_en": "Knowing 'bug report' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«bug report» (xato hisoboti) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 30
+  },
+  {
+    "word": "feature request",
+    "translation_uz": "yangi funksiya taklifi",
+    "definition_en": "suggestion improving a product further",
+    "example_en": "Knowing 'feature request' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«feature request» (yangi funksiya taklifi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 31
+  },
+  {
+    "word": "work-life balance",
+    "translation_uz": "ish va hayot muvozanati",
+    "definition_en": "keeping healthy boundaries after closing laptop",
+    "example_en": "Knowing 'work-life balance' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«work-life balance» (ish va hayot muvozanati) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 32
+  },
+  {
+    "word": "burnout risk",
+    "translation_uz": "charchoq xavfi",
+    "definition_en": "exhaustion from working nonstop too long",
+    "example_en": "Knowing 'burnout risk' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«burnout risk» (charchoq xavfi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 33
+  },
+  {
+    "word": "mental break",
+    "translation_uz": "dam olish tanaffusi",
+    "definition_en": "short walk refreshing focus and mood",
+    "example_en": "Knowing 'mental break' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«mental break» (dam olish tanaffusi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 34
+  },
+  {
+    "word": "focus timer",
+    "translation_uz": "diqqat taymeri",
+    "definition_en": "25-minute countdown boosting steady output",
+    "example_en": "Knowing 'focus timer' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«focus timer» (diqqat taymeri) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 35
+  },
+  {
+    "word": "to-do list",
+    "translation_uz": "ishlar ro'yxati",
+    "definition_en": "ordered checklist guiding your daily work",
+    "example_en": "Knowing 'to-do list' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«to-do list» (ishlar ro'yxati) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 36
+  },
+  {
+    "word": "priority level",
+    "translation_uz": "ustuvorlik darajasi",
+    "definition_en": "ranking tasks by urgency and impact",
+    "example_en": "Knowing 'priority level' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«priority level» (ustuvorlik darajasi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 37
+  },
+  {
+    "word": "urgent task",
+    "translation_uz": "shoshilinch vazifa",
+    "definition_en": "item needing immediate attention today",
+    "example_en": "Knowing 'urgent task' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«urgent task» (shoshilinch vazifa) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 38
+  },
+  {
+    "word": "low priority",
+    "translation_uz": "past ustuvorlik",
+    "definition_en": "helpful task easily saved for later",
+    "example_en": "Knowing 'low priority' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«low priority» (past ustuvorlik) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 39
+  },
+  {
+    "word": "self-starter",
+    "translation_uz": "tashabbuskor",
+    "definition_en": "worker beginning useful tasks without waiting",
+    "example_en": "Knowing 'self-starter' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«self-starter» (tashabbuskor) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 40
+  },
+  {
+    "word": "team player",
+    "translation_uz": "jamoaviy xodim",
+    "definition_en": "colleague collaborating smoothly with everyone",
+    "example_en": "Knowing 'team player' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«team player» (jamoaviy xodim) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 41
+  },
+  {
+    "word": "active listening",
+    "translation_uz": "faol tinglash",
+    "definition_en": "focusing fully before replying in talks",
+    "example_en": "Knowing 'active listening' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«active listening» (faol tinglash) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 42
+  },
+  {
+    "word": "clear feedback",
+    "translation_uz": "aniq fikr",
+    "definition_en": "kind specific advice improving someone's work",
+    "example_en": "Knowing 'clear feedback' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«clear feedback» (aniq fikr) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 43
+  },
+  {
+    "word": "weekly digest",
+    "translation_uz": "haftalik xulosa",
+    "definition_en": "short email summarizing key team wins",
+    "example_en": "Knowing 'weekly digest' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«weekly digest» (haftalik xulosa) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 44
+  },
+  {
+    "word": "quarterly goal",
+    "translation_uz": "choraklik maqsad",
+    "definition_en": "major target tracked over three months",
+    "example_en": "Knowing 'quarterly goal' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«quarterly goal» (choraklik maqsad) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 45
+  },
+  {
+    "word": "monthly review",
+    "translation_uz": "oylik tahlil",
+    "definition_en": "looking back at goals and lessons",
+    "example_en": "Knowing 'monthly review' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«monthly review» (oylik tahlil) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 46
+  },
+  {
+    "word": "career path",
+    "translation_uz": "karyera yo'li",
+    "definition_en": "steps guiding long-term job growth",
+    "example_en": "Knowing 'career path' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«career path» (karyera yo'li) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 47
+  },
+  {
+    "word": "skill gap",
+    "translation_uz": "ko'nikma kamchiligi",
+    "definition_en": "missing ability learned through training",
+    "example_en": "Knowing 'skill gap' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«skill gap» (ko'nikma kamchiligi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 48
+  },
+  {
+    "word": "online course",
+    "translation_uz": "onlayn kurs",
+    "definition_en": "structured video lessons taught remotely",
+    "example_en": "Knowing 'online course' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«online course» (onlayn kurs) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 49
+  },
+  {
+    "word": "mentor session",
+    "translation_uz": "mentorlik uchrashuvi",
+    "definition_en": "one-on-one advice talk with senior guide",
+    "example_en": "Knowing 'mentor session' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«mentor session» (mentorlik uchrashuvi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 50
+  },
+  {
+    "word": "networking event",
+    "translation_uz": "aloqalar tadbiri",
+    "definition_en": "gathering helping peers share contacts",
+    "example_en": "Knowing 'networking event' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«networking event» (aloqalar tadbiri) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 51
+  },
+  {
+    "word": "cover letter",
+    "translation_uz": "muqova xat",
+    "definition_en": "brief intro sent beside a job resume",
+    "example_en": "Knowing 'cover letter' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«cover letter» (muqova xat) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 52
+  },
+  {
+    "word": "job interview",
+    "translation_uz": "ish suhbati",
+    "definition_en": "formal chat evaluating role fit",
+    "example_en": "Knowing 'job interview' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«job interview» (ish suhbati) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 53
+  },
+  {
+    "word": "salary range",
+    "translation_uz": "maosh oralig'i",
+    "definition_en": "minimum to maximum pay for a position",
+    "example_en": "Knowing 'salary range' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«salary range» (maosh oralig'i) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 54
+  },
+  {
+    "word": "sick leave",
+    "translation_uz": "kasallik ta'tili",
+    "definition_en": "rest days taken while recovering health",
+    "example_en": "Knowing 'sick leave' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«sick leave» (kasallik ta'tili) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 55
+  },
+  {
+    "word": "flexible hours",
+    "translation_uz": "moslashuvchan soatlar",
+    "definition_en": "choosing when to start and finish work",
+    "example_en": "Knowing 'flexible hours' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«flexible hours» (moslashuvchan soatlar) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 56
+  },
+  {
+    "word": "overtime pay",
+    "translation_uz": "qo'shimcha ish haqi",
+    "definition_en": "extra wages earned beyond normal hours",
+    "example_en": "Knowing 'overtime pay' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«overtime pay» (qo'shimcha ish haqi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 57
+  },
+  {
+    "word": "direct deposit",
+    "translation_uz": "kartaga o'tkazma",
+    "definition_en": "salary sent straight into bank account",
+    "example_en": "Knowing 'direct deposit' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«direct deposit» (kartaga o'tkazma) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 58
+  },
+  {
+    "word": "freelance gig",
+    "translation_uz": "frilans buyurtma",
+    "definition_en": "short independent project done for clients",
+    "example_en": "Knowing 'freelance gig' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«freelance gig» (frilans buyurtma) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 59
+  },
+  {
+    "word": "client brief",
+    "translation_uz": "mijoz topshirig'i",
+    "definition_en": "clear document listing project goals",
+    "example_en": "Knowing 'client brief' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«client brief» (mijoz topshirig'i) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 60
+  },
+  {
+    "word": "hourly rate",
+    "translation_uz": "soatbay narx",
+    "definition_en": "amount charged per hour of service",
+    "example_en": "Knowing 'hourly rate' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«hourly rate» (soatbay narx) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 61
+  },
+  {
+    "word": "fixed fee",
+    "translation_uz": "qat'iy narx",
+    "definition_en": "single flat payment for whole project",
+    "example_en": "Knowing 'fixed fee' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«fixed fee» (qat'iy narx) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 62
+  },
+  {
+    "word": "invoice sent",
+    "translation_uz": "hisob yuborildi",
+    "definition_en": "bill emailed requesting timely payment",
+    "example_en": "Knowing 'invoice sent' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«invoice sent» (hisob yuborildi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 63
+  },
+  {
+    "word": "net thirty",
+    "translation_uz": "o'ttiz kunlik muddat",
+    "definition_en": "payment due thirty days after billing",
+    "example_en": "Knowing 'net thirty' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«net thirty» (o'ttiz kunlik muddat) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 64
+  },
+  {
+    "word": "late reminder",
+    "translation_uz": "kechikish eslatmasi",
+    "definition_en": "polite note nudging overdue payments",
+    "example_en": "Knowing 'late reminder' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«late reminder» (kechikish eslatmasi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 65
+  },
+  {
+    "word": "dual monitor",
+    "translation_uz": "ikkita monitor",
+    "definition_en": "two side-by-side screens easing multitasking",
+    "example_en": "Knowing 'dual monitor' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«dual monitor» (ikkita monitor) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 66
+  },
+  {
+    "word": "standing desk",
+    "translation_uz": "tik turish stoli",
+    "definition_en": "adjustable desk helping posture stay healthy",
+    "example_en": "Knowing 'standing desk' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«standing desk» (tik turish stoli) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 67
+  },
+  {
+    "word": "ergonomic chair",
+    "translation_uz": "qulay kreslo",
+    "definition_en": "supportive seat protecting lower back",
+    "example_en": "Knowing 'ergonomic chair' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«ergonomic chair» (qulay kreslo) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 68
+  },
+  {
+    "word": "webcam cover",
+    "translation_uz": "kamera qopqog'i",
+    "definition_en": "tiny slider blocking lens when idle",
+    "example_en": "Knowing 'webcam cover' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«webcam cover» (kamera qopqog'i) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 69
+  },
+  {
+    "word": "ring light",
+    "translation_uz": "halqali chiroq",
+    "definition_en": "soft desk light brightening video calls",
+    "example_en": "Knowing 'ring light' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«ring light» (halqali chiroq) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 70
+  },
+  {
+    "word": "noise cancelling",
+    "translation_uz": "shovqinni bosuvchi",
+    "definition_en": "headphones muting street and room sound",
+    "example_en": "Knowing 'noise cancelling' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«noise cancelling» (shovqinni bosuvchi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 71
+  },
+  {
+    "word": "desk organizer",
+    "translation_uz": "stol tartiblagich",
+    "definition_en": "neat tray holding pens and clips",
+    "example_en": "Knowing 'desk organizer' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«desk organizer» (stol tartiblagich) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 72
+  },
+  {
+    "word": "cable sleeve",
+    "translation_uz": "kabel qoplamasi",
+    "definition_en": "neat wrap hiding messy desk wires",
+    "example_en": "Knowing 'cable sleeve' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«cable sleeve» (kabel qoplamasi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 73
+  },
+  {
+    "word": "power strip",
+    "translation_uz": "ko'p rozetkali uzaytirgich",
+    "definition_en": "bar powering laptop, lamp, and screen",
+    "example_en": "Knowing 'power strip' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«power strip» (ko'p rozetkali uzaytirgich) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 74
+  },
+  {
+    "word": "shortcut key",
+    "translation_uz": "tezkor tugma",
+    "definition_en": "keyboard combo performing actions faster",
+    "example_en": "Knowing 'shortcut key' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«shortcut key» (tezkor tugma) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 75
+  },
+  {
+    "word": "inbox zero",
+    "translation_uz": "bo'sh kiruvchi quti",
+    "definition_en": "habit clearing unread emails every evening",
+    "example_en": "Knowing 'inbox zero' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«inbox zero» (bo'sh kiruvchi quti) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 76
+  },
+  {
+    "word": "auto-reply",
+    "translation_uz": "avtomatik javob",
+    "definition_en": "message alerting senders during vacation days",
+    "example_en": "Knowing 'auto-reply' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«auto-reply» (avtomatik javob) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 77
+  },
+  {
+    "word": "calendar invite",
+    "translation_uz": "taqvim taklifi",
+    "definition_en": "shared event locking meeting time slots",
+    "example_en": "Knowing 'calendar invite' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«calendar invite» (taqvim taklifi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 78
+  },
+  {
+    "word": "recurring call",
+    "translation_uz": "takroriy qo'ng'iroq",
+    "definition_en": "weekly meeting scheduled automatically",
+    "example_en": "Knowing 'recurring call' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«recurring call» (takroriy qo'ng'iroq) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 79
+  },
+  {
+    "word": "timezone converter",
+    "translation_uz": "vaqt mintaqasi hisoblagich",
+    "definition_en": "tool matching hours across global teams",
+    "example_en": "Knowing 'timezone converter' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«timezone converter» (vaqt mintaqasi hisoblagich) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 80
+  },
+  {
+    "word": "quiet hours",
+    "translation_uz": "tinch soatlar",
+    "definition_en": "blocked time pausing noisy chat alerts",
+    "example_en": "Knowing 'quiet hours' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«quiet hours» (tinch soatlar) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 81
+  },
+  {
+    "word": "focus mode",
+    "translation_uz": "diqqat rejimi",
+    "definition_en": "phone setting silencing non-urgent pings",
+    "example_en": "Knowing 'focus mode' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«focus mode» (diqqat rejimi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 82
+  },
+  {
+    "word": "batch emails",
+    "translation_uz": "xatlarni birga o'qish",
+    "definition_en": "checking inbox twice daily not constantly",
+    "example_en": "Knowing 'batch emails' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«batch emails» (xatlarni birga o'qish) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 83
+  },
+  {
+    "word": "clear objective",
+    "translation_uz": "aniq maqsad",
+    "definition_en": "simple statement defining expected success",
+    "example_en": "Knowing 'clear objective' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«clear objective» (aniq maqsad) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 84
+  },
+  {
+    "word": "smooth handoff",
+    "translation_uz": "ravon topshirish",
+    "definition_en": "passing finished work cleanly to teammates",
+    "example_en": "Knowing 'smooth handoff' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«smooth handoff» (ravon topshirish) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 85
+  },
+  {
+    "word": "project kickoff",
+    "translation_uz": "loyiha boshlanishi",
+    "definition_en": "first meeting aligning goals and roles",
+    "example_en": "Knowing 'project kickoff' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«project kickoff» (loyiha boshlanishi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 86
+  },
+  {
+    "word": "post-mortem",
+    "translation_uz": "loyiha tahlili",
+    "definition_en": "honest review spotting lessons after launch",
+    "example_en": "Knowing 'post-mortem' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«post-mortem» (loyiha tahlili) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 87
+  },
+  {
+    "word": "quick win",
+    "translation_uz": "tez yutuq",
+    "definition_en": "small easy task boosting team morale",
+    "example_en": "Knowing 'quick win' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«quick win» (tez yutuq) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 88
+  },
+  {
+    "word": "scope creep",
+    "translation_uz": "hajm oshib ketishi",
+    "definition_en": "extra unapproved tasks sneaking into plans",
+    "example_en": "Knowing 'scope creep' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«scope creep» (hajm oshib ketishi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 89
+  },
+  {
+    "word": "risk buffer",
+    "translation_uz": "xavf zaxirasi",
+    "definition_en": "extra time kept aside for surprises",
+    "example_en": "Knowing 'risk buffer' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«risk buffer» (xavf zaxirasi) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 90
+  },
+  {
+    "word": "steady pace",
+    "translation_uz": "barqaror sur'at",
+    "definition_en": "consistent daily effort avoiding sudden stress",
+    "example_en": "Knowing 'steady pace' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«steady pace» (barqaror sur'at) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 91
+  },
+  {
+    "word": "wrap note",
+    "translation_uz": "yakuniy qayd",
+    "definition_en": "brief summary closing out a workday",
+    "example_en": "Knowing 'wrap note' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«wrap note» (yakuniy qayd) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 92
+  },
+  {
+    "word": "fresh start",
+    "translation_uz": "yangi boshlanish",
+    "definition_en": "clean plan resetting priorities Monday morning",
+    "example_en": "Knowing 'fresh start' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«fresh start» (yangi boshlanish) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 93
+  },
+  {
+    "word": "smart habit",
+    "translation_uz": "oqilona odat",
+    "definition_en": "tiny daily routine multiplying results",
+    "example_en": "Knowing 'smart habit' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«smart habit» (oqilona odat) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 94
+  },
+  {
+    "word": "weekly plan",
+    "translation_uz": "haftalik reja",
+    "definition_en": "list setting top tasks for five days",
+    "example_en": "Knowing 'weekly plan' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«weekly plan» (haftalik reja) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 95
+  },
+  {
+    "word": "async update",
+    "translation_uz": "asinxron hisobot",
+    "definition_en": "written note replacing live status calls",
+    "example_en": "Knowing 'async update' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«async update» (asinxron hisobot) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 96
+  },
+  {
+    "word": "clear brief",
+    "translation_uz": "aniq topshiriq",
+    "definition_en": "short document explaining project requirements",
+    "example_en": "Knowing 'clear brief' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«clear brief» (aniq topshiriq) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 97
+  },
+  {
+    "word": "clean handoff",
+    "translation_uz": "toza topshirish",
+    "definition_en": "passing finished files with clear notes",
+    "example_en": "Knowing 'clean handoff' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«clean handoff» (toza topshirish) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 98
+  },
+  {
+    "word": "focus window",
+    "translation_uz": "diqqat oralig'i",
+    "definition_en": "uninterrupted hour kept free from pings",
+    "example_en": "Knowing 'focus window' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«focus window» (diqqat oralig'i) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 99
+  },
+  {
+    "word": "smart goal",
+    "translation_uz": "aniq maqsad",
+    "definition_en": "target that is measurable and timed",
+    "example_en": "Knowing 'smart goal' helps you express ideas clearly about remote work & productivity.",
+    "example_uz": "«smart goal» (aniq maqsad) so'zini bilish masofaviy ish va samaradorlik haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 100
+  }
+]

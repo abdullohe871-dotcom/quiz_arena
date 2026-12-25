@@ -1,0 +1,902 @@
+[
+  {
+    "word": "acoustic guitar",
+    "translation_uz": "akustik gitara",
+    "definition_en": "wooden guitar producing natural sound",
+    "example_en": "Knowing 'acoustic guitar' helps you express ideas clearly about music & performance.",
+    "example_uz": "«acoustic guitar» (akustik gitara) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 1
+  },
+  {
+    "word": "electric guitar",
+    "translation_uz": "elektr gitara",
+    "definition_en": "guitar using amplifiers for louder sound",
+    "example_en": "Knowing 'electric guitar' helps you express ideas clearly about music & performance.",
+    "example_uz": "«electric guitar» (elektr gitara) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 2
+  },
+  {
+    "word": "bass guitar",
+    "translation_uz": "bas gitara",
+    "definition_en": "low-pitched guitar driving song rhythm",
+    "example_en": "Knowing 'bass guitar' helps you express ideas clearly about music & performance.",
+    "example_uz": "«bass guitar» (bas gitara) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 3
+  },
+  {
+    "word": "drum kit",
+    "translation_uz": "barabanlar to'plami",
+    "definition_en": "set of drums and cymbals played seated",
+    "example_en": "Knowing 'drum kit' helps you express ideas clearly about music & performance.",
+    "example_uz": "«drum kit» (barabanlar to'plami) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 4
+  },
+  {
+    "word": "snare drum",
+    "translation_uz": "kichik baraban",
+    "definition_en": "sharp rattling drum keeping main beat",
+    "example_en": "Knowing 'snare drum' helps you express ideas clearly about music & performance.",
+    "example_uz": "«snare drum» (kichik baraban) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 5
+  },
+  {
+    "word": "grand piano",
+    "translation_uz": "royal",
+    "definition_en": "large concert piano with horizontal strings",
+    "example_en": "Knowing 'grand piano' helps you express ideas clearly about music & performance.",
+    "example_uz": "«grand piano» (royal) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 6
+  },
+  {
+    "word": "upright piano",
+    "translation_uz": "pianino",
+    "definition_en": "vertical piano made for homes and schools",
+    "example_en": "Knowing 'upright piano' helps you express ideas clearly about music & performance.",
+    "example_uz": "«upright piano» (pianino) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 7
+  },
+  {
+    "word": "violin bow",
+    "translation_uz": "skripka kamonchasi",
+    "definition_en": "wooden stick strung with horsehair",
+    "example_en": "Knowing 'violin bow' helps you express ideas clearly about music & performance.",
+    "example_uz": "«violin bow» (skripka kamonchasi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 8
+  },
+  {
+    "word": "cello",
+    "translation_uz": "violonchel",
+    "definition_en": "large rich-toned wooden string instrument",
+    "example_en": "Knowing 'cello' helps you express ideas clearly about music & performance.",
+    "example_uz": "«cello» (violonchel) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 9
+  },
+  {
+    "word": "double bass",
+    "translation_uz": "kontrabas",
+    "definition_en": "biggest deepest instrument in string family",
+    "example_en": "Knowing 'double bass' helps you express ideas clearly about music & performance.",
+    "example_uz": "«double bass» (kontrabas) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 10
+  },
+  {
+    "word": "flute",
+    "translation_uz": "fleyta",
+    "definition_en": "slender silver wind tube played sideways",
+    "example_en": "Knowing 'flute' helps you express ideas clearly about music & performance.",
+    "example_uz": "«flute» (fleyta) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 11
+  },
+  {
+    "word": "clarinet",
+    "translation_uz": "klarnet",
+    "definition_en": "dark woodwind tube using a single reed",
+    "example_en": "Knowing 'clarinet' helps you express ideas clearly about music & performance.",
+    "example_uz": "«clarinet» (klarnet) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 12
+  },
+  {
+    "word": "saxophone",
+    "translation_uz": "saksofon",
+    "definition_en": "curved brass wind horn popular in jazz",
+    "example_en": "Knowing 'saxophone' helps you express ideas clearly about music & performance.",
+    "example_uz": "«saxophone» (saksofon) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 13
+  },
+  {
+    "word": "trumpet",
+    "translation_uz": "karnay",
+    "definition_en": "bright golden brass horn played with valves",
+    "example_en": "Knowing 'trumpet' helps you express ideas clearly about music & performance.",
+    "example_uz": "«trumpet» (karnay) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 14
+  },
+  {
+    "word": "trombone",
+    "translation_uz": "trombon",
+    "definition_en": "long brass horn using a sliding tube",
+    "example_en": "Knowing 'trombone' helps you express ideas clearly about music & performance.",
+    "example_uz": "«trombone» (trombon) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 15
+  },
+  {
+    "word": "accordion",
+    "translation_uz": "akkordeon",
+    "definition_en": "folding instrument pressed with both hands",
+    "example_en": "Knowing 'accordion' helps you express ideas clearly about music & performance.",
+    "example_uz": "«accordion» (akkordeon) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 16
+  },
+  {
+    "word": "harp",
+    "translation_uz": "arfa",
+    "definition_en": "tall triangular frame with many strings",
+    "example_en": "Knowing 'harp' helps you express ideas clearly about music & performance.",
+    "example_uz": "«harp» (arfa) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 17
+  },
+  {
+    "word": "ukulele",
+    "translation_uz": "ukulele",
+    "definition_en": "tiny four-string guitar from Hawaii",
+    "example_en": "Knowing 'ukulele' helps you express ideas clearly about music & performance.",
+    "example_uz": "«ukulele» (ukulele) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 18
+  },
+  {
+    "word": "harmonica",
+    "translation_uz": "garmoshka",
+    "definition_en": "pocket metal instrument played by blowing",
+    "example_en": "Knowing 'harmonica' helps you express ideas clearly about music & performance.",
+    "example_uz": "«harmonica» (garmoshka) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 19
+  },
+  {
+    "word": "tambourine",
+    "translation_uz": "childirma",
+    "definition_en": "hand ring fitted with jingling discs",
+    "example_en": "Knowing 'tambourine' helps you express ideas clearly about music & performance.",
+    "example_uz": "«tambourine» (childirma) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 20
+  },
+  {
+    "word": "xylophone",
+    "translation_uz": "ksilofon",
+    "definition_en": "tuned wooden bars struck with mallets",
+    "example_en": "Knowing 'xylophone' helps you express ideas clearly about music & performance.",
+    "example_uz": "«xylophone» (ksilofon) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 21
+  },
+  {
+    "word": "synthesizer",
+    "translation_uz": "sintezator",
+    "definition_en": "electronic keyboard creating new sounds",
+    "example_en": "Knowing 'synthesizer' helps you express ideas clearly about music & performance.",
+    "example_uz": "«synthesizer» (sintezator) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 22
+  },
+  {
+    "word": "turntable",
+    "translation_uz": "vinil pleyer",
+    "definition_en": "device spinning vinyl records for music",
+    "example_en": "Knowing 'turntable' helps you express ideas clearly about music & performance.",
+    "example_uz": "«turntable» (vinil pleyer) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 23
+  },
+  {
+    "word": "microphone",
+    "translation_uz": "mikrofon",
+    "definition_en": "tool turning voice into electric signal",
+    "example_en": "Knowing 'microphone' helps you express ideas clearly about music & performance.",
+    "example_uz": "«microphone» (mikrofon) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 24
+  },
+  {
+    "word": "amplifier",
+    "translation_uz": "kuchaytirgich",
+    "definition_en": "box making guitars and voices louder",
+    "example_en": "Knowing 'amplifier' helps you express ideas clearly about music & performance.",
+    "example_uz": "«amplifier» (kuchaytirgich) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 25
+  },
+  {
+    "word": "headphones",
+    "translation_uz": "quloqchin",
+    "definition_en": "padded speakers worn over both ears",
+    "example_en": "Knowing 'headphones' helps you express ideas clearly about music & performance.",
+    "example_uz": "«headphones» (quloqchin) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 26
+  },
+  {
+    "word": "earbuds",
+    "translation_uz": "kichik quloqchin",
+    "definition_en": "tiny wireless speakers inside the ears",
+    "example_en": "Knowing 'earbuds' helps you express ideas clearly about music & performance.",
+    "example_uz": "«earbuds» (kichik quloqchin) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 27
+  },
+  {
+    "word": "sheet music",
+    "translation_uz": "nota daftari",
+    "definition_en": "printed pages showing musical notes",
+    "example_en": "Knowing 'sheet music' helps you express ideas clearly about music & performance.",
+    "example_uz": "«sheet music» (nota daftari) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 28
+  },
+  {
+    "word": "treble clef",
+    "translation_uz": "skripka kaliti",
+    "definition_en": "symbol marking higher musical pitches",
+    "example_en": "Knowing 'treble clef' helps you express ideas clearly about music & performance.",
+    "example_uz": "«treble clef» (skripka kaliti) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 29
+  },
+  {
+    "word": "bass clef",
+    "translation_uz": "bas kaliti",
+    "definition_en": "symbol marking deeper lower pitches",
+    "example_en": "Knowing 'bass clef' helps you express ideas clearly about music & performance.",
+    "example_uz": "«bass clef» (bas kaliti) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 30
+  },
+  {
+    "word": "musical note",
+    "translation_uz": "nota",
+    "definition_en": "written symbol representing sound length",
+    "example_en": "Knowing 'musical note' helps you express ideas clearly about music & performance.",
+    "example_uz": "«musical note» (nota) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 31
+  },
+  {
+    "word": "chord progression",
+    "translation_uz": "akkordlar ketma-ketligi",
+    "definition_en": "series of notes framing a song's mood",
+    "example_en": "Knowing 'chord progression' helps you express ideas clearly about music & performance.",
+    "example_uz": "«chord progression» (akkordlar ketma-ketligi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 32
+  },
+  {
+    "word": "melody line",
+    "translation_uz": "ohang",
+    "definition_en": "main tune listeners hum easily",
+    "example_en": "Knowing 'melody line' helps you express ideas clearly about music & performance.",
+    "example_uz": "«melody line» (ohang) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 33
+  },
+  {
+    "word": "harmony part",
+    "translation_uz": "garmoniya",
+    "definition_en": "supporting voices blending behind melody",
+    "example_en": "Knowing 'harmony part' helps you express ideas clearly about music & performance.",
+    "example_uz": "«harmony part» (garmoniya) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 34
+  },
+  {
+    "word": "tempo speed",
+    "translation_uz": "temp",
+    "definition_en": "fast or slow pace of a musical piece",
+    "example_en": "Knowing 'tempo speed' helps you express ideas clearly about music & performance.",
+    "example_uz": "«tempo speed» (temp) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 35
+  },
+  {
+    "word": "steady beat",
+    "translation_uz": "barqaror ritm",
+    "definition_en": "regular pulsing timing inside a song",
+    "example_en": "Knowing 'steady beat' helps you express ideas clearly about music & performance.",
+    "example_uz": "«steady beat» (barqaror ritm) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 36
+  },
+  {
+    "word": "chorus part",
+    "translation_uz": "naqorat",
+    "definition_en": "repeated catchy section after each verse",
+    "example_en": "Knowing 'chorus part' helps you express ideas clearly about music & performance.",
+    "example_uz": "«chorus part» (naqorat) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 37
+  },
+  {
+    "word": "verse section",
+    "translation_uz": "band",
+    "definition_en": "storytelling lines changing in each round",
+    "example_en": "Knowing 'verse section' helps you express ideas clearly about music & performance.",
+    "example_uz": "«verse section» (band) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 38
+  },
+  {
+    "word": "guitar solo",
+    "translation_uz": "gitara solosi",
+    "definition_en": "brief spotlight section played alone",
+    "example_en": "Knowing 'guitar solo' helps you express ideas clearly about music & performance.",
+    "example_uz": "«guitar solo» (gitara solosi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 39
+  },
+  {
+    "word": "drum fill",
+    "translation_uz": "baraban o'tishi",
+    "definition_en": "short lively roll linking song parts",
+    "example_en": "Knowing 'drum fill' helps you express ideas clearly about music & performance.",
+    "example_uz": "«drum fill» (baraban o'tishi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 40
+  },
+  {
+    "word": "live concert",
+    "translation_uz": "jonli konsert",
+    "definition_en": "music played in front of real crowds",
+    "example_en": "Knowing 'live concert' helps you express ideas clearly about music & performance.",
+    "example_uz": "«live concert» (jonli konsert) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 41
+  },
+  {
+    "word": "music festival",
+    "translation_uz": "musiqa festivali",
+    "definition_en": "multi-day outdoor event with many bands",
+    "example_en": "Knowing 'music festival' helps you express ideas clearly about music & performance.",
+    "example_uz": "«music festival» (musiqa festivali) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 42
+  },
+  {
+    "word": "opening act",
+    "translation_uz": "ochuvchi guruh",
+    "definition_en": "smaller band playing before main star",
+    "example_en": "Knowing 'opening act' helps you express ideas clearly about music & performance.",
+    "example_uz": "«opening act» (ochuvchi guruh) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 43
+  },
+  {
+    "word": "headliner",
+    "translation_uz": "asosiy ijrochi",
+    "definition_en": "most famous act closing a festival night",
+    "example_en": "Knowing 'headliner' helps you express ideas clearly about music & performance.",
+    "example_uz": "«headliner» (asosiy ijrochi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 44
+  },
+  {
+    "word": "encore song",
+    "translation_uz": "qayta chiqish qo'shig'i",
+    "definition_en": "bonus track performed after loud cheers",
+    "example_en": "Knowing 'encore song' helps you express ideas clearly about music & performance.",
+    "example_uz": "«encore song» (qayta chiqish qo'shig'i) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 45
+  },
+  {
+    "word": "soundcheck",
+    "translation_uz": "ovoz tekshiruvi",
+    "definition_en": "testing speakers before concert doors open",
+    "example_en": "Knowing 'soundcheck' helps you express ideas clearly about music & performance.",
+    "example_uz": "«soundcheck» (ovoz tekshiruvi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 46
+  },
+  {
+    "word": "backstage pass",
+    "translation_uz": "sahna orti ruxsatnomasi",
+    "definition_en": "badge letting crew enter artist rooms",
+    "example_en": "Knowing 'backstage pass' helps you express ideas clearly about music & performance.",
+    "example_uz": "«backstage pass» (sahna orti ruxsatnomasi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 47
+  },
+  {
+    "word": "front row",
+    "translation_uz": "birinchi qator",
+    "definition_en": "seats closest to the main stage",
+    "example_en": "Knowing 'front row' helps you express ideas clearly about music & performance.",
+    "example_uz": "«front row» (birinchi qator) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 48
+  },
+  {
+    "word": "stage lighting",
+    "translation_uz": "sahna chiroqlari",
+    "definition_en": "colorful beams lighting concert performers",
+    "example_en": "Knowing 'stage lighting' helps you express ideas clearly about music & performance.",
+    "example_uz": "«stage lighting» (sahna chiroqlari) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 49
+  },
+  {
+    "word": "crowd surfing",
+    "translation_uz": "tomoshabinlar ustida suzish",
+    "definition_en": "being passed overhead by excited fans",
+    "example_en": "Knowing 'crowd surfing' helps you express ideas clearly about music & performance.",
+    "example_uz": "«crowd surfing» (tomoshabinlar ustida suzish) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 50
+  },
+  {
+    "word": "record label",
+    "translation_uz": "ovoz yozish kompaniyasi",
+    "definition_en": "company funding and selling artists' albums",
+    "example_en": "Knowing 'record label' helps you express ideas clearly about music & performance.",
+    "example_uz": "«record label» (ovoz yozish kompaniyasi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 51
+  },
+  {
+    "word": "debut album",
+    "translation_uz": "ilk albom",
+    "definition_en": "an artist's very first full collection",
+    "example_en": "Knowing 'debut album' helps you express ideas clearly about music & performance.",
+    "example_uz": "«debut album» (ilk albom) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 52
+  },
+  {
+    "word": "hit single",
+    "translation_uz": "xit qo'shiq",
+    "definition_en": "popular track released on its own",
+    "example_en": "Knowing 'hit single' helps you express ideas clearly about music & performance.",
+    "example_uz": "«hit single» (xit qo'shiq) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 53
+  },
+  {
+    "word": "platinum record",
+    "translation_uz": "platina disk",
+    "definition_en": "award marking huge global album sales",
+    "example_en": "Knowing 'platinum record' helps you express ideas clearly about music & performance.",
+    "example_uz": "«platinum record» (platina disk) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 54
+  },
+  {
+    "word": "music chart",
+    "translation_uz": "musiqa reytingi",
+    "definition_en": "weekly ranking of most streamed songs",
+    "example_en": "Knowing 'music chart' helps you express ideas clearly about music & performance.",
+    "example_uz": "«music chart» (musiqa reytingi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 55
+  },
+  {
+    "word": "playlist",
+    "translation_uz": "pleylist",
+    "definition_en": "personal list grouping favorite tracks",
+    "example_en": "Knowing 'playlist' helps you express ideas clearly about music & performance.",
+    "example_uz": "«playlist» (pleylist) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 56
+  },
+  {
+    "word": "shuffle mode",
+    "translation_uz": "aralashtirib tinglash",
+    "definition_en": "playing songs in random surprise order",
+    "example_en": "Knowing 'shuffle mode' helps you express ideas clearly about music & performance.",
+    "example_uz": "«shuffle mode» (aralashtirib tinglash) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 57
+  },
+  {
+    "word": "repeat track",
+    "translation_uz": "qayta eshitish",
+    "definition_en": "looping one favorite song continuously",
+    "example_en": "Knowing 'repeat track' helps you express ideas clearly about music & performance.",
+    "example_uz": "«repeat track» (qayta eshitish) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 58
+  },
+  {
+    "word": "vinyl record",
+    "translation_uz": "vinil plastinka",
+    "definition_en": "flat black disc played with a needle",
+    "example_en": "Knowing 'vinyl record' helps you express ideas clearly about music & performance.",
+    "example_uz": "«vinyl record» (vinil plastinka) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 59
+  },
+  {
+    "word": "cassette tape",
+    "translation_uz": "kasseta",
+    "definition_en": "classic plastic tape recording stereo songs",
+    "example_en": "Knowing 'cassette tape' helps you express ideas clearly about music & performance.",
+    "example_uz": "«cassette tape» (kasseta) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 60
+  },
+  {
+    "word": "recording studio",
+    "translation_uz": "ovoz yozish studiyasi",
+    "definition_en": "quiet room capturing clean song tracks",
+    "example_en": "Knowing 'recording studio' helps you express ideas clearly about music & performance.",
+    "example_uz": "«recording studio» (ovoz yozish studiyasi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 61
+  },
+  {
+    "word": "mixing console",
+    "translation_uz": "miksher pulti",
+    "definition_en": "board balancing vocals and drum levels",
+    "example_en": "Knowing 'mixing console' helps you express ideas clearly about music & performance.",
+    "example_uz": "«mixing console» (miksher pulti) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 62
+  },
+  {
+    "word": "sound engineer",
+    "translation_uz": "ovoz muhandisi",
+    "definition_en": "specialist tuning live or studio audio",
+    "example_en": "Knowing 'sound engineer' helps you express ideas clearly about music & performance.",
+    "example_uz": "«sound engineer» (ovoz muhandisi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 63
+  },
+  {
+    "word": "music producer",
+    "translation_uz": "musiqa prodyuseri",
+    "definition_en": "leader guiding an album's overall sound",
+    "example_en": "Knowing 'music producer' helps you express ideas clearly about music & performance.",
+    "example_uz": "«music producer» (musiqa prodyuseri) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 64
+  },
+  {
+    "word": "lead singer",
+    "translation_uz": "bosh xonanda",
+    "definition_en": "main vocalist singing front melodies",
+    "example_en": "Knowing 'lead singer' helps you express ideas clearly about music & performance.",
+    "example_uz": "«lead singer» (bosh xonanda) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 65
+  },
+  {
+    "word": "backing vocals",
+    "translation_uz": "orqa vokal",
+    "definition_en": "harmony singers supporting the main voice",
+    "example_en": "Knowing 'backing vocals' helps you express ideas clearly about music & performance.",
+    "example_uz": "«backing vocals» (orqa vokal) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 66
+  },
+  {
+    "word": "songwriting",
+    "translation_uz": "qo'shiq yozish",
+    "definition_en": "crafting lyrics and matching tunes",
+    "example_en": "Knowing 'songwriting' helps you express ideas clearly about music & performance.",
+    "example_uz": "«songwriting» (qo'shiq yozish) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 67
+  },
+  {
+    "word": "lyric sheet",
+    "translation_uz": "qo'shiq matni",
+    "definition_en": "printed words sung across each verse",
+    "example_en": "Knowing 'lyric sheet' helps you express ideas clearly about music & performance.",
+    "example_uz": "«lyric sheet» (qo'shiq matni) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 68
+  },
+  {
+    "word": "acoustic version",
+    "translation_uz": "akustik talqin",
+    "definition_en": "stripped song played without loud amps",
+    "example_en": "Knowing 'acoustic version' helps you express ideas clearly about music & performance.",
+    "example_uz": "«acoustic version» (akustik talqin) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 69
+  },
+  {
+    "word": "live session",
+    "translation_uz": "jonli ijro",
+    "definition_en": "unplugged recording captured in one take",
+    "example_en": "Knowing 'live session' helps you express ideas clearly about music & performance.",
+    "example_uz": "«live session» (jonli ijro) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 70
+  },
+  {
+    "word": "cover song",
+    "translation_uz": "kaver qo'shiq",
+    "definition_en": "new artist performing an older classic",
+    "example_en": "Knowing 'cover song' helps you express ideas clearly about music & performance.",
+    "example_uz": "«cover song» (kaver qo'shiq) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 71
+  },
+  {
+    "word": "remix track",
+    "translation_uz": "remiks",
+    "definition_en": "fresh electronic version of a released song",
+    "example_en": "Knowing 'remix track' helps you express ideas clearly about music & performance.",
+    "example_uz": "«remix track» (remiks) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 72
+  },
+  {
+    "word": "classical piece",
+    "translation_uz": "klassik asar",
+    "definition_en": "formal music written for orchestras",
+    "example_en": "Knowing 'classical piece' helps you express ideas clearly about music & performance.",
+    "example_uz": "«classical piece» (klassik asar) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 73
+  },
+  {
+    "word": "symphony hall",
+    "translation_uz": "simfoniya zali",
+    "definition_en": "grand room shaped for clear sound",
+    "example_en": "Knowing 'symphony hall' helps you express ideas clearly about music & performance.",
+    "example_uz": "«symphony hall» (simfoniya zali) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 74
+  },
+  {
+    "word": "string quartet",
+    "translation_uz": "torli kvartet",
+    "definition_en": "four musicians playing violins and cello",
+    "example_en": "Knowing 'string quartet' helps you express ideas clearly about music & performance.",
+    "example_uz": "«string quartet» (torli kvartet) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 75
+  },
+  {
+    "word": "choir group",
+    "translation_uz": "xor jamoasi",
+    "definition_en": "large ensemble singing vocal harmonies",
+    "example_en": "Knowing 'choir group' helps you express ideas clearly about music & performance.",
+    "example_uz": "«choir group» (xor jamoasi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 76
+  },
+  {
+    "word": "opera house",
+    "translation_uz": "opera teatri",
+    "definition_en": "grand theater staging sung dramas",
+    "example_en": "Knowing 'opera house' helps you express ideas clearly about music & performance.",
+    "example_uz": "«opera house» (opera teatri) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 77
+  },
+  {
+    "word": "jazz club",
+    "translation_uz": "jaz klubi",
+    "definition_en": "intimate venue hosting improvised music",
+    "example_en": "Knowing 'jazz club' helps you express ideas clearly about music & performance.",
+    "example_uz": "«jazz club» (jaz klubi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 78
+  },
+  {
+    "word": "rock band",
+    "translation_uz": "rok guruh",
+    "definition_en": "group playing loud drums and guitars",
+    "example_en": "Knowing 'rock band' helps you express ideas clearly about music & performance.",
+    "example_uz": "«rock band» (rok guruh) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 79
+  },
+  {
+    "word": "pop star",
+    "translation_uz": "pop yulduz",
+    "definition_en": "famous singer topping mainstream charts",
+    "example_en": "Knowing 'pop star' helps you express ideas clearly about music & performance.",
+    "example_uz": "«pop star» (pop yulduz) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 80
+  },
+  {
+    "word": "folk song",
+    "translation_uz": "xalq qo'shig'i",
+    "definition_en": "traditional tune passed down generations",
+    "example_en": "Knowing 'folk song' helps you express ideas clearly about music & performance.",
+    "example_uz": "«folk song» (xalq qo'shig'i) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 81
+  },
+  {
+    "word": "lullaby",
+    "translation_uz": "alla",
+    "definition_en": "gentle soft song helping babies sleep",
+    "example_en": "Knowing 'lullaby' helps you express ideas clearly about music & performance.",
+    "example_uz": "«lullaby» (alla) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 82
+  },
+  {
+    "word": "national anthem",
+    "translation_uz": "davlat madhiyasi",
+    "definition_en": "official song honoring a whole nation",
+    "example_en": "Knowing 'national anthem' helps you express ideas clearly about music & performance.",
+    "example_uz": "«national anthem» (davlat madhiyasi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 83
+  },
+  {
+    "word": "vocal range",
+    "translation_uz": "ovoz diapazoni",
+    "definition_en": "span from lowest to highest note sung",
+    "example_en": "Knowing 'vocal range' helps you express ideas clearly about music & performance.",
+    "example_uz": "«vocal range» (ovoz diapazoni) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 84
+  },
+  {
+    "word": "pitch perfect",
+    "translation_uz": "mukammal eshitish",
+    "definition_en": "singing exact notes without drifting flat",
+    "example_en": "Knowing 'pitch perfect' helps you express ideas clearly about music & performance.",
+    "example_uz": "«pitch perfect» (mukammal eshitish) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 85
+  },
+  {
+    "word": "stage fright",
+    "translation_uz": "sahna qo'rquvi",
+    "definition_en": "nervous shaking before performing live",
+    "example_en": "Knowing 'stage fright' helps you express ideas clearly about music & performance.",
+    "example_uz": "«stage fright» (sahna qo'rquvi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 86
+  },
+  {
+    "word": "warm applause",
+    "translation_uz": "iliq qarsaklar",
+    "definition_en": "kind clapping encouraging performers",
+    "example_en": "Knowing 'warm applause' helps you express ideas clearly about music & performance.",
+    "example_uz": "«warm applause» (iliq qarsaklar) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 87
+  },
+  {
+    "word": "music school",
+    "translation_uz": "musiqa maktabi",
+    "definition_en": "place teaching instruments and theory",
+    "example_en": "Knowing 'music school' helps you express ideas clearly about music & performance.",
+    "example_uz": "«music school» (musiqa maktabi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 88
+  },
+  {
+    "word": "piano lesson",
+    "translation_uz": "pianino darsi",
+    "definition_en": "guided session practicing keys and scales",
+    "example_en": "Knowing 'piano lesson' helps you express ideas clearly about music & performance.",
+    "example_uz": "«piano lesson» (pianino darsi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 89
+  },
+  {
+    "word": "guitar pick",
+    "translation_uz": "mediator",
+    "definition_en": "tiny flat plastic triangle strumming strings",
+    "example_en": "Knowing 'guitar pick' helps you express ideas clearly about music & performance.",
+    "example_uz": "«guitar pick» (mediator) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 90
+  },
+  {
+    "word": "music stand",
+    "translation_uz": "pult",
+    "definition_en": "folding frame holding open note sheets",
+    "example_en": "Knowing 'music stand' helps you express ideas clearly about music & performance.",
+    "example_uz": "«music stand» (pult) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 91
+  },
+  {
+    "word": "metronome",
+    "translation_uz": "metronom",
+    "definition_en": "ticking tool keeping steady practice tempo",
+    "example_en": "Knowing 'metronome' helps you express ideas clearly about music & performance.",
+    "example_uz": "«metronome» (metronom) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 92
+  },
+  {
+    "word": "tuning fork",
+    "translation_uz": "kamerton",
+    "definition_en": "steel fork giving one pure pitch",
+    "example_en": "Knowing 'tuning fork' helps you express ideas clearly about music & performance.",
+    "example_uz": "«tuning fork» (kamerton) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 93
+  },
+  {
+    "word": "ear training",
+    "translation_uz": "eshitish mashqi",
+    "definition_en": "learning to recognize chords by sound",
+    "example_en": "Knowing 'ear training' helps you express ideas clearly about music & performance.",
+    "example_uz": "«ear training» (eshitish mashqi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 94
+  },
+  {
+    "word": "sight reading",
+    "translation_uz": "notadan o'qish",
+    "definition_en": "playing unfamiliar notes right on sight",
+    "example_en": "Knowing 'sight reading' helps you express ideas clearly about music & performance.",
+    "example_uz": "«sight reading» (notadan o'qish) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 95
+  },
+  {
+    "word": "daily practice",
+    "translation_uz": "kundalik mashq",
+    "definition_en": "building muscle memory twenty minutes daily",
+    "example_en": "Knowing 'daily practice' helps you express ideas clearly about music & performance.",
+    "example_uz": "«daily practice» (kundalik mashq) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 96
+  },
+  {
+    "word": "creative spark",
+    "translation_uz": "ijodiy ilhom",
+    "definition_en": "sudden burst of fresh song ideas",
+    "example_en": "Knowing 'creative spark' helps you express ideas clearly about music & performance.",
+    "example_uz": "«creative spark» (ijodiy ilhom) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 97
+  },
+  {
+    "word": "timeless classic",
+    "translation_uz": "o'lmas klassika",
+    "definition_en": "song loved warmly across many decades",
+    "example_en": "Knowing 'timeless classic' helps you express ideas clearly about music & performance.",
+    "example_uz": "«timeless classic» (o'lmas klassika) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 98
+  },
+  {
+    "word": "music theory",
+    "translation_uz": "musiqa nazariyasi",
+    "definition_en": "study of scales, chords, and harmony",
+    "example_en": "Knowing 'music theory' helps you express ideas clearly about music & performance.",
+    "example_uz": "«music theory» (musiqa nazariyasi) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 99
+  },
+  {
+    "word": "concert hall",
+    "translation_uz": "konsert zali",
+    "definition_en": "grand venue built for clear acoustics",
+    "example_en": "Knowing 'concert hall' helps you express ideas clearly about music & performance.",
+    "example_uz": "«concert hall» (konsert zali) so'zini bilish musiqa va sahna san'ati haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 100
+  }
+]

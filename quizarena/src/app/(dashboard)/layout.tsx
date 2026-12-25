@@ -1,0 +1,85 @@
+import { redirect } from "next/navigation";
+import Link from "next/link";
+import { createClient } from "@/lib/supabase/server";
+import { siteConfig } from "@/config/site";
+import { DashboardSidebar, MobileSidebarTrigger } from "@/components/dashboard/sidebar";
+import { LanguageSwitcher } from "@/components/layout/language-switcher";
+import { ThemeSwitcher } from "@/components/theme/theme-switcher";
+import { BrandLogo } from "@/components/layout/brand-logo";
+import type { Profile, UserRole } from "@/types/database";
+
+function getInitials(name: string): string {
+  const parts = name.trim().split(/\s+/).filter(Boolean);
+  if (parts.length === 0) return "QA";
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+}
+
+export default async function DashboardLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+
+  if (!user) redirect("/auth/login");
+
+  const { data } = await supabase
+    .from("profiles")
+    .select("*")
+    .eq("id", user.id)
+    .maybeSingle();
+
+  const profile = data as Profile | null;
+  const effectiveRole: UserRole = profile?.role ?? "teacher";
+  const displayName =
+    profile?.full_name ||
+    (user.user_metadata?.full_name as string | undefined) ||
+    profile?.email ||
+    user.email ||
+    "User";
+  const initials = getInitials(displayName);
+
+  return (
+    <div className="min-h-screen flex bg-background text-foreground">
+      <DashboardSidebar role={effectiveRole} />
+      <div className="flex-1 flex flex-col min-w-0">
+        <header className="sticky top-0 z-20 h-16 border-b border-border bg-card/90 dark:bg-[#0F172A]/90 backdrop-blur-md px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
+          <div className="flex items-center gap-3 min-w-0">
+            <MobileSidebarTrigger role={effectiveRole} />
+            <div className="md:hidden">
+              <Link href="/teacher">
+                <BrandLogo size="sm" compact />
+              </Link>
+            </div>
+            <span className="h-2 w-2 rounded-full bg-emerald-500 shrink-0 hidden md:inline-block" />
+            <span className="text-sm font-medium text-muted-foreground truncate hidden md:inline">
+              {siteConfig.name}
+            </span>
+          </div>
+          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+            <ThemeSwitcher />
+            <LanguageSwitcher />
+            <Link
+              href="/settings"
+              className="inline-flex items-center gap-2.5 pl-1.5 pr-2.5 sm:pr-3 py-1 rounded-full border border-border bg-background hover:bg-secondary transition-colors"
+            >
+              <span className="h-7 w-7 rounded-full bg-primary/10 text-primary border border-primary/20 flex items-center justify-center text-xs font-bold">
+                {initials}
+              </span>
+              <span className="text-sm font-medium text-foreground hidden sm:inline max-w-[160px] truncate">
+                {displayName}
+              </span>
+            </Link>
+          </div>
+        </header>
+        <main className="flex-1 p-4 sm:p-6 lg:p-8 max-w-[1320px] w-full mx-auto">
+          {children}
+        </main>
+      </div>
+    </div>
+  );
+}
