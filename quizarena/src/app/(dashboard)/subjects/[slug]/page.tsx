@@ -212,7 +212,7 @@ export default async function SubjectDetailPage({
         ) : (
           <div className="grid sm:grid-cols-2 gap-4">
             {quizzes.map((quiz) => (
-              <Link key={quiz.id} href={`/quiz/${quiz.slug}`}>
+              <Link key={quiz.id} href={`/quiz/${quiz.id}`}>
                 <Card className="hover:border-primary/40 transition-colors h-full">
                   <CardHeader>
                     <div className="flex items-center justify-between gap-2">

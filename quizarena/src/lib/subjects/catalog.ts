@@ -13,7 +13,6 @@ export const ADDITIONAL_SUBJECTS: Subject[] = [
     accent_color: "#059669",
     sort_order: 3,
     is_active: true,
-    created_at: "2026-01-01T00:00:00.000Z",
   },
   {
     id: "builtin-physics",
@@ -27,7 +26,6 @@ export const ADDITIONAL_SUBJECTS: Subject[] = [
     accent_color: "#2563EB",
     sort_order: 4,
     is_active: true,
-    created_at: "2026-01-01T00:00:00.000Z",
   },
   {
     id: "builtin-history",
@@ -41,7 +39,6 @@ export const ADDITIONAL_SUBJECTS: Subject[] = [
     accent_color: "#D97706",
     sort_order: 5,
     is_active: true,
-    created_at: "2026-01-01T00:00:00.000Z",
   },
   {
     id: "builtin-informatics",
@@ -55,7 +52,6 @@ export const ADDITIONAL_SUBJECTS: Subject[] = [
     accent_color: "#0EA5E9",
     sort_order: 6,
     is_active: true,
-    created_at: "2026-01-01T00:00:00.000Z",
   },
 ];
 
