@@ -108,3 +108,6 @@ export async function POST(request: Request) {
       await supabase.from("user_question_answers").insert(rows);
     }
   }
+
+  return NextResponse.json({ saved: true, attemptId: attempt.id });
+}
