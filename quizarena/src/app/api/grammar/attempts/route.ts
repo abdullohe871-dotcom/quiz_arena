@@ -86,9 +86,7 @@ export async function POST(request: Request) {
     .select("id, question_number")
     .eq("test_id", test.id);
 
-  if (qRows && qRows.length > 0) {
-    const qMap = new Map(qRows.map((q) => [q.question_number, q.id]));
-  if (qRows && qRows.length > 0) {
+    if (qRows && qRows.length > 0) {
     const qMap = new Map(qRows.map((q) => [q.question_number, q.id]));
 
     const rows = d.answers
@@ -110,6 +108,3 @@ export async function POST(request: Request) {
       await supabase.from("user_question_answers").insert(rows);
     }
   }
-
-  return NextResponse.json({ saved: true, attemptId: attempt.id });
-}
