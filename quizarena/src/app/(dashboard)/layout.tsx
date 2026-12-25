@@ -44,10 +44,10 @@ export default async function DashboardLayout({
   const initials = getInitials(displayName);
 
   return (
-    <div className="min-h-screen flex bg-background text-foreground">
+    <div className="min-h-screen flex bg-transparent text-foreground">
       <DashboardSidebar role={effectiveRole} />
       <div className="flex-1 flex flex-col min-w-0">
-        <header className="sticky top-0 z-20 h-16 border-b border-border bg-card/90 dark:bg-[#0F172A]/90 backdrop-blur-md px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
+        <header className="sticky top-0 z-20 h-16 border-b border-border bg-card/85 dark:bg-[#090B10]/85 backdrop-blur-md px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
           <div className="flex items-center gap-3 min-w-0">
             <MobileSidebarTrigger role={effectiveRole} />
             <div className="md:hidden">
@@ -55,7 +55,7 @@ export default async function DashboardLayout({
                 <BrandLogo size="sm" compact />
               </Link>
             </div>
-            <span className="h-2 w-2 rounded-full bg-emerald-500 shrink-0 hidden md:inline-block" />
+            <span className="h-2 w-2 rounded-full bg-primary shrink-0 hidden md:inline-block" />
             <span className="text-sm font-medium text-muted-foreground truncate hidden md:inline">
               {siteConfig.name}
             </span>
@@ -65,9 +65,9 @@ export default async function DashboardLayout({
             <LanguageSwitcher />
             <Link
               href="/settings"
-              className="inline-flex items-center gap-2.5 pl-1.5 pr-2.5 sm:pr-3 py-1 rounded-full border border-border bg-background hover:bg-secondary transition-colors"
+              className="inline-flex items-center gap-2.5 pl-1.5 pr-2.5 sm:pr-3 py-1 rounded-full border border-border bg-card/80 hover:bg-secondary transition-colors"
             >
-              <span className="h-7 w-7 rounded-full bg-primary/10 text-primary border border-primary/20 flex items-center justify-center text-xs font-bold">
+              <span className="h-7 w-7 rounded-full bg-primary/15 text-primary border border-primary/25 flex items-center justify-center text-xs font-bold">
                 {initials}
               </span>
               <span className="text-sm font-medium text-foreground hidden sm:inline max-w-[160px] truncate">
