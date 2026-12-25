@@ -90,7 +90,7 @@ export async function POST(request: Request) {
     const qMap = new Map(qRows.map((q) => [q.question_number, q.id]));
   const rows = d.answers
   .map((a) => {
-    const qid = a.questionId; // or whatever your original line 93 was (e.g., questionMap.get(a.questionNumber))
+    const qid = questionIdByNumber.get(a.questionNumber); // ose questionMap[a.questionNumber]
     if (!qid) return null;
     return {
       attempt_id: attempt.id,
@@ -102,11 +102,4 @@ export async function POST(request: Request) {
     };
   })
   .filter((row): row is NonNullable<typeof row> => row !== null);
-
-if (rows.length > 0) {
-  await supabase.from("user_question_answers").insert(rows);
-}
-  }
-
-  return NextResponse.json({ saved: true, attemptId: attempt.id });
 }
