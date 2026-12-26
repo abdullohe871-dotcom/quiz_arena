@@ -9,7 +9,6 @@ import {
   Sparkles,
   FileText,
   AlignLeft,
-  FlaskConical,
 } from "lucide-react";
 import { createClient } from "@/lib/supabase/server";
 import { getServerI18n } from "@/lib/i18n/server";
@@ -21,10 +20,6 @@ import { RUSSIAN_GRAMMAR_LESSONS } from "@/lib/curriculum/data/russian-grammar";
 import { RUSSIAN_VOCAB_STARTER_80 } from "@/lib/curriculum/data/russian-vocab-batches";
 import { RUSSIAN_READING_LIBRARY } from "@/lib/curriculum/data/russian-reading-library";
 import { RUSSIAN_SYNTAX_LESSONS } from "@/lib/curriculum/data/russian-syntax";
-import {
-  BIOLOGY_TESTS_META,
-  BIOLOGY_QUESTIONS_BY_TEST_ID,
-} from "@/lib/curriculum/data/biology";
 import type { Subject } from "@/types/database";
 import type { Category, Quiz } from "@/types/quiz";
 
@@ -77,7 +72,6 @@ export default async function SubjectDetailPage({
     subject.slug === "russian" ||
     subject.slug === "russian-language" ||
     subject.slug === "rus-tili";
-  const isBiology = subject.slug === "biology" || subject.slug === "biologiya";
 
   return (
     <div className="space-y-8 qf-reveal-in">
@@ -371,62 +365,6 @@ export default async function SubjectDetailPage({
               ))}
             </div>
           </section>
-        </div>
-      )}
-
-      {/* Biology Grades 7–11 Modules */}
-      {isBiology && (
-        <div className="space-y-4">
-          <div className="flex items-center justify-between gap-2">
-            <h2 className="text-lg font-semibold flex items-center gap-2">
-              <FlaskConical className="h-5 w-5 text-primary" />
-              Biologiya testlari (7–11-sinflar)
-            </h2>
-            <Badge variant="pro">5 ta test • 100 ta savol</Badge>
-          </div>
-          <div className="space-y-3">
-            {BIOLOGY_TESTS_META.map((meta) => {
-              const testQuestions = BIOLOGY_QUESTIONS_BY_TEST_ID[meta.id] ?? [];
-              return (
-                <details
-                  key={meta.id}
-                  className="rounded-xl border border-border bg-card p-4"
-                >
-                  <summary className="cursor-pointer font-medium flex items-center justify-between gap-2">
-                    <span>{meta.title}</span>
-                    <Badge variant="secondary">{testQuestions.length} ta savol</Badge>
-                  </summary>
-                  <div className="mt-4 space-y-3 text-sm">
-                    <p className="text-muted-foreground">{meta.topic}</p>
-                    <div className="space-y-3">
-                      {testQuestions.map((q, idx) => (
-                        <div key={q.id} className="rounded-lg border border-border/70 p-3 space-y-1.5">
-                          <p className="font-medium">
-                            {idx + 1}. {q.question}
-                          </p>
-                          <ul className="grid sm:grid-cols-2 gap-1 text-xs text-muted-foreground">
-                            {q.options.map((opt, oi) => (
-                              <li
-                                key={oi}
-                                className={
-                                  oi === q.correctIndex
-                                    ? "font-semibold text-emerald-600 dark:text-emerald-400"
-                                    : ""
-                                }
-                              >
-                                {String.fromCharCode(65 + oi)}) {opt}
-                              </li>
-                            ))}
-                          </ul>
-                          <p className="text-xs text-muted-foreground">Izoh: {q.explanation}</p>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                </details>
-              );
-            })}
-          </div>
         </div>
       )}
 
