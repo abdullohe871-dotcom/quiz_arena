@@ -9,7 +9,6 @@ import {
   PlusCircle,
   Compass,
   BookOpen,
-  Users,
   BarChart3,
   CreditCard,
   SlidersHorizontal,
@@ -66,10 +65,7 @@ const SidebarContent = memo(function SidebarContent({
       ];
 
   const teamItems = canManage
-    ? [
-        { label: t.nav.students, icon: Users },
-        { label: t.nav.analytics, icon: BarChart3 },
-      ]
+    ? [{ label: t.nav.analytics, icon: BarChart3 }]
     : [];
 
   const settingsActive = pathname === "/settings" || pathname.startsWith("/settings/");
