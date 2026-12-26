@@ -20,6 +20,7 @@ import { RUSSIAN_GRAMMAR_LESSONS } from "@/lib/curriculum/data/russian-grammar";
 import { RUSSIAN_VOCAB_STARTER_80 } from "@/lib/curriculum/data/russian-vocab-batches";
 import { RUSSIAN_READING_LIBRARY } from "@/lib/curriculum/data/russian-reading-library";
 import { RUSSIAN_SYNTAX_LESSONS } from "@/lib/curriculum/data/russian-syntax";
+import { RussianQuizPanel } from "@/components/curriculum/russian-quiz-panel";
 import type { Subject } from "@/types/database";
 import type { Category, Quiz } from "@/types/quiz";
 
@@ -72,6 +73,25 @@ export default async function SubjectDetailPage({
     subject.slug === "russian" ||
     subject.slug === "russian-language" ||
     subject.slug === "rus-tili";
+
+  const russianQuizQuestions = isRussian
+    ? [
+        ...RUSSIAN_GRAMMAR_LESSONS.flatMap((lesson) =>
+          lesson.quiz.map((q) => ({
+            ...q,
+            sourceLabel: lesson.titleRu,
+            section: "grammar" as const,
+          }))
+        ),
+        ...RUSSIAN_READING_LIBRARY.flatMap((passage) =>
+          passage.questions.map((q) => ({
+            ...q,
+            sourceLabel: `${passage.level} • ${passage.titleRu}`,
+            section: "reading" as const,
+          }))
+        ),
+      ]
+    : [];
 
   return (
     <div className="space-y-8 qf-reveal-in">
@@ -365,78 +385,85 @@ export default async function SubjectDetailPage({
               ))}
             </div>
           </section>
+
+          {/* 5. Interactive Russian Quiz (34 questions) */}
+          <RussianQuizPanel questions={russianQuizQuestions} />
         </div>
       )}
 
-      <div className="space-y-3">
-        <h2 className="text-lg font-semibold">{t.subjects.topicsTitle}</h2>
-        <div className="flex flex-wrap gap-2">
-          {categories.map((cat) => {
-            if (subject.slug === "english" && cat.slug === "vocabulary") {
-              return (
-                <Link key={cat.id} href="/subjects/english/vocabulary">
-                  <Badge className="px-3.5 py-1.5 text-sm font-medium bg-qf-soft text-primary hover:bg-primary hover:text-white transition-colors cursor-pointer">
-                    <BookOpen className="h-3.5 w-3.5 mr-1.5" />
+      {!isRussian && (
+        <>
+          <div className="space-y-3">
+            <h2 className="text-lg font-semibold">{t.subjects.topicsTitle}</h2>
+            <div className="flex flex-wrap gap-2">
+              {categories.map((cat) => {
+                if (subject.slug === "english" && cat.slug === "vocabulary") {
+                  return (
+                    <Link key={cat.id} href="/subjects/english/vocabulary">
+                      <Badge className="px-3.5 py-1.5 text-sm font-medium bg-qf-soft text-primary hover:bg-primary hover:text-white transition-colors cursor-pointer">
+                        <BookOpen className="h-3.5 w-3.5 mr-1.5" />
+                        {localized(cat)}
+                      </Badge>
+                    </Link>
+                  );
+                }
+                if (subject.slug === "english" && cat.slug === "grammar") {
+                  return (
+                    <Link key={cat.id} href="/subjects/english/grammar">
+                      <Badge className="px-3.5 py-1.5 text-sm font-medium bg-qf-soft text-primary hover:bg-primary hover:text-white transition-colors cursor-pointer">
+                        <GraduationCap className="h-3.5 w-3.5 mr-1.5" />
+                        {localized(cat)}
+                      </Badge>
+                    </Link>
+                  );
+                }
+                if (subject.slug === "english" && cat.slug === "idioms") {
+                  return (
+                    <Link key={cat.id} href="/subjects/english/idioms">
+                      <Badge className="px-3.5 py-1.5 text-sm font-medium bg-amber-500/15 text-amber-700 dark:text-amber-300 hover:bg-amber-500 hover:text-white transition-colors cursor-pointer">
+                        <Sparkles className="h-3.5 w-3.5 mr-1.5" />
+                        {localized(cat)}
+                      </Badge>
+                    </Link>
+                  );
+                }
+                return (
+                  <Badge key={cat.id} variant="secondary" className="px-3.5 py-1.5 text-sm font-normal">
                     {localized(cat)}
                   </Badge>
-                </Link>
-              );
-            }
-            if (subject.slug === "english" && cat.slug === "grammar") {
-              return (
-                <Link key={cat.id} href="/subjects/english/grammar">
-                  <Badge className="px-3.5 py-1.5 text-sm font-medium bg-qf-soft text-primary hover:bg-primary hover:text-white transition-colors cursor-pointer">
-                    <GraduationCap className="h-3.5 w-3.5 mr-1.5" />
-                    {localized(cat)}
-                  </Badge>
-                </Link>
-              );
-            }
-            if (subject.slug === "english" && cat.slug === "idioms") {
-              return (
-                <Link key={cat.id} href="/subjects/english/idioms">
-                  <Badge className="px-3.5 py-1.5 text-sm font-medium bg-amber-500/15 text-amber-700 dark:text-amber-300 hover:bg-amber-500 hover:text-white transition-colors cursor-pointer">
-                    <Sparkles className="h-3.5 w-3.5 mr-1.5" />
-                    {localized(cat)}
-                  </Badge>
-                </Link>
-              );
-            }
-            return (
-              <Badge key={cat.id} variant="secondary" className="px-3.5 py-1.5 text-sm font-normal">
-                {localized(cat)}
-              </Badge>
-            );
-          })}
-        </div>
-      </div>
-
-      <div className="space-y-3">
-        <h2 className="text-lg font-semibold">{t.subjects.publishedQuizzesTitle}</h2>
-        {quizzes.length === 0 ? (
-          <Card>
-            <CardContent className="py-10 text-center text-sm text-muted-foreground">
-              {t.subjects.noQuizzesYet}
-            </CardContent>
-          </Card>
-        ) : (
-          <div className="grid sm:grid-cols-2 gap-4">
-            {quizzes.map((quiz) => (
-              <Link key={quiz.id} href={`/quiz/${quiz.id}`}>
-                <Card className="hover:border-primary/40 transition-colors h-full">
-                  <CardHeader>
-                    <div className="flex items-center justify-between gap-2">
-                      <CardTitle className="text-base">{quiz.title}</CardTitle>
-                      <Badge variant="outline" className="uppercase">{quiz.language}</Badge>
-                    </div>
-                    <CardDescription>{quiz.description || quiz.difficulty}</CardDescription>
-                  </CardHeader>
-                </Card>
-              </Link>
-            ))}
+                );
+              })}
+            </div>
           </div>
-        )}
-      </div>
+
+          <div className="space-y-3">
+            <h2 className="text-lg font-semibold">{t.subjects.publishedQuizzesTitle}</h2>
+            {quizzes.length === 0 ? (
+              <Card>
+                <CardContent className="py-10 text-center text-sm text-muted-foreground">
+                  {t.subjects.noQuizzesYet}
+                </CardContent>
+              </Card>
+            ) : (
+              <div className="grid sm:grid-cols-2 gap-4">
+                {quizzes.map((quiz) => (
+                  <Link key={quiz.id} href={`/quiz/${quiz.id}`}>
+                    <Card className="hover:border-primary/40 transition-colors h-full">
+                      <CardHeader>
+                        <div className="flex items-center justify-between gap-2">
+                          <CardTitle className="text-base">{quiz.title}</CardTitle>
+                          <Badge variant="outline" className="uppercase">{quiz.language}</Badge>
+                        </div>
+                        <CardDescription>{quiz.description || quiz.difficulty}</CardDescription>
+                      </CardHeader>
+                    </Card>
+                  </Link>
+                ))}
+              </div>
+            )}
+          </div>
+        </>
+      )}
     </div>
   );
 }
