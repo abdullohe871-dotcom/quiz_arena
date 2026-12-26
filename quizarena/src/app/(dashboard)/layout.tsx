@@ -29,11 +29,11 @@ export default async function DashboardLayout({
 
   const { data } = await supabase
     .from("profiles")
-    .select("*")
+    .select("full_name, email, role")
     .eq("id", user.id)
     .maybeSingle();
 
-  const profile = data as Profile | null;
+  const profile = data as Pick<Profile, "full_name" | "email" | "role"> | null;
   const effectiveRole: UserRole = profile?.role ?? "teacher";
   const displayName =
     profile?.full_name ||
@@ -47,7 +47,7 @@ export default async function DashboardLayout({
     <div className="min-h-screen flex bg-transparent text-foreground">
       <DashboardSidebar role={effectiveRole} />
       <div className="flex-1 flex flex-col min-w-0">
-        <header className="sticky top-0 z-20 h-16 border-b border-border bg-card/85 dark:bg-[#090B10]/85 backdrop-blur-md px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
+        <header className="sticky top-0 z-20 h-16 border-b border-border/60 bg-background/95 md:bg-background/90 px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
           <div className="flex items-center gap-3 min-w-0">
             <MobileSidebarTrigger role={effectiveRole} />
             <div className="md:hidden">
@@ -65,7 +65,7 @@ export default async function DashboardLayout({
             <LanguageSwitcher />
             <Link
               href="/settings"
-              className="inline-flex items-center gap-2.5 pl-1.5 pr-2.5 sm:pr-3 py-1 rounded-full border border-border bg-card/80 hover:bg-secondary transition-colors"
+              className="inline-flex items-center gap-2.5 pl-1.5 pr-2.5 sm:pr-3 py-1 rounded-full border border-border bg-card hover:bg-secondary transition-colors"
             >
               <span className="h-7 w-7 rounded-full bg-primary/15 text-primary border border-primary/25 flex items-center justify-center text-xs font-bold">
                 {initials}
