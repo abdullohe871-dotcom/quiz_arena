@@ -106,7 +106,7 @@ export default async function SubjectDetailPage({
                   <div className="h-11 w-11 rounded-2xl bg-qf-soft flex items-center justify-center text-primary">
                     <Layers className="h-5 w-5" />
                   </div>
-                  <Badge variant="pro">30 Sets • 3,000 Words</Badge>
+                  <Badge variant="pro">30 Sets • 6,000 Words</Badge>
                 </div>
                 <CardTitle className="flex items-center justify-between gap-2 text-xl">
                   <span>{t.vocabulary.title}</span>
