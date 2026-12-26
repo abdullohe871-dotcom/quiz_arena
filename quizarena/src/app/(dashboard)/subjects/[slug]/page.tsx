@@ -9,6 +9,7 @@ import {
   Sparkles,
   FileText,
   AlignLeft,
+  CheckCircle2,
 } from "lucide-react";
 import { createClient } from "@/lib/supabase/server";
 import { getServerI18n } from "@/lib/i18n/server";
@@ -20,7 +21,6 @@ import { RUSSIAN_GRAMMAR_LESSONS } from "@/lib/curriculum/data/russian-grammar";
 import { RUSSIAN_VOCAB_STARTER_80 } from "@/lib/curriculum/data/russian-vocab-batches";
 import { RUSSIAN_READING_LIBRARY } from "@/lib/curriculum/data/russian-reading-library";
 import { RUSSIAN_SYNTAX_LESSONS } from "@/lib/curriculum/data/russian-syntax";
-import { RussianQuizPanel } from "@/components/curriculum/russian-quiz-panel";
 import type { Subject } from "@/types/database";
 import type { Category, Quiz } from "@/types/quiz";
 
@@ -80,14 +80,12 @@ export default async function SubjectDetailPage({
           lesson.quiz.map((q) => ({
             ...q,
             sourceLabel: lesson.titleRu,
-            section: "grammar" as const,
           }))
         ),
         ...RUSSIAN_READING_LIBRARY.flatMap((passage) =>
           passage.questions.map((q) => ({
             ...q,
             sourceLabel: `${passage.level} • ${passage.titleRu}`,
-            section: "reading" as const,
           }))
         ),
       ]
@@ -249,18 +247,18 @@ export default async function SubjectDetailPage({
               </Card>
             </a>
 
-            <a href="#ru-syntax" className="group">
+            <a href="#ru-tests" className="group">
               <Card className="h-full border-primary/20 hover:border-primary/60 transition-all overflow-hidden">
                 <div className="h-1.5 bg-amber-500" />
                 <CardHeader className="space-y-2">
                   <div className="flex items-center justify-between">
                     <div className="h-10 w-10 rounded-xl bg-amber-500/15 flex items-center justify-center text-amber-600 dark:text-amber-400">
-                      <AlignLeft className="h-5 w-5" />
+                      <CheckCircle2 className="h-5 w-5" />
                     </div>
-                    <Badge variant="pro">{RUSSIAN_SYNTAX_LESSONS.length} ta mavzu</Badge>
+                    <Badge variant="pro">{russianQuizQuestions.length} ta savol</Badge>
                   </div>
-                  <CardTitle className="text-lg">Структура предложения</CardTitle>
-                  <CardDescription>Gap bo&apos;laklari va tahlil</CardDescription>
+                  <CardTitle className="text-lg">Rus tili testlari</CardTitle>
+                  <CardDescription>Grammatika va matn savollari</CardDescription>
                 </CardHeader>
               </Card>
             </a>
@@ -346,18 +344,6 @@ export default async function SubjectDetailPage({
                         </Badge>
                       ))}
                     </div>
-                    <div className="space-y-2 pt-2 border-t border-border">
-                      {passage.questions.map((q, qi) => (
-                        <div key={q.id} className="space-y-1">
-                          <p className="font-medium">
-                            {qi + 1}. {q.question}
-                          </p>
-                          <p className="text-xs text-muted-foreground">
-                            To&apos;g&apos;ri javob: <strong>{q.options[q.correctIndex]}</strong> — {q.explanation}
-                          </p>
-                        </div>
-                      ))}
-                    </div>
                   </div>
                 </details>
               ))}
@@ -366,7 +352,10 @@ export default async function SubjectDetailPage({
 
           {/* 4. Russian Syntax */}
           <section id="ru-syntax" className="space-y-3">
-            <h2 className="text-lg font-semibold">Структура предложения ({RUSSIAN_SYNTAX_LESSONS.length} ta mavzu)</h2>
+            <h2 className="text-lg font-semibold flex items-center gap-2">
+              <AlignLeft className="h-5 w-5 text-primary" />
+              Структура предложения ({RUSSIAN_SYNTAX_LESSONS.length} ta mavzu)
+            </h2>
             <div className="grid sm:grid-cols-2 gap-3">
               {RUSSIAN_SYNTAX_LESSONS.map((syn) => (
                 <Card key={syn.id}>
@@ -386,8 +375,51 @@ export default async function SubjectDetailPage({
             </div>
           </section>
 
-          {/* 5. Interactive Russian Quiz (34 questions) */}
-          <RussianQuizPanel questions={russianQuizQuestions} />
+          {/* 5. Russian Quiz (all 34 questions — built-in, no extra file needed) */}
+          <section id="ru-tests" className="space-y-3">
+            <h2 className="text-lg font-semibold">
+              Rus tili testlari ({russianQuizQuestions.length} ta savol)
+            </h2>
+            <div className="space-y-3">
+              {russianQuizQuestions.map((q, idx) => (
+                <Card key={q.id}>
+                  <CardContent className="p-4 space-y-3">
+                    <div className="flex flex-wrap items-start justify-between gap-2">
+                      <p className="font-medium text-sm">
+                        {idx + 1}. {q.question}
+                      </p>
+                      <Badge variant="outline" className="text-[11px] shrink-0">
+                        {q.sourceLabel}
+                      </Badge>
+                    </div>
+
+                    <ul className="grid sm:grid-cols-2 gap-2 text-sm">
+                      {q.options.map((opt, oi) => (
+                        <li
+                          key={oi}
+                          className="rounded-lg border border-border px-3 py-2"
+                        >
+                          <strong>{String.fromCharCode(65 + oi)})</strong> {opt}
+                        </li>
+                      ))}
+                    </ul>
+
+                    <details className="text-xs">
+                      <summary className="cursor-pointer font-medium text-primary">
+                        Javobni ko&apos;rsatish
+                      </summary>
+                      <p className="mt-2 rounded-lg bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 p-2.5">
+                        <strong>
+                          {String.fromCharCode(65 + q.correctIndex)}) {q.options[q.correctIndex]}
+                        </strong>{" "}
+                        — {q.explanation}
+                      </p>
+                    </details>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </section>
         </div>
       )}
 
