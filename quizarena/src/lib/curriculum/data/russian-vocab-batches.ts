@@ -1,4 +1,16 @@
-import type { VocabFlashcard } from "../types";
+export type VocabLevel = "A1" | "A2" | "B1" | "B2";
+
+export interface VocabFlashcard {
+  id: string;
+  wordRu: string;
+  stressRu: string;
+  translationUz: string;
+  translationEn: string;
+  exampleRu: string;
+  exampleUz: string;
+  topic: string;
+  level: VocabLevel;
+}
 
 export const RUSSIAN_VOCAB_STARTER_80: VocabFlashcard[] = [
   { id: "rv-a1-0001", wordRu: "дом", stressRu: "дом", translationUz: "uy", translationEn: "house", exampleRu: "Мой дом рядом со школой.", exampleUz: "Mening uyim maktab yonida.", topic: "Everyday", level: "A1" },
@@ -84,4 +96,65 @@ export const RUSSIAN_VOCAB_STARTER_80: VocabFlashcard[] = [
   { id: "rv-b2-0078", wordRu: "постепенно", stressRu: "постепе́нно", translationUz: "asta-sekin", translationEn: "gradually", exampleRu: "Навык растёт постепенно.", exampleUz: "Ko‘nikma asta-sekin o‘sadi.", topic: "Adverbs", level: "B2" },
   { id: "rv-b2-0079", wordRu: "следовательно", stressRu: "сле́довательно", translationUz: "demak / natijada", translationEn: "consequently", exampleRu: "Следовательно, ответ верен.", exampleUz: "Demak, javob to‘g‘ri.", topic: "Connectors", level: "B2" },
   { id: "rv-b2-0080", wordRu: "несмотря на", stressRu: "несмотря́ на", translationUz: "...ga qaramay", translationEn: "despite", exampleRu: "Он пришёл, несмотря на дождь.", exampleUz: "Yomg‘irga qaramay keldi.", topic: "Connectors", level: "B2" },
+];
+
+export const RUSSIAN_VOCAB_BATCH_2: VocabFlashcard[] = [
+  { id: "rv-a1-0081", wordRu: "человек", stressRu: "челове́к", translationUz: "inson / odam", translationEn: "person / human", exampleRu: "Он хороший человек.", exampleUz: "U yaxshi odam.", topic: "People", level: "A1" },
+  { id: "rv-a1-0082", wordRu: "деньги", stressRu: "де́ньги", translationUz: "pul", translationEn: "money", exampleRu: "У меня есть деньги.", exampleUz: "Menda pul bor.", topic: "Everyday", level: "A1" },
+  { id: "rv-a1-0083", wordRu: "работа", stressRu: "рабо́та", translationUz: "ish", translationEn: "work / job", exampleRu: "Моя работа мне нравится.", exampleUz: "Ishim menga yoqadi.", topic: "Career", level: "A1" },
+  { id: "rv-a1-0084", wordRu: "машина", stressRu: "маши́на", translationUz: "mashina", translationEn: "car", exampleRu: "Это красная машина.", exampleUz: "Bu qizil mashina.", topic: "Travel", level: "A1" },
+  { id: "rv-a1-0085", wordRu: "хлеб", stressRu: "хлеб", translationUz: "non", translationEn: "bread", exampleRu: "Купи свежий хлеб.", exampleUz: "Yangi non sotib ol.", topic: "Food", level: "A1" },
+  { id: "rv-a1-0086", wordRu: "молоко", stressRu: "молоко́", translationUz: "sut", translationEn: "milk", exampleRu: "Я пью тёплое молоко.", exampleUz: "Men iliq sut ichaman.", topic: "Food", level: "A1" },
+  { id: "rv-a1-0087", wordRu: "чай", stressRu: "чай", translationUz: "choy", translationEn: "tea", exampleRu: "Хочешь зелёный чай?", exampleUz: "Ko‘k choy xohlaysanmi?", topic: "Food", level: "A1" },
+  { id: "rv-a1-0088", wordRu: "утро", stressRu: "у́тро", translationUz: "tong / ertalab", translationEn: "morning", exampleRu: "Доброе утро!", exampleUz: "Xayrli tong!", topic: "Time", level: "A1" },
+  { id: "rv-a1-0089", wordRu: "вечер", stressRu: "ве́чер", translationUz: "kechqurun", translationEn: "evening", exampleRu: "Вечером мы гуляем.", exampleUz: "Kechqurun biz sayr qilamiz.", topic: "Time", level: "A1" },
+  { id: "rv-a1-0090", wordRu: "ночь", stressRu: "ночь", translationUz: "tun", translationEn: "night", exampleRu: "Ночью на улице тихо.", exampleUz: "Tunda ko‘cha jimjit.", topic: "Time", level: "A1" },
+  { id: "rv-a1-0091", wordRu: "окно", stressRu: "окно́", translationUz: "deraza", translationEn: "window", exampleRu: "Открой, пожалуйста, окно.", exampleUz: "Iltimos, derazani oching.", topic: "Everyday", level: "A1" },
+  { id: "rv-a1-0092", wordRu: "дверь", stressRu: "дверь", translationUz: "eshik", translationEn: "door", exampleRu: "Закройте дверь.", exampleUz: "Eshikni yoping.", topic: "Everyday", level: "A1" },
+  { id: "rv-a1-0093", wordRu: "стол", stressRu: "стол", translationUz: "stol", translationEn: "table", exampleRu: "Книга лежит на столе.", exampleUz: "Kitob stol ustida yotibdi.", topic: "Everyday", level: "A1" },
+  { id: "rv-a1-0094", wordRu: "комната", stressRu: "ко́мната", translationUz: "xona", translationEn: "room", exampleRu: "Эта комната светлая.", exampleUz: "Bu xona yorug‘.", topic: "Everyday", level: "A1" },
+  { id: "rv-a1-0095", wordRu: "красивый", stressRu: "краси́вый", translationUz: "chiroyli", translationEn: "beautiful", exampleRu: "Какой красивый цветок!", exampleUz: "Qanday chiroyli gul!", topic: "Adjectives", level: "A1" },
+
+  { id: "rv-a2-0096", wordRu: "магазин", stressRu: "магази́н", translationUz: "do‘kon", translationEn: "shop / store", exampleRu: "Я иду в магазин.", exampleUz: "Men do‘konga ketyapman.", topic: "Places", level: "A2" },
+  { id: "rv-a2-0097", wordRu: "больница", stressRu: "больни́ца", translationUz: "kasalxona", translationEn: "hospital", exampleRu: "Больница находится рядом.", exampleUz: "Kasalxona yaqin joyda.", topic: "Health", level: "A2" },
+  { id: "rv-a2-0098", wordRu: "аптека", stressRu: "апте́ка", translationUz: "dorixona", translationEn: "pharmacy", exampleRu: "Лекарство есть в аптеке.", exampleUz: "Dori dorixonada bor.", topic: "Health", level: "A2" },
+  { id: "rv-a2-0099", wordRu: "вокзал", stressRu: "вокза́л", translationUz: "vokzal", translationEn: "station", exampleRu: "Поезд прибыл на вокзал.", exampleUz: "Poyezd vokzalga keldi.", topic: "Travel", level: "A2" },
+  { id: "rv-a2-0100", wordRu: "билет", stressRu: "биле́т", translationUz: "chipta", translationEn: "ticket", exampleRu: "Я купил билет онлайн.", exampleUz: "Men chiptani onlayn sotib oldim.", topic: "Travel", level: "A2" },
+  { id: "rv-a2-0101", wordRu: "остановка", stressRu: "остано́вка", translationUz: "bekat", translationEn: "bus stop", exampleRu: "Где автобусная остановка?", exampleUz: "Avtobus bekati qayerda?", topic: "Travel", level: "A2" },
+  { id: "rv-a2-0102", wordRu: "покупать", stressRu: "покупа́ть", translationUz: "sotib olmoq", translationEn: "to buy", exampleRu: "Мы покупаем фрукты.", exampleUz: "Biz mevalar sotib olyapmiz.", topic: "Verbs", level: "A2" },
+  { id: "rv-a2-0103", wordRu: "продавать", stressRu: "продава́ть", translationUz: "sotmoq", translationEn: "to sell", exampleRu: "Здесь продают книги.", exampleUz: "Bu yerda kitob sotishadi.", topic: "Verbs", level: "A2" },
+  { id: "rv-a2-0104", wordRu: "встречать", stressRu: "встреча́ть", translationUz: "kutib olmoq / uchratmoq", translationEn: "to meet", exampleRu: "Я встречаю друга в аэропорту.", exampleUz: "Men do‘stimni aeroportda kutib olyapman.", topic: "Verbs", level: "A2" },
+  { id: "rv-a2-0105", wordRu: "забывать", stressRu: "забыва́ть", translationUz: "unutmoq", translationEn: "to forget", exampleRu: "Не забывай свои ключи.", exampleUz: "Kalitlaringni unutma.", topic: "Verbs", level: "A2" },
+  { id: "rv-a2-0106", wordRu: "помнить", stressRu: "по́мнить", translationUz: "eslamoq / yodda tutmoq", translationEn: "to remember", exampleRu: "Я хорошо помню этот день.", exampleUz: "Men bu kunni yaxshi eslayman.", topic: "Verbs", level: "A2" },
+  { id: "rv-a2-0107", wordRu: "ждать", stressRu: "ждать", translationUz: "kutmoq", translationEn: "to wait", exampleRu: "Мы ждём автобус.", exampleUz: "Biz avtobus kutyapmiz.", topic: "Verbs", level: "A2" },
+  { id: "rv-a2-0108", wordRu: "свободный", stressRu: "свобо́дный", translationUz: "bo‘sh / erkin", translationEn: "free", exampleRu: "Этот стул свободный?", exampleUz: "Bu stul bo‘shmi?", topic: "Adjectives", level: "A2" },
+  { id: "rv-a2-0109", wordRu: "занятый", stressRu: "за́нятый", translationUz: "band", translationEn: "busy", exampleRu: "Сегодня я очень занят.", exampleUz: "Bugun men juda bandman.", topic: "Adjectives", level: "A2" },
+  { id: "rv-a2-0110", wordRu: "дорогой", stressRu: "дорого́й", translationUz: "qimmat / aziz", translationEn: "expensive / dear", exampleRu: "Это очень дорогой ресторан.", exampleUz: "Bu juda qimmat restoran.", topic: "Adjectives", level: "A2" },
+
+  { id: "rv-b1-0111", wordRu: "мнение", stressRu: "мне́ние", translationUz: "fikr", translationEn: "opinion", exampleRu: "Мне важно твоё мнение.", exampleUz: "Menga sening fikring muhim.", topic: "Academic", level: "B1" },
+  { id: "rv-b1-0112", wordRu: "уровень", stressRu: "у́ровень", translationUz: "daraja", translationEn: "level", exampleRu: "Мой уровень русского растёт.", exampleUz: "Rus tili darajam o‘syapti.", topic: "Education", level: "B1" },
+  { id: "rv-b1-0113", wordRu: "условие", stressRu: "усло́вие", translationUz: "shart / sharoit", translationEn: "condition", exampleRu: "Это главное условие договора.", exampleUz: "Bu shartnomaning asosiy sharti.", topic: "Career", level: "B1" },
+  { id: "rv-b1-0114", wordRu: "договор", stressRu: "догово́р", translationUz: "shartnoma", translationEn: "contract", exampleRu: "Мы подписали договор.", exampleUz: "Biz shartnoma imzoladik.", topic: "Career", level: "B1" },
+  { id: "rv-b1-0115", wordRu: "зарплата", stressRu: "зарпла́та", translationUz: "maosh", translationEn: "salary", exampleRu: "У него высокая зарплата.", exampleUz: "Uning maoshi yuqori.", topic: "Career", level: "B1" },
+  { id: "rv-b1-0116", wordRu: "привычка", stressRu: "привы́чка", translationUz: "odat", translationEn: "habit", exampleRu: "Чтение — полезная привычка.", exampleUz: "Kitob o‘qish — foydali odat.", topic: "Everyday", level: "B1" },
+  { id: "rv-b1-0117", wordRu: "предлагать", stressRu: "предлага́ть", translationUz: "taklif qilmoq", translationEn: "to offer / suggest", exampleRu: "Я предлагаю пойти в парк.", exampleUz: "Men bog‘ga borishni taklif qilaman.", topic: "Verbs", level: "B1" },
+  { id: "rv-b1-0118", wordRu: "отказываться", stressRu: "отка́зываться", translationUz: "rad etmoq / voz kechmoq", translationEn: "to refuse", exampleRu: "Он отказался от помощи.", exampleUz: "U yordamdan voz kechdi.", topic: "Verbs", level: "B1" },
+  { id: "rv-b1-0119", wordRu: "обещать", stressRu: "обеща́ть", translationUz: "va’da bermoq", translationEn: "to promise", exampleRu: "Я обещаю прийти вовремя.", exampleUz: "Vaqtida kelishga va’da beraman.", topic: "Verbs", level: "B1" },
+  { id: "rv-b1-0120", wordRu: "удивляться", stressRu: "удивля́ться", translationUz: "hayron bo‘lmoq", translationEn: "to be surprised", exampleRu: "Мы удивились этой новости.", exampleUz: "Biz bu yangilikka hayron bo‘ldik.", topic: "Verbs", level: "B1" },
+
+  { id: "rv-b2-0121", wordRu: "обстоятельство", stressRu: "обстоя́тельство", translationUz: "holat / vaziyat", translationEn: "circumstance", exampleRu: "Учитывайте все обстоятельства.", exampleUz: "Barcha vaziyatlarni hisobga oling.", topic: "Academic", level: "B2" },
+  { id: "rv-b2-0122", wordRu: "последствие", stressRu: "после́дствие", translationUz: "oqibat", translationEn: "consequence", exampleRu: "Подумай о последствиях.", exampleUz: "Oqibatlari haqida o‘yla.", topic: "Academic", level: "B2" },
+  { id: "rv-b2-0123", wordRu: "противоречие", stressRu: "противоре́чие", translationUz: "qarama-qarshilik / ziddiyat", translationEn: "contradiction", exampleRu: "В тексте есть противоречие.", exampleUz: "Matnda ziddiyat bor.", topic: "Academic", level: "B2" },
+  { id: "rv-b2-0124", wordRu: "опровергать", stressRu: "опроверга́ть", translationUz: "rad etmoq / inkor qilmoq", translationEn: "to refute", exampleRu: "Факты опровергают эту теорию.", exampleUz: "Faktlar bu nazariyani inkor etadi.", topic: "Verbs", level: "B2" },
+  { id: "rv-b2-0125", wordRu: "подтверждать", stressRu: "подтвержда́ть", translationUz: "tasdiqlamoq", translationEn: "to confirm", exampleRu: "Исследование подтверждает гипотезу.", exampleUz: "Tadqiqot gipotezani tasdiqlaydi.", topic: "Verbs", level: "B2" },
+  { id: "rv-b2-0126", wordRu: "соответствовать", stressRu: "соотве́тствовать", translationUz: "mos kelmoq", translationEn: "to correspond / meet", exampleRu: "Работа соответствует требованиям.", exampleUz: "Ish talablarga mos keladi.", topic: "Verbs", level: "B2" },
+  { id: "rv-b2-0127", wordRu: "существенный", stressRu: "суще́ственный", translationUz: "muhim / jiddiy", translationEn: "substantial / essential", exampleRu: "Внесли существенные изменения.", exampleUz: "Jiddiy o‘zgarishlar kiritildi.", topic: "Adjectives", level: "B2" },
+  { id: "rv-b2-0128", wordRu: "очевидный", stressRu: "очеви́дный", translationUz: "yaqqol / aniq", translationEn: "obvious", exampleRu: "Ответ кажется очевидным.", exampleUz: "Javob aniq ko‘rinmoqda.", topic: "Adjectives", level: "B2" },
+  { id: "rv-b2-0129", wordRu: "неизбежный", stressRu: "неизбе́жный", translationUz: "muqarrar", translationEn: "inevitable", exampleRu: "Перемены неизбежны.", exampleUz: "O‘zgarishlar muqarrar.", topic: "Adjectives", level: "B2" },
+  { id: "rv-b2-0130", wordRu: "впоследствии", stressRu: "впосле́дствии", translationUz: "keyinchalik / oqibatda", translationEn: "subsequently", exampleRu: "Впоследствии он стал директором.", exampleUz: "Keyinchalik u direktor bo‘ldi.", topic: "Connectors", level: "B2" },
+];
+
+export const ALL_RUSSIAN_VOCAB: VocabFlashcard[] = [
+  ...RUSSIAN_VOCAB_STARTER_80,
+  ...RUSSIAN_VOCAB_BATCH_2,
 ];

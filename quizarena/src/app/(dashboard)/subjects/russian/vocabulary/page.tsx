@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { ArrowLeft, Layers } from "lucide-react";
-import { RUSSIAN_VOCAB_STARTER_80 } from "@/lib/curriculum/data/russian-vocab-batches";
+import { ArrowLeft } from "lucide-react";
+import { ALL_RUSSIAN_VOCAB } from "@/lib/curriculum/data/russian-vocab-batches";
 import { RussianVocabClient } from "@/components/russian/russian-vocab-client";
 
 export default function RussianVocabPage() {
@@ -22,7 +22,7 @@ export default function RussianVocabPage() {
         </div>
       </div>
 
-      <RussianVocabClient cards={RUSSIAN_VOCAB_STARTER_80} />
+      <RussianVocabClient cards={ALL_RUSSIAN_VOCAB} />
     </div>
   );
 }
