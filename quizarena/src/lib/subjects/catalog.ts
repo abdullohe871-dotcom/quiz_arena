@@ -57,9 +57,23 @@ export const ADDITIONAL_SUBJECTS: Subject[] = [
 
 export const ADDITIONAL_SUBJECT_SLUGS = new Set(ADDITIONAL_SUBJECTS.map((s) => s.slug));
 
+const HIDDEN_SUBJECT_SLUGS = new Set(["russian", "ru", "rus-tili"]);
+
 export function mergeAdditionalSubjects(existing: Subject[]): Subject[] {
-  const existingSlugs = new Set(existing.map((s) => s.slug));
-  const merged = [...existing];
+  const filtered = existing.filter((s) => {
+    const slug = (s.slug || "").toLowerCase();
+    const nameUz = (s.name_uz || "").toLowerCase();
+    const nameEn = (s.name_en || "").toLowerCase();
+    return (
+      !HIDDEN_SUBJECT_SLUGS.has(slug) &&
+      nameUz !== "rus tili" &&
+      nameEn !== "russian" &&
+      nameEn !== "russian language"
+    );
+  });
+
+  const existingSlugs = new Set(filtered.map((s) => s.slug));
+  const merged = [...filtered];
   for (const subject of ADDITIONAL_SUBJECTS) {
     if (!existingSlugs.has(subject.slug)) {
       merged.push(subject);
