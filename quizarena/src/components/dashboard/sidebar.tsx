@@ -125,18 +125,11 @@ function SidebarContent({
                   href={item.href}
                   onClick={onNavigate}
                   className={cn(
-                    "flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium border transition-all",
-                    isCurrent
-                      ? "bg-primary/10 dark:bg-blue-500/15 text-primary dark:text-blue-400 border-primary/25 dark:border-blue-500/35 font-semibold"
-                      : "text-muted-foreground border-transparent hover:bg-secondary hover:text-foreground"
+                    "sidebar-tab text-sm font-medium",
+                    isCurrent && "is-active"
                   )}
                 >
-                  <Icon
-                    className={cn(
-                      "h-4 w-4 shrink-0",
-                      isCurrent ? "text-primary dark:text-blue-400" : "text-muted-foreground"
-                    )}
-                  />
+                  <Icon className="h-4 w-4 shrink-0" />
                   <span className="truncate">{item.label}</span>
                 </Link>
               );
@@ -156,13 +149,13 @@ function SidebarContent({
                   <div
                     key={item.label}
                     title={t.common.comingInPhase}
-                    className="flex items-center justify-between gap-2 rounded-xl px-3 py-2 text-sm text-muted-foreground cursor-not-allowed opacity-75"
+                    className="flex items-center justify-between gap-2 rounded-lg px-3 py-2 text-sm text-muted-foreground cursor-not-allowed opacity-70"
                   >
-                    <span className="flex items-center gap-3 min-w-0">
+                    <span className="flex items-center gap-2.5 min-w-0">
                       <Icon className="h-4 w-4 shrink-0" />
                       <span className="truncate">{item.label}</span>
                     </span>
-                    <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full border border-border bg-secondary text-muted-foreground whitespace-nowrap shrink-0">
+                    <span className="text-[10px] font-medium px-2 py-0.5 rounded-full border border-border/80 bg-secondary/70 text-muted-foreground whitespace-nowrap shrink-0">
                       {labels.soon}
                     </span>
                   </div>
@@ -173,29 +166,22 @@ function SidebarContent({
         )}
       </div>
 
-      <div className="p-3 border-t border-border space-y-1">
+      <div className="p-3 border-t border-[var(--sidebar-border)] space-y-1">
         <Link
           href="/settings"
           onClick={onNavigate}
           className={cn(
-            "flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium border transition-all",
-            settingsActive
-              ? "bg-primary/10 dark:bg-blue-500/15 text-primary dark:text-blue-400 border-primary/25 dark:border-blue-500/35 font-semibold"
-              : "text-muted-foreground border-transparent hover:bg-secondary hover:text-foreground"
+            "sidebar-tab text-sm font-medium",
+            settingsActive && "is-active"
           )}
         >
-          <SlidersHorizontal
-            className={cn(
-              "h-4 w-4 shrink-0",
-              settingsActive ? "text-primary dark:text-blue-400" : "text-muted-foreground"
-            )}
-          />
+          <SlidersHorizontal className="h-4 w-4 shrink-0" />
           <span>{t.nav.settings}</span>
         </Link>
         <form action="/api/auth/signout" method="post">
           <button
             type="submit"
-            className="flex w-full items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
+            className="sidebar-tab w-full text-sm font-medium text-left"
           >
             <LogOut className="h-4 w-4 shrink-0" />
             <span>{t.common.signOut}</span>
@@ -208,7 +194,7 @@ function SidebarContent({
 
 export function DashboardSidebar({ role }: { role: UserRole | null }) {
   return (
-    <aside className="hidden md:flex w-64 shrink-0 flex-col border-r border-border bg-card dark:bg-[#0F172A] min-h-screen sticky top-0 h-screen">
+    <aside className="sidebar hidden md:flex w-64 shrink-0 flex-col min-h-screen sticky top-0 h-screen">
       <SidebarContent role={role} />
     </aside>
   );
@@ -249,7 +235,7 @@ export function MobileSidebarTrigger({ role }: { role: UserRole | null }) {
             aria-hidden="true"
             onClick={() => setOpen(false)}
           />
-          <aside className="relative z-10 w-72 max-w-[82vw] h-full bg-card dark:bg-[#0F172A] border-r border-border shadow-2xl">
+          <aside className="sidebar relative z-10 w-72 max-w-[82vw] h-full shadow-2xl">
             <SidebarContent role={role} onNavigate={() => setOpen(false)} />
           </aside>
         </div>
