@@ -58,7 +58,7 @@ export function ResultSummary({ test, answers, elapsedSeconds, onRetry }: Result
             Qayta ishlash
           </button>
           <Link
-            href={`/talim-fanlari/fizika/${test.grade}`}
+            href={`/subjects/physics/${test.grade}`}
             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-border bg-background hover:bg-secondary text-sm font-medium transition-colors"
           >
             <ArrowLeft className="h-4 w-4" />

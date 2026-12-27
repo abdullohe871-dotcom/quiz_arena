@@ -20,7 +20,7 @@ export function TestGrid({ tests }: TestGridProps) {
       {tests.map((test) => (
         <Link
           key={test.id}
-          href={`/talim-fanlari/fizika/${test.grade}/${test.id}`}
+          href={`/subjects/physics/${test.grade}/${test.id}`}
           className="group rounded-2xl border border-border bg-card p-5 hover:border-blue-500/60 hover:shadow-lg transition-all flex flex-col justify-between gap-4"
         >
           <div className="space-y-2">

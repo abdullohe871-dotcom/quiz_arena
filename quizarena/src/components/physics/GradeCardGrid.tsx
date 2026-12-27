@@ -12,7 +12,7 @@ export function GradeCardGrid({ grades }: GradeCardGridProps) {
       {grades.map((grade) => (
         <Link
           key={grade.grade}
-          href={`/talim-fanlari/fizika/${grade.grade}`}
+          href={`/subjects/physics/${grade.grade}`}
           className="group rounded-2xl border border-border bg-card overflow-hidden hover:border-blue-500/60 hover:shadow-lg transition-all flex flex-col"
         >
           <div className="h-1.5" style={{ backgroundColor: grade.accentColor }} />
