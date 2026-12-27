@@ -20,13 +20,27 @@ import { Badge } from "@/components/ui/badge";
 import type { Subject } from "@/types/database";
 import type { Category, Quiz } from "@/types/quiz";
 
+const HIDDEN_SUBJECT_SLUGS = new Set([
+  "informatics",
+  "computer-science",
+  "cs",
+  "uzbek",
+  "uzbek-language",
+  "ona-tili",
+  "ozbek-tili",
+  "o-zbek-tili",
+]);
+
 export default async function SubjectDetailPage({
   params,
 }: {
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  if (slug === "mathematics") redirect("/subjects/mathematics");
+  const normalizedSlug = slug.toLowerCase();
+  if (normalizedSlug === "mathematics") redirect("/subjects/mathematics");
+  if (HIDDEN_SUBJECT_SLUGS.has(normalizedSlug)) notFound();
+
   const { locale, t } = await getServerI18n();
   const supabase = await createClient();
 
@@ -37,7 +51,7 @@ export default async function SubjectDetailPage({
     .maybeSingle();
 
   const subject = (subjectData as Subject | null) ?? findFallbackSubject(slug);
-  if (!subject) notFound();
+  if (!subject || HIDDEN_SUBJECT_SLUGS.has(subject.slug.toLowerCase())) notFound();
 
   const skipDbLookup = isFallbackSubjectId(subject.id);
   const [{ data: catData }, { data: quizData }] = skipDbLookup
@@ -59,7 +73,9 @@ export default async function SubjectDetailPage({
 
   const removedSet = new Set<string>(REMOVED_ENGLISH_CATEGORY_SLUGS);
   const categories = ((catData ?? []) as Category[]).filter(
-    (cat) => !(subject.slug === "english" && removedSet.has(cat.slug))
+    (cat) =>
+      !(subject.slug === "english" && removedSet.has(cat.slug)) &&
+      !HIDDEN_SUBJECT_SLUGS.has(cat.slug.toLowerCase())
   );
   const quizzes = (quizData ?? []) as Quiz[];
   const localized = (item: { name_uz: string; name_ru: string; name_en: string }) =>
