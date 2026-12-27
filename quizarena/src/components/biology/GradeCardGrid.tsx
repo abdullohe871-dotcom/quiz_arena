@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { BiologyGradeData } from "@/types/biology.ts";
+import type { BiologyGradeData } from "@/types/biology";
 import { getBiologyStats } from "@/data/biology";
 
 interface GradeCardGridProps {
@@ -9,7 +9,7 @@ interface GradeCardGridProps {
 
 export function GradeCardGrid({
   grades,
-  basePath = "/talim-fanlari/biologiya",
+  basePath = "/subjects/biologiya",
 }: GradeCardGridProps) {
   return (
     <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
