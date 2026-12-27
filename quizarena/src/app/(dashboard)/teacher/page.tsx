@@ -9,7 +9,6 @@ import {
   BookOpen,
   Atom,
   Landmark,
-  Code2,
   Leaf,
   Calculator,
   Languages,
@@ -25,6 +24,32 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import type { Profile, Subject } from "@/types/database";
 
+const REMOVED_SUBJECT_SLUGS = new Set([
+  "informatics",
+  "computer-science",
+  "cs",
+  "uzbek",
+  "uzbek-language",
+  "ona-tili",
+  "ozbek-tili",
+  "o-zbek-tili",
+]);
+
+function isRemovedSubject(subject: Subject): boolean {
+  const slug = (subject.slug || "").trim().toLowerCase();
+  const uz = (subject.name_uz || "").trim().toLowerCase();
+  const en = (subject.name_en || "").trim().toLowerCase();
+
+  return (
+    REMOVED_SUBJECT_SLUGS.has(slug) ||
+    uz.includes("zbek tili") ||
+    uz.includes("ona tili") ||
+    uz.includes("informatika") ||
+    en.includes("uzbek") ||
+    en.includes("informatics")
+  );
+}
+
 function renderSubjectIcon(slug: string) {
   const props = { className: "h-[18px] w-[18px] text-white" };
   switch (slug) {
@@ -34,8 +59,6 @@ function renderSubjectIcon(slug: string) {
       return <Atom {...props} />;
     case "history":
       return <Landmark {...props} />;
-    case "informatics":
-      return <Code2 {...props} />;
     case "mathematics":
       return <Calculator {...props} />;
     case "english":
@@ -89,7 +112,9 @@ export default async function TeacherDashboardPage() {
   const publishedQuizzes = quizzes.filter((q) => q.status === "published").length;
   const totalAttempts = quizzes.reduce((acc, q) => acc + (q.attempts_count || 0), 0);
 
-  const subjects = mergeAdditionalSubjects((subjectsData ?? []) as Subject[]);
+  const subjects = mergeAdditionalSubjects((subjectsData ?? []) as Subject[]).filter(
+    (subject) => !isRemovedSubject(subject)
+  );
   const getSubjectName = (s: Subject) =>
     locale === "ru" ? s.name_ru : locale === "en" ? s.name_en : s.name_uz;
   const getSubjectDesc = (s: Subject) =>
