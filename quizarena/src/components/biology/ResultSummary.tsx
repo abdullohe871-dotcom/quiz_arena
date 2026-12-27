@@ -19,7 +19,7 @@ export function ResultSummary({
   result,
   questions,
   gradeSlug,
-  basePath = "/app/dashboard/subjects/biology",
+  basePath = "/subjects/biologiya",
   onRetry,
 }: ResultSummaryProps) {
   const verdict =

@@ -17,7 +17,7 @@ export function TestGrid({
   grade,
   gradeSlug,
   tests,
-  basePath = "/app/dashboard/subjects/biology",
+  basePath = "/subjects/biologiya",
 }: TestGridProps) {
   const [savedScores, setSavedScores] = useState<SavedScoreMap>({});
   const [filter, setFilter] = useState<"all" | "ready">("all");
