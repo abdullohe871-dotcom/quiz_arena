@@ -140,7 +140,7 @@ export default async function SubjectDetailPage({
 
           <Link href="/subjects/english/grammar" className="group">
             <Card className="h-full border-primary/20 hover:border-primary/60 hover:shadow-qf transition-all overflow-hidden">
-              <div className="h-1.5 bg-qf-deep" />
+              <div className="h-1.5 bg-qf-primary" />
               <CardHeader className="space-y-3">
                 <div className="flex items-center justify-between">
                   <div className="h-11 w-11 rounded-2xl bg-qf-soft flex items-center justify-center text-primary">
@@ -195,7 +195,7 @@ export default async function SubjectDetailPage({
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           <Link href="/subjects/russian/grammar" className="group">
             <Card className="h-full border-primary/20 hover:border-primary/60 hover:shadow-qf transition-all overflow-hidden">
-              <div className="h-1.5 bg-qf-deep" />
+              <div className="h-1.5 bg-qf-primary" />
               <CardHeader className="space-y-3">
                 <div className="flex items-center justify-between">
                   <div className="h-11 w-11 rounded-2xl bg-qf-soft flex items-center justify-center text-primary">

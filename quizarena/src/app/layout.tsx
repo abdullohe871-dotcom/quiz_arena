@@ -22,6 +22,11 @@ export const metadata: Metadata = {
   title: `${siteConfig.name} — Multilingual Educational Quiz Platform`,
   description:
     "Interactive quizzes, 6,000+ English vocabulary flashcards, grammar tests, idioms, mathematics, and live competitions for teachers and students.",
+  icons: {
+    icon: "/icon.png",
+    shortcut: "/icon.png",
+    apple: "/icon.png",
+  },
 };
 
 const themeInitScript = `

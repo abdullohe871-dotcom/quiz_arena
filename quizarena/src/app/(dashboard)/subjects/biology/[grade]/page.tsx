@@ -6,8 +6,16 @@ import {
   getBiologyStats,
   parseGradeParam,
 } from "@/data/biology";
-import { GRADE_LEVELS } from "@/types/biology";
+import { GRADE_LEVELS, type GradeLevel } from "@/types/biology";
 import { TestGrid } from "@/components/biology/TestGrid";
+
+const GRADE_COLORS: Record<GradeLevel, { from: string; to: string; accent: string }> = {
+  7: { from: "#10b981", to: "#0d9488", accent: "#34d399" },
+  8: { from: "#0ea5e9", to: "#2563eb", accent: "#38bdf8" },
+  9: { from: "#8b5cf6", to: "#7c3aed", accent: "#a78bfa" },
+  10: { from: "#f59e0b", to: "#ea580c", accent: "#fbbf24" },
+  11: { from: "#ec4899", to: "#e11d48", accent: "#f472b6" },
+};
 
 interface GradePageProps {
   params: Promise<{ grade: string }>;
@@ -42,6 +50,7 @@ export default async function BiologyGradeTestsPage({ params }: GradePageProps) 
 
   const gradeData = getBiologyGrade(gradeLevel);
   const stats = getBiologyStats(gradeData);
+  const color = GRADE_COLORS[gradeData.grade] ?? GRADE_COLORS[7];
 
   return (
     <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
@@ -67,12 +76,22 @@ export default async function BiologyGradeTestsPage({ params }: GradePageProps) 
       </nav>
 
       <header className="mb-8 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <div className={`h-2 w-full bg-gradient-to-r ${gradeData.accentGradient}`} />
+        <div
+          className="h-2 w-full"
+          style={{
+            background: `linear-gradient(to right, ${color.from}, ${color.to})`,
+          }}
+        />
         <div className="p-6 sm:p-8">
           <div className="flex flex-wrap items-start justify-between gap-4">
             <div>
               <span
-                className={`inline-flex rounded-full border px-3 py-1 text-xs font-semibold ${gradeData.badgeClasses}`}
+                className="inline-flex rounded-full border px-3 py-1 text-xs font-semibold"
+                style={{
+                  backgroundColor: `${color.accent}1A`,
+                  borderColor: `${color.accent}40`,
+                  color: color.accent,
+                }}
               >
                 {gradeData.courseName}
               </span>

@@ -9,9 +9,8 @@ export const PHYSICS_GRADES_META: Record<GradeLevel, PhysicsGradeMeta> = {
     subtitle: "O'lchashlar, harakat, kuch, bosim, ish, energiya va oddiy mexanizmlar",
     totalTests: 25,
     questionsPerTest: 20,
-    accentGradient: "from-blue-500 to-cyan-600",
-    badgeClasses:
-      "bg-blue-50 text-blue-700 border-blue-200 dark:bg-blue-950/50 dark:text-blue-300 dark:border-blue-800",
+    accentGradient: "from-blue-600 to-indigo-600",
+    badgeClasses: "bg-blue-500/10 text-blue-400 border-blue-500/30",
     topicsPreview: [
       "Fizik kattaliklar va o'lchashlar",
       "Harakat va tezlik",
@@ -28,9 +27,8 @@ export const PHYSICS_GRADES_META: Record<GradeLevel, PhysicsGradeMeta> = {
     subtitle: "Ichki energiya, agregat holatlar, elektr zanjirlar va optika asoslari",
     totalTests: 25,
     questionsPerTest: 20,
-    accentGradient: "from-indigo-500 to-blue-600",
-    badgeClasses:
-      "bg-indigo-50 text-indigo-700 border-indigo-200 dark:bg-indigo-950/50 dark:text-indigo-300 dark:border-indigo-800",
+    accentGradient: "from-blue-600 to-indigo-600",
+    badgeClasses: "bg-blue-500/10 text-blue-400 border-blue-500/30",
     topicsPreview: [
       "Issiqlik miqdori va solishtirma issiqlik",
       "Agregat holat o'zgarishlari",
@@ -47,9 +45,8 @@ export const PHYSICS_GRADES_META: Record<GradeLevel, PhysicsGradeMeta> = {
     subtitle: "Kinematika, dinamika, saqlanish qonunlari, to'lqinlar va yadro asoslari",
     totalTests: 25,
     questionsPerTest: 20,
-    accentGradient: "from-sky-500 to-violet-600",
-    badgeClasses:
-      "bg-sky-50 text-sky-700 border-sky-200 dark:bg-sky-950/50 dark:text-sky-300 dark:border-sky-800",
+    accentGradient: "from-blue-600 to-indigo-600",
+    badgeClasses: "bg-blue-500/10 text-blue-400 border-blue-500/30",
     topicsPreview: [
       "Kinematika va dinamika",
       "Impuls va energiya saqlanishi",
@@ -67,8 +64,7 @@ export const PHYSICS_GRADES_META: Record<GradeLevel, PhysicsGradeMeta> = {
     totalTests: 25,
     questionsPerTest: 20,
     accentGradient: "from-blue-600 to-indigo-600",
-    badgeClasses:
-      "bg-blue-50 text-blue-700 border-blue-200 dark:bg-blue-950/50 dark:text-blue-300 dark:border-blue-800",
+    badgeClasses: "bg-blue-500/10 text-blue-400 border-blue-500/30",
     topicsPreview: [
       "Kinematika va dinamika",
       "Saqlanish qonunlari va statika",
@@ -85,9 +81,8 @@ export const PHYSICS_GRADES_META: Record<GradeLevel, PhysicsGradeMeta> = {
     subtitle: "Magnit maydoni, tebranishlar, to'lqinlar, optika, nisbiylik va yadro fizikasi",
     totalTests: 25,
     questionsPerTest: 20,
-    accentGradient: "from-violet-600 to-blue-600",
-    badgeClasses:
-      "bg-violet-50 text-violet-700 border-violet-200 dark:bg-violet-950/50 dark:text-violet-300 dark:border-violet-800",
+    accentGradient: "from-blue-600 to-indigo-600",
+    badgeClasses: "bg-blue-500/10 text-blue-400 border-blue-500/30",
     topicsPreview: [
       "Magnit maydoni va elektromagnit induksiya",
       "Mexanik va elektromagnit tebranishlar",

@@ -24,7 +24,7 @@ export default function BiologyGradesPage() {
           Bosh sahifa
         </Link>
         <span>/</span>
-        <Link href="/talim-fanlari" className="transition-colors hover:text-emerald-600">
+        <Link href="/subjects" className="transition-colors hover:text-emerald-600">
           Ta’lim fanlari
         </Link>
         <span>/</span>
@@ -61,7 +61,7 @@ export default function BiologyGradesPage() {
         <h2 className="mb-4 text-lg font-bold text-slate-900 dark:text-white">
           Sinfni tanlang
         </h2>
-        <GradeCardGrid grades={grades} />
+        <GradeCardGrid grades={grades} basePath="/subjects/biology" />
       </section>
     </main>
   );
