@@ -5,17 +5,64 @@ import { ArrowLeft, ArrowRight, Clock, CheckCircle2 } from "lucide-react";
 import type { PhysicsTest } from "@/types/physics";
 import { ResultSummary } from "./ResultSummary";
 
+const DEFAULT_DURATION_MINUTES = 20;
+
 interface TestRunnerProps {
   test: PhysicsTest;
+  durationMinutes?: number;
 }
 
-export function TestRunner({ test }: TestRunnerProps) {
+interface QuestionMapProps {
+  questionIds: string[];
+  currentIndex: number;
+  answers: Record<string, number>;
+  onSelectQuestion: (idx: number) => void;
+}
+
+function QuestionMap({
+  questionIds,
+  currentIndex,
+  answers,
+  onSelectQuestion,
+}: QuestionMapProps) {
+  return (
+    <div className="rounded-2xl border border-border bg-card p-3 flex flex-wrap gap-2">
+      {questionIds.map((id, idx) => {
+        const isCurrent = idx === currentIndex;
+        const isAnswered = answers[id] !== undefined;
+
+        return (
+          <button
+            key={id}
+            type="button"
+            onClick={() => onSelectQuestion(idx)}
+            className={`h-9 w-9 rounded-lg text-xs font-semibold transition-colors ${
+              isCurrent
+                ? "bg-blue-600 text-white"
+                : isAnswered
+                ? "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/40"
+                : "bg-secondary text-muted-foreground hover:bg-secondary/80"
+            }`}
+          >
+            {idx + 1}
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
+export function TestRunner({
+  test,
+  durationMinutes = DEFAULT_DURATION_MINUTES,
+}: TestRunnerProps) {
+  const totalSeconds = durationMinutes * 60;
+
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
-  const [timeLeft, setTimeLeft] = useState(test.durationMinutes * 60);
+  const [timeLeft, setTimeLeft] = useState(totalSeconds);
   const [finished, setFinished] = useState(false);
 
-  const totalSeconds = test.durationMinutes * 60;
   const question = test.questions[currentIndex];
   const progress = Math.round(((currentIndex + 1) / test.questions.length) * 100);
 
@@ -89,6 +136,14 @@ export function TestRunner({ test }: TestRunnerProps) {
           />
         </div>
       </div>
+
+      {/* Question Map */}
+      <QuestionMap
+        questionIds={test.questions.map((q) => q.id)}
+        currentIndex={currentIndex}
+        answers={answers}
+        onSelectQuestion={(idx) => setCurrentIndex(idx)}
+      />
 
       {/* Question Card */}
       <div className="rounded-2xl border border-border bg-card p-6 space-y-5">
