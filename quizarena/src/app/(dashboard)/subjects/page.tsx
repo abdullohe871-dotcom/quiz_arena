@@ -6,7 +6,7 @@ import { mergeAdditionalSubjects } from "@/lib/subjects/catalog";
 import { Card, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import type { Subject } from "@/types/database";
 
-const REMOVED_SUBJECT_SLUGS = new Set([
+const BLOCKED_SLUGS = new Set([
   "informatics",
   "computer-science",
   "cs",
@@ -17,20 +17,18 @@ const REMOVED_SUBJECT_SLUGS = new Set([
   "o-zbek-tili",
 ]);
 
-function isRemovedSubject(subject: Subject): boolean {
+function isBlockedSubject(subject: Subject): boolean {
   const slug = (subject.slug || "").trim().toLowerCase();
-  const nameUz = (subject.name_uz || "").trim().toLowerCase();
-  const nameEn = (subject.name_en || "").trim().toLowerCase();
+  const uz = (subject.name_uz || "").trim().toLowerCase();
+  const en = (subject.name_en || "").trim().toLowerCase();
+
   return (
-    REMOVED_SUBJECT_SLUGS.has(slug) ||
-    nameUz === "o'zbek tili" ||
-    nameUz === "ozbek tili" ||
-    nameUz === "ona tili" ||
-    nameUz === "informatika" ||
-    nameEn === "uzbek" ||
-    nameEn === "uzbek language" ||
-    nameEn === "informatics" ||
-    nameEn === "computer science (informatics)"
+    BLOCKED_SLUGS.has(slug) ||
+    uz.includes("zbek tili") ||
+    uz.includes("ona tili") ||
+    uz.includes("informatika") ||
+    en.includes("uzbek") ||
+    en.includes("informatics")
   );
 }
 
@@ -56,8 +54,9 @@ export default async function SubjectsPage() {
   const { locale, t } = await getServerI18n();
   const supabase = await createClient();
   const { data } = await supabase.from("subjects").select("*").order("sort_order");
+
   const subjects = mergeAdditionalSubjects((data ?? []) as Subject[]).filter(
-    (subject) => !isRemovedSubject(subject)
+    (subject) => !isBlockedSubject(subject)
   );
 
   const getName = (s: Subject) =>
