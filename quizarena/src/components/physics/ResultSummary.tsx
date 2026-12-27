@@ -17,6 +17,7 @@ export function ResultSummary({ test, answers, elapsedSeconds, onRetry }: Result
   const percent = total > 0 ? Math.round((correct / total) * 100) : 0;
   const minutes = Math.floor(elapsedSeconds / 60);
   const seconds = elapsedSeconds % 60;
+  const grade = test.questions[0]?.id.split("-")[1] ?? "7";
 
   return (
     <div className="max-w-3xl mx-auto space-y-6">
@@ -58,7 +59,7 @@ export function ResultSummary({ test, answers, elapsedSeconds, onRetry }: Result
             Qayta ishlash
           </button>
           <Link
-            href={`/subjects/physics/${test.grade}`}
+            href={`/subjects/physics/${grade}`}
             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-border bg-background hover:bg-secondary text-sm font-medium transition-colors"
           >
             <ArrowLeft className="h-4 w-4" />
@@ -95,7 +96,11 @@ export function ResultSummary({ test, answers, elapsedSeconds, onRetry }: Result
                   To&apos;g&apos;ri javob: <span className="font-medium">{q.options[q.correctIndex]}</span>
                 </p>
               )}
-              <p className="text-xs text-muted-foreground bg-secondary/50 rounded-lg p-2.5">{q.explanation}</p>
+              {q.explanation && (
+                <p className="text-xs text-muted-foreground bg-secondary/50 rounded-lg p-2.5">
+                  {q.explanation}
+                </p>
+              )}
             </div>
           );
         })}

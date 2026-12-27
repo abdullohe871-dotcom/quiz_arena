@@ -2,6 +2,8 @@ import Link from "next/link";
 import { Clock, ListChecks, ArrowRight } from "lucide-react";
 import type { PhysicsTest } from "@/types/physics";
 
+const DEFAULT_DURATION_MINUTES = 20;
+
 interface TestGridProps {
   tests: PhysicsTest[];
 }
@@ -17,37 +19,41 @@ export function TestGrid({ tests }: TestGridProps) {
 
   return (
     <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-      {tests.map((test) => (
-        <Link
-          key={test.id}
-          href={`/subjects/physics/${test.grade}/${test.id}`}
-          className="group rounded-2xl border border-border bg-card p-5 hover:border-blue-500/60 hover:shadow-lg transition-all flex flex-col justify-between gap-4"
-        >
-          <div className="space-y-2">
-            <span className="inline-block text-xs font-medium px-2.5 py-1 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400">
-              {test.topic}
-            </span>
-            <h3 className="text-base font-semibold text-foreground group-hover:text-blue-500 transition-colors">
-              {test.title}
-            </h3>
-            <p className="text-sm text-muted-foreground line-clamp-2">{test.description}</p>
-          </div>
+      {tests.map((test) => {
+        const grade = test.questions[0]?.id.split("-")[1] ?? "7";
 
-          <div className="flex items-center justify-between pt-3 border-t border-border/70 text-xs text-muted-foreground">
-            <div className="flex items-center gap-3">
-              <span className="inline-flex items-center gap-1">
-                <ListChecks className="h-3.5 w-3.5" />
-                {test.questions.length} savol
+        return (
+          <Link
+            key={test.id}
+            href={`/subjects/physics/${grade}/${test.id}`}
+            className="group rounded-2xl border border-border bg-card p-5 hover:border-blue-500/60 hover:shadow-lg transition-all flex flex-col justify-between gap-4"
+          >
+            <div className="space-y-2">
+              <span className="inline-block text-xs font-medium px-2.5 py-1 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400">
+                {test.topic}
               </span>
-              <span className="inline-flex items-center gap-1">
-                <Clock className="h-3.5 w-3.5" />
-                {test.durationMinutes} daq
-              </span>
+              <h3 className="text-base font-semibold text-foreground group-hover:text-blue-500 transition-colors">
+                {test.title}
+              </h3>
+              <p className="text-sm text-muted-foreground line-clamp-2">{test.description}</p>
             </div>
-            <ArrowRight className="h-4 w-4 text-blue-500 transition-transform group-hover:translate-x-1" />
-          </div>
-        </Link>
-      ))}
+
+            <div className="flex items-center justify-between pt-3 border-t border-border/70 text-xs text-muted-foreground">
+              <div className="flex items-center gap-3">
+                <span className="inline-flex items-center gap-1">
+                  <ListChecks className="h-3.5 w-3.5" />
+                  {test.questions.length} savol
+                </span>
+                <span className="inline-flex items-center gap-1">
+                  <Clock className="h-3.5 w-3.5" />
+                  {DEFAULT_DURATION_MINUTES} daq
+                </span>
+              </div>
+              <ArrowRight className="h-4 w-4 text-blue-500 transition-transform group-hover:translate-x-1" />
+            </div>
+          </Link>
+        );
+      })}
     </div>
   );
 }
