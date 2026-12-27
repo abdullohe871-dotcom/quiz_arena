@@ -45,12 +45,12 @@ export default async function BiologyTestPage({ params }: TestPageProps) {
   return (
     <main className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
       <nav aria-label="Breadcrumb" className="mb-6 flex flex-wrap items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
-        <Link href="/talim-fanlari/biologiya" className="transition-colors hover:text-emerald-600">
+        <Link href="/subjects/biology" className="transition-colors hover:text-emerald-600">
           Biologiya
         </Link>
         <span>/</span>
         <Link
-          href={`/talim-fanlari/biologiya/${gradeData.slug}`}
+          href={`/subjects/biology/${gradeData.slug}`}
           className="transition-colors hover:text-emerald-600"
         >
           {gradeData.title}
@@ -72,7 +72,7 @@ export default async function BiologyTestPage({ params }: TestPageProps) {
         </div>
 
         <Link
-          href={`/talim-fanlari/biologiya/${gradeData.slug}`}
+          href={`/subjects/biology/${gradeData.slug}`}
           className="rounded-xl border border-slate-300 px-3.5 py-2 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-50 sm:text-sm dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
         >
           ← Testlarga qaytish
@@ -83,6 +83,7 @@ export default async function BiologyTestPage({ params }: TestPageProps) {
         grade={gradeData.grade}
         gradeSlug={gradeData.slug}
         test={test}
+        basePath="/subjects/biology"
       />
     </main>
   );

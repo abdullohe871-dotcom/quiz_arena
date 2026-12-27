@@ -50,12 +50,12 @@ export default async function BiologyGradeTestsPage({ params }: GradePageProps) 
           Bosh sahifa
         </Link>
         <span>/</span>
-        <Link href="/talim-fanlari" className="transition-colors hover:text-emerald-600">
+        <Link href="/subjects" className="transition-colors hover:text-emerald-600">
           Ta’lim fanlari
         </Link>
         <span>/</span>
         <Link
-          href="/talim-fanlari/biologiya"
+          href="/subjects/biology"
           className="transition-colors hover:text-emerald-600"
         >
           Biologiya
@@ -85,7 +85,7 @@ export default async function BiologyGradeTestsPage({ params }: GradePageProps) 
             </div>
 
             <Link
-              href="/talim-fanlari/biologiya"
+              href="/subjects/biology"
               className="rounded-xl border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
             >
               ← Boshqa sinflar
@@ -119,6 +119,7 @@ export default async function BiologyGradeTestsPage({ params }: GradePageProps) 
         grade={gradeData.grade}
         gradeSlug={gradeData.slug}
         tests={gradeData.tests}
+        basePath="/subjects/biology"
       />
     </main>
   );
