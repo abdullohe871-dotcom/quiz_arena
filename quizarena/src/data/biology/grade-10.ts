@@ -1,4 +1,4 @@
-import type { BiologyGradeData, BiologyQuestion, BiologyTest } from "@/types/biology.ts";
+import type { BiologyGradeData, BiologyQuestion, BiologyTest } from "@/types/biology";
 import { BIOLOGY_GRADES_META, GRADE_CURRICULUM_TOPICS } from "./curriculum";
 
 const TEST_1_QUESTIONS: BiologyQuestion[] = [
