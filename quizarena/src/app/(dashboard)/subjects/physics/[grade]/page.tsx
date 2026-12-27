@@ -27,12 +27,12 @@ export default async function PhysicsGradePage({
       </Link>
 
       <div className="rounded-2xl border border-border bg-card overflow-hidden">
-        <div className="h-2" style={{ backgroundColor: gradeInfo.accentColor }} />
+        <div className={`h-2 bg-gradient-to-r ${gradeInfo.accentGradient}`} />
         <div className="p-6 space-y-2">
           <h1 className="text-2xl font-bold tracking-tight">{gradeInfo.title}</h1>
-          <p className="text-sm text-muted-foreground">{gradeInfo.description}</p>
+          <p className="text-sm text-muted-foreground">{gradeInfo.subtitle}</p>
           <div className="flex flex-wrap gap-2 pt-2">
-            {gradeInfo.topics.map((topic) => (
+            {gradeInfo.topicsPreview.map((topic) => (
               <span
                 key={topic}
                 className="text-xs px-2.5 py-1 rounded-full bg-secondary text-muted-foreground"
