@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { Atom, ArrowRight } from "lucide-react";
-import type { PhysicsCurriculumGrade } from "@/types/physics";
+import type { PhysicsGradeMeta } from "@/types/physics";
 
 interface GradeCardGridProps {
-  grades: PhysicsCurriculumGrade[];
+  grades: PhysicsGradeMeta[];
 }
 
 export function GradeCardGrid({ grades }: GradeCardGridProps) {
@@ -15,17 +15,16 @@ export function GradeCardGrid({ grades }: GradeCardGridProps) {
           href={`/subjects/physics/${grade.grade}`}
           className="group rounded-2xl border border-border bg-card overflow-hidden hover:border-blue-500/60 hover:shadow-lg transition-all flex flex-col"
         >
-          <div className="h-1.5" style={{ backgroundColor: grade.accentColor }} />
+          <div className={`h-1.5 bg-gradient-to-r ${grade.accentGradient}`} />
           <div className="p-5 flex-1 flex flex-col gap-3">
             <div className="flex items-center justify-between gap-2">
               <div
-                className="h-11 w-11 rounded-xl flex items-center justify-center shrink-0"
-                style={{ backgroundColor: `${grade.accentColor}1A`, color: grade.accentColor }}
+                className={`h-11 w-11 rounded-xl flex items-center justify-center shrink-0 border ${grade.badgeClasses}`}
               >
                 <Atom className="h-5 w-5" />
               </div>
               <span className="text-xs font-medium px-2.5 py-1 rounded-full bg-secondary text-muted-foreground">
-                {grade.topics.length} mavzu
+                {grade.totalTests} ta test
               </span>
             </div>
 
@@ -34,8 +33,8 @@ export function GradeCardGrid({ grades }: GradeCardGridProps) {
                 <span>{grade.title}</span>
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </h2>
-              <p className="text-xs font-medium text-blue-500">{grade.subtitle}</p>
-              <p className="text-sm text-muted-foreground line-clamp-2">{grade.description}</p>
+              <p className="text-xs font-medium text-blue-500">{grade.courseName}</p>
+              <p className="text-sm text-muted-foreground line-clamp-2">{grade.subtitle}</p>
             </div>
           </div>
         </Link>
