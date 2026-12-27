@@ -1,10 +1,38 @@
 import Link from "next/link";
-import { BookOpen, Atom, Landmark, Code2, Leaf, Calculator, Languages } from "lucide-react";
+import { BookOpen, Atom, Landmark, Leaf, Calculator, Languages } from "lucide-react";
 import { createClient } from "@/lib/supabase/server";
 import { getServerI18n } from "@/lib/i18n/server";
 import { mergeAdditionalSubjects } from "@/lib/subjects/catalog";
 import { Card, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import type { Subject } from "@/types/database";
+
+const REMOVED_SUBJECT_SLUGS = new Set([
+  "informatics",
+  "computer-science",
+  "cs",
+  "uzbek",
+  "uzbek-language",
+  "ona-tili",
+  "ozbek-tili",
+  "o-zbek-tili",
+]);
+
+function isRemovedSubject(subject: Subject): boolean {
+  const slug = (subject.slug || "").trim().toLowerCase();
+  const nameUz = (subject.name_uz || "").trim().toLowerCase();
+  const nameEn = (subject.name_en || "").trim().toLowerCase();
+  return (
+    REMOVED_SUBJECT_SLUGS.has(slug) ||
+    nameUz === "o'zbek tili" ||
+    nameUz === "ozbek tili" ||
+    nameUz === "ona tili" ||
+    nameUz === "informatika" ||
+    nameEn === "uzbek" ||
+    nameEn === "uzbek language" ||
+    nameEn === "informatics" ||
+    nameEn === "computer science (informatics)"
+  );
+}
 
 function renderSubjectIcon(slug: string, color: string) {
   const props = { className: "h-5 w-5", style: { color } };
@@ -15,8 +43,6 @@ function renderSubjectIcon(slug: string, color: string) {
       return <Atom {...props} />;
     case "history":
       return <Landmark {...props} />;
-    case "informatics":
-      return <Code2 {...props} />;
     case "mathematics":
       return <Calculator {...props} />;
     case "english":
@@ -30,7 +56,9 @@ export default async function SubjectsPage() {
   const { locale, t } = await getServerI18n();
   const supabase = await createClient();
   const { data } = await supabase.from("subjects").select("*").order("sort_order");
-  const subjects = mergeAdditionalSubjects((data ?? []) as Subject[]);
+  const subjects = mergeAdditionalSubjects((data ?? []) as Subject[]).filter(
+    (subject) => !isRemovedSubject(subject)
+  );
 
   const getName = (s: Subject) =>
     locale === "ru" ? s.name_ru : locale === "en" ? s.name_en : s.name_uz;
