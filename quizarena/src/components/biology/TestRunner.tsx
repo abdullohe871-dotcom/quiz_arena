@@ -21,7 +21,7 @@ export function TestRunner({
   grade,
   gradeSlug,
   test,
-  basePath = "/subjects/biologiya",
+  basePath = "/subjects/biology",
 }: TestRunnerProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
