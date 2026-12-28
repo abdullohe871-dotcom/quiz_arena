@@ -500,7 +500,7 @@ export function ArenaClient({
                     Subject Category
                   </label>
                   <div className="flex flex-wrap gap-2">
-                    {["Mixed", "Mathematics", "English", "Physics", "Biology"].map((subject) => (
+                    {["Mixed", "Mathematics", "English", "Physics", "Biology", "History"].map((subject) => (
                       <button
                         key={subject}
                         type="button"
