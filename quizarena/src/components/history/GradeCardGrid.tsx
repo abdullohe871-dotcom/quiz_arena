@@ -1,18 +1,18 @@
 import Link from "next/link";
 import { ArrowRight, GraduationCap } from "lucide-react";
-import type { HistoryGradeData } from "@/types/history";
+import type { HistoryGradeMeta } from "@/types/history";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 
 interface GradeCardGridProps {
-  grades: HistoryGradeData[];
+  grades: HistoryGradeMeta[];
 }
 
 export function GradeCardGrid({ grades }: GradeCardGridProps) {
   return (
     <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
       {grades.map((grade) => {
-        const totalQuestions = grade.tests.reduce((sum, t) => sum + t.questions.length, 0);
+        const totalQuestions = grade.totalTests * grade.questionsPerTest;
         return (
           <Link
             key={grade.grade}
@@ -26,7 +26,7 @@ export function GradeCardGrid({ grades }: GradeCardGridProps) {
                   <div className="h-11 w-11 rounded-2xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center">
                     <GraduationCap className="h-5 w-5" />
                   </div>
-                  <Badge variant="secondary">{grade.tests.length} ta test</Badge>
+                  <Badge variant="secondary">{grade.totalTests} ta test</Badge>
                 </div>
                 <CardTitle className="flex items-center justify-between text-xl">
                   <span>{grade.title}</span>
@@ -36,7 +36,7 @@ export function GradeCardGrid({ grades }: GradeCardGridProps) {
               </CardHeader>
               <CardContent className="pt-0 flex flex-wrap gap-2">
                 <Badge variant="outline">
-                  {grade.tests.length} ta test • {totalQuestions} savol
+                  {grade.totalTests} ta test • {totalQuestions} savol
                 </Badge>
                 <Badge variant="outline">15s–30s taymer</Badge>
               </CardContent>

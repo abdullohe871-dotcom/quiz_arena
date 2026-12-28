@@ -4,9 +4,9 @@ import { getAllPhysicsGrades } from "@/data/physics";
 import { Badge } from "@/components/ui/badge";
 import { GradeCardGrid } from "@/components/physics/GradeCardGrid";
 
-export default function PhysicsPage() {
+export default function FizikaPage() {
   const grades = getAllPhysicsGrades();
-  const totalTests = grades.reduce((sum, g) => sum + g.tests.length, 0);
+  const totalTests = grades.reduce((sum, g) => sum + g.totalTests, 0);
 
   return (
     <div className="space-y-8 qf-reveal-in">
@@ -32,8 +32,7 @@ export default function PhysicsPage() {
                   <Badge variant="pro">5 ta sinf • {totalTests} ta test</Badge>
                 </div>
                 <p className="text-sm text-muted-foreground max-w-2xl">
-                  7–11-sinflar uchun mexanika, elektr, optika, kvant va yadro fizikasi
-                  bo&apos;yicha bosqichma-bosqich testlar.
+                  7–11-sinflar uchun mexanika, elektr, optika, kvant va yadro fizikasi bo&apos;yicha bosqichma-bosqich testlar.
                 </p>
               </div>
             </div>
@@ -48,7 +47,7 @@ export default function PhysicsPage() {
             O&apos;z sinfingizni tanlang — har bir testda 20 ta savol va 15s–30s taymer
           </p>
         </div>
-        <GradeCardGrid grades={grades} />
+        <GradeCardGrid grades={grades as Parameters<typeof GradeCardGrid>[0]["grades"]} />
       </section>
     </div>
   );
