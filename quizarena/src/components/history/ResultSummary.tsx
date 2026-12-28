@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -17,7 +18,9 @@ export function ResultSummary({ test, answers, elapsedSeconds, onRetry }: Result
   const percent = total > 0 ? Math.round((correct / total) * 100) : 0;
   const minutes = Math.floor(elapsedSeconds / 60);
   const seconds = elapsedSeconds % 60;
-  const grade = test.questions[0]?.id.split("-")[1] ?? "7";
+
+  // Grade ID ichidagi "g" prefiksini olib tashlash
+  const grade = (test.questions[0]?.id.split("-")[1] ?? "7").replace(/^g/, "");
 
   return (
     <div className="max-w-3xl mx-auto space-y-6">
@@ -58,6 +61,7 @@ export function ResultSummary({ test, answers, elapsedSeconds, onRetry }: Result
             <RotateCcw className="h-4 w-4" />
             Qayta ishlash
           </button>
+
           <Link
             href={`/subjects/history/${grade}`}
             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-border bg-background hover:bg-secondary text-sm font-medium transition-colors"
@@ -73,6 +77,7 @@ export function ResultSummary({ test, answers, elapsedSeconds, onRetry }: Result
         {test.questions.map((q, idx) => {
           const picked = answers[q.id];
           const isCorrect = picked === q.correctIndex;
+
           return (
             <div key={q.id} className="rounded-2xl border border-border bg-card p-5 space-y-2">
               <div className="flex items-start justify-between gap-3">
@@ -85,17 +90,20 @@ export function ResultSummary({ test, answers, elapsedSeconds, onRetry }: Result
                   <XCircle className="h-5 w-5 text-rose-500 shrink-0" />
                 )}
               </div>
+
               <p className="text-xs text-muted-foreground">
                 Sizning javobingiz:{" "}
                 <span className={isCorrect ? "text-emerald-500 font-medium" : "text-rose-500 font-medium"}>
                   {picked !== undefined ? q.options[picked] : "Belgilangan emas"}
                 </span>
               </p>
+
               {!isCorrect && (
                 <p className="text-xs text-emerald-600 dark:text-emerald-400">
                   To&apos;g&apos;ri javob: <span className="font-medium">{q.options[q.correctIndex]}</span>
                 </p>
               )}
+
               {q.explanation && (
                 <p className="text-xs text-muted-foreground bg-secondary/50 rounded-lg p-2.5">
                   {q.explanation}

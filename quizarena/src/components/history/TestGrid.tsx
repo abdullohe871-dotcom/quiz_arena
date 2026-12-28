@@ -20,7 +20,7 @@ export function TestGrid({ tests }: TestGridProps) {
   return (
     <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
       {tests.map((test) => {
-        const grade = test.questions[0]?.id.split("-")[1] ?? "7";
+        const grade = (test.questions[0]?.id.split("-")[1] ?? "7").replace(/^g/, "");
 
         return (
           <Link
