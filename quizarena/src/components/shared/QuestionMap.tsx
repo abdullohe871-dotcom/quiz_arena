@@ -10,11 +10,11 @@ interface QuestionMapProps {
   currentIndex: number;
   onSelectQuestion: (index: number) => void;
   title?: string;
-  accentColor?: "emerald" | "blue";
+  accentColor?: "emerald" | "blue" | "amber";
 }
 
 /**
- * Biologiya va Fizika testlari uchun umumiy, moslashuvchan Savollar xaritasi.
+ * Biologiya, Fizika va Tarix testlari uchun umumiy, moslashuvchan Savollar xaritasi.
  * Mavjud taymer, ball hisoblash yoki test mantiqiga ta'sir qilmaydi.
  */
 export function QuestionMap({
@@ -34,6 +34,8 @@ export function QuestionMap({
   const activeClasses =
     accentColor === "blue"
       ? "bg-blue-600 text-white ring-2 ring-blue-300 ring-offset-1 dark:bg-blue-500 dark:ring-blue-400 dark:ring-offset-slate-900 scale-[1.03]"
+      : accentColor === "amber"
+      ? "bg-amber-600 text-white ring-2 ring-amber-300 ring-offset-1 dark:bg-amber-500 dark:ring-amber-400 dark:ring-offset-slate-900 scale-[1.03]"
       : "bg-emerald-600 text-white ring-2 ring-emerald-300 ring-offset-1 dark:bg-emerald-500 dark:ring-emerald-400 dark:ring-offset-slate-900 scale-[1.03]";
 
   const answeredClasses =
@@ -45,6 +47,8 @@ export function QuestionMap({
   const legendActiveDot =
     accentColor === "blue"
       ? "bg-blue-600 ring-2 ring-blue-300 dark:bg-blue-500 dark:ring-blue-400"
+      : accentColor === "amber"
+      ? "bg-amber-600 ring-2 ring-amber-300 dark:bg-amber-500 dark:ring-amber-400"
       : "bg-emerald-600 ring-2 ring-emerald-300 dark:bg-emerald-500 dark:ring-emerald-400";
 
   return (
