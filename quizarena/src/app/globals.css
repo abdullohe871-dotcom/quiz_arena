@@ -6,7 +6,6 @@
   :root {
     --font-inter: "Inter", system-ui, sans-serif;
     --font-space-grotesk: "Space Grotesk", "Inter", system-ui, sans-serif;
-
     --qf-purple-primary: #5138EE;
     --qf-purple-deep: #0B0E14;
     --qf-purple-dark: #3B24C7;
@@ -322,4 +321,29 @@
   .qf-flip-card {
     transition: none;
   }
+}
+
+/* Sleek theme-aware horizontal scrollbar for Arena navigation tabs */
+.arena-tabs-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: hsl(var(--border)) transparent;
+}
+.arena-tabs-scroll::-webkit-scrollbar {
+  height: 4px;
+}
+.arena-tabs-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.arena-tabs-scroll::-webkit-scrollbar-thumb {
+  background-color: hsl(var(--border));
+  border-radius: 9999px;
+  transition: background-color 150ms ease;
+}
+.arena-tabs-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: hsl(var(--muted-foreground) / 0.55);
+}
+.arena-tabs-scroll::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
 }
