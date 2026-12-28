@@ -1,65 +1,46 @@
 import Link from "next/link";
-import { Landmark, ArrowRight } from "lucide-react";
-import type { GradeLevel, HistoryGradeMeta } from "@/types/history";
+import { ArrowRight, GraduationCap } from "lucide-react";
+import type { HistoryGradeData } from "@/types/history";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 
 interface GradeCardGridProps {
-  grades: HistoryGradeMeta[];
+  grades: HistoryGradeData[];
 }
-
-const GRADE_COLORS: Record<GradeLevel, { from: string; to: string; accent: string }> = {
-  7: { from: "#3b82f6", to: "#0891b2", accent: "#38bdf8" },
-  8: { from: "#6366f1", to: "#2563eb", accent: "#818cf8" },
-  9: { from: "#0ea5e9", to: "#7c3aed", accent: "#38bdf8" },
-  10: { from: "#2563eb", to: "#4f46e5", accent: "#60a5fa" },
-  11: { from: "#7c3aed", to: "#2563eb", accent: "#a78bfa" },
-};
 
 export function GradeCardGrid({ grades }: GradeCardGridProps) {
   return (
     <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
       {grades.map((grade) => {
-        const color = GRADE_COLORS[grade.grade];
-
+        const totalQuestions = grade.tests.reduce((sum, t) => sum + t.questions.length, 0);
         return (
           <Link
             key={grade.grade}
             href={`/subjects/history/${grade.grade}`}
-            className="group rounded-2xl border border-border bg-card overflow-hidden hover:border-amber-500/60 hover:shadow-lg transition-all flex flex-col"
+            className="group"
           >
-            <div
-              className="h-1.5"
-              style={{
-                background: `linear-gradient(to right, ${color.from}, ${color.to})`,
-              }}
-            />
-            <div className="p-5 flex-1 flex flex-col gap-3">
-              <div className="flex items-center justify-between gap-2">
-                <div
-                  className="h-11 w-11 rounded-xl flex items-center justify-center shrink-0 border"
-                  style={{
-                    backgroundColor: `${color.accent}1A`,
-                    borderColor: `${color.accent}40`,
-                    color: color.accent,
-                  }}
-                >
-                  <Landmark className="h-5 w-5" />
+            <Card className="h-full border-border hover:border-primary/50 hover:shadow-qf transition-all overflow-hidden">
+              <div className="h-1.5" style={{ backgroundColor: "#D97706" }} />
+              <CardHeader className="space-y-3">
+                <div className="flex items-center justify-between gap-2">
+                  <div className="h-11 w-11 rounded-2xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center">
+                    <GraduationCap className="h-5 w-5" />
+                  </div>
+                  <Badge variant="secondary">{grade.tests.length} ta test</Badge>
                 </div>
-                <span className="text-xs font-medium px-2.5 py-1 rounded-full bg-secondary text-muted-foreground">
-                  {grade.totalTests} ta test
-                </span>
-              </div>
-
-              <div className="space-y-1">
-                <h2 className="text-lg font-semibold text-foreground group-hover:text-amber-500 transition-colors flex items-center justify-between gap-2">
+                <CardTitle className="flex items-center justify-between text-xl">
                   <span>{grade.title}</span>
-                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                </h2>
-                <p className="text-xs font-medium" style={{ color: color.accent }}>
-                  {grade.courseName}
-                </p>
-                <p className="text-sm text-muted-foreground line-clamp-2">{grade.subtitle}</p>
-              </div>
-            </div>
+                  <ArrowRight className="h-5 w-5 text-amber-600 dark:text-amber-400 transition-transform group-hover:translate-x-1" />
+                </CardTitle>
+                <CardDescription>{grade.subtitle}</CardDescription>
+              </CardHeader>
+              <CardContent className="pt-0 flex flex-wrap gap-2">
+                <Badge variant="outline">
+                  {grade.tests.length} ta test • {totalQuestions} savol
+                </Badge>
+                <Badge variant="outline">15s–30s taymer</Badge>
+              </CardContent>
+            </Card>
           </Link>
         );
       })}

@@ -10,13 +10,14 @@ export default async function PhysicsTestPage({
   params: Promise<{ grade: string; testId: string }>;
 }) {
   const { grade, testId } = await params;
-  const test = getPhysicsTestById(Number(grade), testId);
+  const gradeNumber = Number(grade);
+  const test = getPhysicsTestById(gradeNumber, testId);
   if (!test) notFound();
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-5 qf-reveal-in">
       <Link
-        href={`/physics/${grade}`}
+        href={`/subjects/physics/${gradeNumber}`}
         className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground"
       >
         <ArrowLeft className="h-4 w-4" />

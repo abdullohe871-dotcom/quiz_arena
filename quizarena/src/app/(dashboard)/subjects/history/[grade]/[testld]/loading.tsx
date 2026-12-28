@@ -1,5 +1,5 @@
-import { HistoryRunnerSkeleton } from "@/components/history/HistorySkeletons";
+import { TestRunnerSkeleton } from "@/components/history/HistorySkeletons";
 
 export default function HistoryTestLoading() {
-  return <HistoryRunnerSkeleton />;
+  return <TestRunnerSkeleton />;
 }

@@ -369,7 +369,7 @@ const TEST_02_QUESTIONS: HistoryQuestion[] = [
 
 const TEST_03_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t03-q01",
+    id: "his-11-t03-q01",
     question: "Birlashgan Millatlar Tashkiloti (BMT) qachon rasman tashkil topgan?",
     options: ["1945-yil 24-oktabr", "1919-yil 28-iyun", "1955-yil 14-may", "1945-yil 9-may"],
     correctIndex: 0,
@@ -378,7 +378,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "BMT Nizomi 1945-yil 26-iyunda San-Fransiskoda imzolandi va 24-oktabrda kuchga kirdi.",
   },
   {
-    id: "hist-g11-t03-q02",
+    id: "his-11-t03-q02",
     question: "BMTning bosh qarorgohi qaysi shaharda joylashgan?",
     options: ["Parij", "Nyu-York", "Vena", "Jeneva"],
     correctIndex: 1,
@@ -387,7 +387,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "BMTning ko'plab ixtisoslashgan agentliklari Jeneva va Venada ham joylashgan.",
   },
   {
-    id: "hist-g11-t03-q03",
+    id: "his-11-t03-q03",
     question: "BMT Xavfsizlik Kengashining nechta doimiy a'zosi bor?",
     options: ["5 ta (AQSH, Rossiya, Xitoy, Buyuk Britaniya, Fransiya)", "7 ta", "15 ta", "10 ta"],
     correctIndex: 0,
@@ -396,7 +396,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu beshta davlat veto (taqiqlash) huquqiga ega.",
   },
   {
-    id: "hist-g11-t03-q04",
+    id: "his-11-t03-q04",
     question: "BMT Xavfsizlik Kengashida jami nechta davlat ishtirok etadi?",
     options: ["15 ta (5 doimiy + 10 saylanadigan)", "50 ta", "5 ta", "193 ta"],
     correctIndex: 0,
@@ -405,7 +405,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "Doimiy bo'lmagan a'zolar Bosh Assambleya tomonidan 2 yilga saylanadi.",
   },
   {
-    id: "hist-g11-t03-q05",
+    id: "his-11-t03-q05",
     question: "1948-yil 10-dekabrda BMT tomonidan qabul qilingan muhim hujjat qaysi?",
     options: ["Versal shartnomasi", "Inson huquqlari umumjahon deklaratsiyasi", "NATO nizomi", "Marshall rejasi"],
     correctIndex: 1,
@@ -414,7 +414,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "10-dekabr dunyo bo'ylab Xalqaro inson huquqlari kuni sifatida nishonlanadi.",
   },
   {
-    id: "hist-g11-t03-q06",
+    id: "his-11-t03-q06",
     question: "1945–1946-yillarda fashist harbiy jinoyatchilarini sud qilgan xalqaro tribunal qaysi shaharda o'tgan?",
     options: ["Vena", "Nurnberg", "Parij", "Tokio"],
     correctIndex: 1,
@@ -423,7 +423,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "Nurnberg jarayoni insoniyatga qarshi jinoyatlar uchun shaxsiy javobgarlik tamoyilini o'rnatdi.",
   },
   {
-    id: "hist-g11-t03-q07",
+    id: "his-11-t03-q07",
     question: "Yapon harbiy jinoyatchilariga qarshi xalqaro sud qaysi shaharda o'tkazilgan?",
     options: ["Seul", "Pekin", "Manila", "Tokio"],
     correctIndex: 3,
@@ -432,7 +432,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "Tokio jarayoni 1946–1948-yillarda davom etdi.",
   },
   {
-    id: "hist-g11-t03-q08",
+    id: "his-11-t03-q08",
     question: "1944-yilda Bretton-Vuds konferensiyasida qaysi moliyaviy tashkilotlar tuzilgan?",
     options: ["NATO va Varshava shartnomasi", "UNESCO va JSST", "Xalqaro valyuta jamg'armasi (XVJ) va Jahon banki", "OPEC va G7"],
     correctIndex: 2,
@@ -441,7 +441,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "Dollar xalqaro zaxira valyutasi sifatida oltin bilan bog'landi.",
   },
   {
-    id: "hist-g11-t03-q09",
+    id: "his-11-t03-q09",
     question: "BMTning ta'lim, fan va madaniyat masalalari bilan shug'ullanuvchi tashkiloti qaysi?",
     options: ["UNESCO", "UNICEF", "ILO", "WHO (JSST)"],
     correctIndex: 0,
@@ -450,7 +450,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "UNESCO Jahon merosi obyektlarini himoya qiladi.",
   },
   {
-    id: "hist-g11-t03-q10",
+    id: "his-11-t03-q10",
     question: "BMTning bolalar huquqlari va farovonligiga bag'ishlangan jamg'armasi qaysi?",
     options: ["IMF", "FAO", "UNICEF", "UNESCO"],
     correctIndex: 2,
@@ -459,7 +459,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "UNICEF 1946-yilda urushdan jabrlangan bolalarga yordam berish uchun tuzilgan.",
   },
   {
-    id: "hist-g11-t03-q11",
+    id: "his-11-t03-q11",
     question: "1947-yilda AQSHning G'arbiy Yevropani tiklashga qaratilgan iqtisodiy yordam dasturi nima deb atalgan?",
     options: ["Daues rejasi", "Yangi kurs", "Molotov rejasi", "Marshall rejasi"],
     correctIndex: 3,
@@ -468,7 +468,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "Davlat kotibi Jorj Marshall nomi bilan atalgan dastur Yevropa iqtisodiyotini tez tikladi.",
   },
   {
-    id: "hist-g11-t03-q12",
+    id: "his-11-t03-q12",
     question: "1949-yilda SSSR va Sharqiy Yevropa davlatlari tomonidan tuzilgan iqtisodiy tashkilot qaysi?",
     options: ["ASEAN", "Yevropa Ittifoqi", "O'zaro iqtisodiy yordam kengashi (SEZ/O'IYK)", "NATO"],
     correctIndex: 2,
@@ -477,7 +477,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu Marshall rejasiga javoban sotsialistik blok mamlakatlari o'rtasida tuzildi.",
   },
   {
-    id: "hist-g11-t03-q13",
+    id: "his-11-t03-q13",
     question: "BMTning rasmiy ishchi tillari nechta?",
     options: ["4 ta", "6 ta (ingliz, fransuz, rus, xitoy, ispan, arab)", "10 ta", "3 ta"],
     correctIndex: 1,
@@ -486,7 +486,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "Barcha asosiy hujjatlar ushbu 6 tilda nashr etiladi.",
   },
   {
-    id: "hist-g11-t03-q14",
+    id: "his-11-t03-q14",
     question: "BMT Bosh kotibi kim tomonidan tayinlanadi?",
     options: ["NATO kengashi tomonidan", "Xalqaro sud tomonidan", "Xavfsizlik Kengashi tavsiyasiga ko'ra Bosh Assambleya tomonidan", "Faqat AQSH prezidenti tomonidan"],
     correctIndex: 2,
@@ -495,7 +495,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bosh kotib 5 yillik muddatga tayinlanadi.",
   },
   {
-    id: "hist-g11-t03-q15",
+    id: "his-11-t03-q15",
     question: "BMTning asosiy sud organi qaysi shaharda joylashgan?",
     options: ["Gaaga (Niderlandiya)", "Nyu-York", "Brussel", "Jeneva"],
     correctIndex: 0,
@@ -504,7 +504,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "Xalqaro Adliya Sudi davlatlararo nizolarni ko'rib chiqadi.",
   },
   {
-    id: "hist-g11-t03-q16",
+    id: "his-11-t03-q16",
     question: "1945-yilda BMT tashkil topganida uning dastlabki a'zolari nechta davlat edi?",
     options: ["100 ta davlat", "20 ta davlat", "193 ta davlat", "51 ta davlat"],
     correctIndex: 3,
@@ -513,7 +513,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "Hozirgi kunda BMTga 193 ta davlat a'zo.",
   },
   {
-    id: "hist-g11-t03-q17",
+    id: "his-11-t03-q17",
     question: "1948-yilda qabul qilingan Jahon Sog'liqni Saqlash Tashkiloti qisqartmasi nima?",
     options: ["UNICEF", "FAO", "UNESCO", "JSST (WHO)"],
     correctIndex: 3,
@@ -522,7 +522,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bosh qarorgohi Jenevada joylashgan.",
   },
   {
-    id: "hist-g11-t03-q18",
+    id: "his-11-t03-q18",
     question: "1947-yilgi Parij tinchlik shartnomalari qaysi davlatlar bilan imzolangan?",
     options: ["AQSH va SSSR", "Germaniya va Yaponiya", "Xitoy va Koreya", "Italiya, Ruminiya, Bolgariya, Vengriya va Finlandiya"],
     correctIndex: 3,
@@ -531,7 +531,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "Germaniya va Yaponiya masalalari keyinroq alohida ko'rib chiqildi.",
   },
   {
-    id: "hist-g11-t03-q19",
+    id: "his-11-t03-q19",
     question: "BMTning oziq-ovqat va qishloq xo'jaligi tashkiloti qaysi?",
     options: ["IMO", "UNESCO", "FAO (markazi — Rim)", "WIPO"],
     correctIndex: 2,
@@ -540,7 +540,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
     explanation: "Dunyo bo'ylab ocharchilikka qarshi kurashish maqsadida tuzilgan.",
   },
   {
-    id: "hist-g11-t03-q20",
+    id: "his-11-t03-q20",
     question: "Millatlar Ligasidan farqli ravishda BMTning asosiy ustunligi nimada edi?",
     options: ["Faqat Yevropa davlatlaridan iboratligi", "Katta davlatlarning barchasi qatnashishi va tinchlikparvar kuchlar (moviy kaskalar) mavjudligi", "Hech qanday budjeti yo'qligi", "Ovoz berish yo'qligi"],
     correctIndex: 1,
@@ -551,7 +551,7 @@ const TEST_03_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_04_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t04-q01",
+    id: "his-11-t04-q01",
     question: "1946-yil 5-martda AQSHning Fulton shahrida 'Temir parda' haqida mashhur nutq so'zlagan siyosatchi kim?",
     options: ["Iosif Stalin", "Sharl de Goll", "Garri Trumen", "Uinston Cherchill"],
     correctIndex: 3,
@@ -560,7 +560,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu nutq ko'pincha Sovuq urushning rasmiy boshlanishi sifatida qaraladi.",
   },
   {
-    id: "hist-g11-t04-q02",
+    id: "his-11-t04-q02",
     question: "'Sovuq urush' atamasi nimani anglatadi?",
     options: ["Faqat iqtisodiy hamkorlik", "Koinotda tinchlik dasturi", "Arktikadagi urush", "AQSH va SSSR o'rtasidagi bevosita urushsiz siyosiy, mafkuraviy va harbiy qarama-qarshilik"],
     correctIndex: 3,
@@ -569,7 +569,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "1946–1991-yillar davomida dunyo ikki qutbli tizimga bo'lindi.",
   },
   {
-    id: "hist-g11-t04-q03",
+    id: "his-11-t04-q03",
     question: "1947-yilgi Trumen doktrinasining asosiy maqsadi nima edi?",
     options: ["Yaponiyani bo'lish", "SSSRga yadro quroli berish", "Kommunizmning tarqalishini to'xtatish (Gretsiya va Turkiyaga yordam)", "BMTni tarqatish"],
     correctIndex: 2,
@@ -578,7 +578,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "'To'xtatib turish' (containment) siyosati AQSH tashqi siyosatining asosiga aylandi.",
   },
   {
-    id: "hist-g11-t04-q04",
+    id: "his-11-t04-q04",
     question: "Shimoliy Atlantika Shartnomasi Tashkiloti (NATO) qaysi yilda tuzilgan?",
     options: ["1945-yil", "1991-yil", "1949-yil 4-aprel", "1955-yil"],
     correctIndex: 2,
@@ -587,7 +587,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "Dastlab 12 ta G'arb davlati Vashingtonda shartnoma imzoladi.",
   },
   {
-    id: "hist-g11-t04-q05",
+    id: "his-11-t04-q05",
     question: "NATOning bosh qarorgohi hozir qaysi shaharda joylashgan?",
     options: ["Vashington", "Brussel (Belgiya)", "Berlin", "London"],
     correctIndex: 1,
@@ -596,7 +596,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "NATO kollektiv mudofaa tamoyiliga (5-modda) asoslanadi.",
   },
   {
-    id: "hist-g11-t04-q06",
+    id: "his-11-t04-q06",
     question: "NATOga javoban 1955-yilda SSSR boshchiligida tuzilgan harbiy blok qaysi?",
     options: ["Varshava shartnomasi tashkiloti (VSHT)", "SEZ", "ASEAN", "Yevropa Ittifoqi"],
     correctIndex: 0,
@@ -605,7 +605,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "1991-yilda SSSR parchalanishi arafasida tarqatib yuborildi.",
   },
   {
-    id: "hist-g11-t04-q07",
+    id: "his-11-t04-q07",
     question: "1948–1949-yillardagi Berlin blokadasi paytida G'arb davlatlari shaharni qanday ta'minladi?",
     options: ["Shaharni tark etdilar", "Havo ko'prigi orqali oziq-ovqat va yoqilg'i yetkazib berdi", "Temir yo'l qurdilar", "Dengiz orqali"],
     correctIndex: 1,
@@ -614,7 +614,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "Sovet tomoni 1949-yil may oyida blokadani bekor qilishga majbur bo'ldi.",
   },
   {
-    id: "hist-g11-t04-q08",
+    id: "his-11-t04-q08",
     question: "SSSR o'zining birinchi atom bombasini qaysi yilda sinovdan o'tkazdi?",
     options: ["1949-yil", "1945-yil", "1953-yil", "1961-yil"],
     correctIndex: 0,
@@ -623,7 +623,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shundan keyin AQSHning yadro monopoliyasi tugadi.",
   },
   {
-    id: "hist-g11-t04-q09",
+    id: "his-11-t04-q09",
     question: "1957-yil 4-oktabrda SSSR koinotga nimani uchirib, kosmik poygani boshladi?",
     options: ["Apollo-11", "Vostok-1", "Birinchi sun'iy yo'ldosh (Sputnik-1)", "Hubble teleskopi"],
     correctIndex: 2,
@@ -632,7 +632,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu voqea butun dunyoda katta shov-shuvga sabab bo'ldi.",
   },
   {
-    id: "hist-g11-t04-q10",
+    id: "his-11-t04-q10",
     question: "1961-yil 12-aprelda koinotga parvoz qilgan birinchi inson kim?",
     options: ["Aleksey Leonov", "Valentina Tereshkova", "Yuriy Gagarin", "Nil Armstrong"],
     correctIndex: 2,
@@ -641,7 +641,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "U 'Vostok-1' kemasida Yer atrofini 108 daqiqada aylanib chiqdi.",
   },
   {
-    id: "hist-g11-t04-q11",
+    id: "his-11-t04-q11",
     question: "1969-yil 20-iyulda Oyga birinchi bo'lib qadam qo'ygan amerikalik astronavt kim?",
     options: ["Nil Armstrong ('Apollo-11')", "Bazz Oldrin", "Yuriy Gagarin", "Jon Glenn"],
     correctIndex: 0,
@@ -650,7 +650,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "'Bu bir inson uchun kichik qadam, lekin insoniyat uchun ulkan sakrashdir'.",
   },
   {
-    id: "hist-g11-t04-q12",
+    id: "his-11-t04-q12",
     question: "1950-yillarda AQSHda kommunistlarni qidirish va ta'qib qilish kampaniyasi nima deb atalgan?",
     options: ["Aperteyd", "Glasnost", "Nyu Dil", "Makkartizm"],
     correctIndex: 3,
@@ -659,7 +659,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "Senator Jozef Makkarti nomi bilan bog'liq.",
   },
   {
-    id: "hist-g11-t04-q13",
+    id: "his-11-t04-q13",
     question: "1961-yilda Sovuq urush ramziga aylangan qaysi inshoot qurildi?",
     options: ["Panama kanali", "Berlin devori", "Suvaysh kanali", "Eyfel minorasi"],
     correctIndex: 1,
@@ -668,7 +668,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "Devor Sharqiy va G'arbiy Berlinni 1989-yilgacha ajratib turdi.",
   },
   {
-    id: "hist-g11-t04-q14",
+    id: "his-11-t04-q14",
     question: "1955-yilda hech qaysi blokka qo'shilmaslik harakati asosini qo'ygan konferensiya qaysi shaharda bo'ldi?",
     options: ["Bandung (Indoneziya)", "Jeneva", "Pekin", "Vena"],
     correctIndex: 0,
@@ -677,7 +677,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "Keyinchalik 1961-yilda Belgradda Qo'shilmaslik harakati rasman tuzildi.",
   },
   {
-    id: "hist-g11-t04-q15",
+    id: "his-11-t04-q15",
     question: "1968-yilda yadro qurolini tarqatmaslik bo'yicha qaysi muhim xalqaro shartnoma imzolandi?",
     options: ["Versal shartnomasi", "Yadro qurolini tarqatmaslik to'g'risidagi shartnoma (NPT)", "Shengen kelishuvi", "Brest sulhi"],
     correctIndex: 1,
@@ -686,7 +686,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "Yadro qurolini cheklash va tinch atomni rivojlantirishga qaratilgan.",
   },
   {
-    id: "hist-g11-t04-q16",
+    id: "his-11-t04-q16",
     question: "1970-yillardagi Sovuq urush keskinligini yumshatish siyosati nima deb ataladi?",
     options: ["Makkartizm", "Revanshizm", "Detente (Razryadka)", "Izolyatsionizm"],
     correctIndex: 2,
@@ -695,7 +695,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu davrda AQSH va SSSR o'rtasida OSW-1 va OSW-2 shartnomalari imzolandi.",
   },
   {
-    id: "hist-g11-t04-q17",
+    id: "his-11-t04-q17",
     question: "1975-yilda Yevropada xavfsizlik va hamkorlik bo'yicha qaysi yakunlovchi akt imzolandi?",
     options: ["Xelsinki yakunlovchi akti (YXHT/OBSE asosi)", "Lozanna shartnomasi", "Dayton kelishuvi", "Myunxen kelishuvi"],
     correctIndex: 0,
@@ -704,7 +704,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "35 davlat chegaralarning daxlsizligi va inson huquqlarini hurmat qilishga kelishdi.",
   },
   {
-    id: "hist-g11-t04-q18",
+    id: "his-11-t04-q18",
     question: "1980-yillarda AQSH prezidenti Ronald Reygan ilgari surgan raketaga qarshi mudofaa dasturi nima deb atalgan?",
     options: ["Yangi kurs", "Marshall rejasi", "Yangi fikrlash", "Strategik mudofaa tashabbusi ('Yulduzlar urushi')"],
     correctIndex: 3,
@@ -713,7 +713,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu dastur SSSR iqtisodiyotiga katta bosim o'tkazdi.",
   },
   {
-    id: "hist-g11-t04-q19",
+    id: "his-11-t04-q19",
     question: "1989-yil dekabrda AQSH va SSSR rahbarlari Sovuq urush tugaganini qaysi sammitda e'lon qildilar?",
     options: ["Yalta konferensiyasi", "Potsdam", "Tehron", "Malta sammiti (Jorj Bush va Mixail Gorbachyov)"],
     correctIndex: 3,
@@ -722,7 +722,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shundan so'ng Sharqiy Yevropadagi sotsialistik tuzumlar quladi.",
   },
   {
-    id: "hist-g11-t04-q20",
+    id: "his-11-t04-q20",
     question: "Sovuq urush davridagi 'ikkinchi dunyo' tushunchasi qaysi davlatlarni anglatgan?",
     options: ["Avstraliyani", "SSSR va sotsialistik lager mamlakatlarini", "AQSH va G'arbiy Yevropani", "Afrika davlatlarini"],
     correctIndex: 1,
@@ -733,7 +733,7 @@ const TEST_04_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_05_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t05-q01",
+    id: "his-11-t05-q01",
     question: "1949-yilda bo'lingan Germaniyada qaysi ikki davlat tashkil topdi?",
     options: ["Polsha va Chexiya", "Germaniya Federativ Respublikasi (GFR) va Germaniya Demokratik Respublikasi (GDR)", "Belgiya va Gollandiya", "Avstriya va Prussiya"],
     correctIndex: 1,
@@ -742,7 +742,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "GFR G'arbga, GDR esa SSSR ta'sir doirasiga kirdi.",
   },
   {
-    id: "hist-g11-t05-q02",
+    id: "his-11-t05-q02",
     question: "GFRning birinchi kansleri (1949–1963) bo'lgan davlat arbobi kim?",
     options: ["Villi Brandt", "Konrad Adenauer", "Gelmut Kol", "Angela Merkel"],
     correctIndex: 1,
@@ -751,7 +751,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "U G'arbiy Germaniyani 'iqtisodiy mo'jiza' va Yevropa integratsiyasiga olib kirdi.",
   },
   {
-    id: "hist-g11-t05-q03",
+    id: "his-11-t05-q03",
     question: "1950–1953-yillarda bo'lib o'tgan Koreya urushida yarimorol qaysi parallel bo'yicha bo'lingan?",
     options: ["45-parallel", "Ekvator", "38-parallel", "17-parallel"],
     correctIndex: 2,
@@ -760,7 +760,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "Urush sulh bilan tugadi, lekin Koreya hali ham ikki davlatga bo'lingan.",
   },
   {
-    id: "hist-g11-t05-q04",
+    id: "his-11-t05-q04",
     question: "1962-yil oktabrda dunyoni yadro urushi yoqasiga olib kelgan inqiroz qaysi?",
     options: ["Praga bahori", "Suvaysh inqirozi", "Karib (Kuba) raketa inqirozi", "Berlin blokadasi"],
     correctIndex: 2,
@@ -769,7 +769,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "SSSR Kubaga yadro raketalarini joylashtirdi, AQSH esa dengiz blokadasi e'lon qildi.",
   },
   {
-    id: "hist-g11-t05-q05",
+    id: "his-11-t05-q05",
     question: "Karib inqirozida AQSH va SSSR rahbarlari kimlar edi?",
     options: ["Ronald Reygan va Mixail Gorbachyov", "Franklin Ruzvelt va Iosif Stalin", "Garri Trumen va Leonid Brejnev", "Jon Kennedi va Nikita Xrushchyov"],
     correctIndex: 3,
@@ -778,7 +778,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "Muzokaralar natijasida SSSR Kubadan, AQSH esa Turkiyadan raketalarini olib chiqdi.",
   },
   {
-    id: "hist-g11-t05-q06",
+    id: "his-11-t05-q06",
     question: "Kubada 1959-yilgi inqilobdan keyin hokimiyatga kelgan rahbar kim?",
     options: ["Simon Bolivar", "Che Gevara", "Avgusto Pinoshet", "Fidel Kastro"],
     correctIndex: 3,
@@ -787,7 +787,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "Kastro Kubada sotsialistik tuzum o'rnatdi.",
   },
   {
-    id: "hist-g11-t05-q07",
+    id: "his-11-t05-q07",
     question: "Vyetnam urushida Shimoliy Vyetnam rahbari kim bo'lgan?",
     options: ["Xo Shi Min", "Mao Szedun", "Pol Pot", "Kim Ir Sen"],
     correctIndex: 0,
@@ -796,7 +796,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "1975-yilda Saygon qulagach, Vyetnam yagona davlatga birlashdi.",
   },
   {
-    id: "hist-g11-t05-q08",
+    id: "his-11-t05-q08",
     question: "AQSH qo'shinlari Vyetnamdan qaysi kelishuvga binoan (1973-yil) olib chiqildi?",
     options: ["Camp David", "Jeneva kelishuvi", "Versal shartnomasi", "Parij tinchlik kelishuvi"],
     correctIndex: 3,
@@ -805,7 +805,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ushbu urush AQSH jamiyatida katta urushga qarshi harakatni keltirib chiqardi.",
   },
   {
-    id: "hist-g11-t05-q09",
+    id: "his-11-t05-q09",
     question: "1956-yilda Vengriyadagi qo'zg'olon kimning qo'shinlari tomonidan bostirildi?",
     options: ["BMT", "SSSR va Varshava shartnomasi qo'shinlari", "Xitoy", "NATO"],
     correctIndex: 1,
@@ -814,7 +814,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "Vengriya rahbari Imre Nadj islohotlar boshlagan edi.",
   },
   {
-    id: "hist-g11-t05-q10",
+    id: "his-11-t05-q10",
     question: "1968-yilda Chexoslovakiyadagi 'Praga bahori' islohotlarini boshqargan rahbar kim?",
     options: ["Aleksandr Dubchek", "Vatslav Gavel", "Yosip Broz Tito", "Lex Valensa"],
     correctIndex: 0,
@@ -823,7 +823,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "U 'insoniy qiyofadagi sotsializm' qurishni istagan, ammo sovet qo'shinlari kirgan.",
   },
   {
-    id: "hist-g11-t05-q11",
+    id: "his-11-t05-q11",
     question: "1956-yilgi Suvaysh inqirozida Misr prezidenti Jamol Abdul Nosir nimani milliylashtirdi?",
     options: ["Qizil dengizni", "Nil daryosini", "Suvaysh kanalini", "Piramidalarni"],
     correctIndex: 2,
@@ -832,7 +832,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "Buyuk Britaniya, Fransiya va Isroilning hujumi AQSH va SSSR bosimi bilan to'xtatildi.",
   },
   {
-    id: "hist-g11-t05-q12",
+    id: "his-11-t05-q12",
     question: "1979-yilda SSSR qaysi qo'shni davlatga qo'shin kiritdi?",
     options: ["Turkiya", "Afg'oniston", "Eron", "Pokiston"],
     correctIndex: 1,
@@ -841,7 +841,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "10 yil davom etgan urush 1989-yilda sovet qo'shinlari chiqib ketishi bilan tugadi.",
   },
   {
-    id: "hist-g11-t05-q13",
+    id: "his-11-t05-q13",
     question: "1989-yil 9-noyabrda Yevropadagi qaysi tarixiy voqea yuz berdi?",
     options: ["NATO tashkil topdi", "BMT tuzildi", "Birinchi jahon urushi tugadi", "Berlin devori quladi"],
     correctIndex: 3,
@@ -850,7 +850,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu voqea Sovuq urush tugashining eng yorqin ramziga aylandi.",
   },
   {
-    id: "hist-g11-t05-q14",
+    id: "his-11-t05-q14",
     question: "Germaniya qachon rasman yagona davlat bo'lib birlashdi?",
     options: ["1975-yil", "1991-yil 31-avgust", "1990-yil 3-oktabr", "1989-yil 9-noyabr"],
     correctIndex: 2,
@@ -859,7 +859,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "Birlashtirish jarayonida kansler Gelmut Kol muhim rol o'ynadi.",
   },
   {
-    id: "hist-g11-t05-q15",
+    id: "his-11-t05-q15",
     question: "1980-yillarda Polshada kommunistik tuzumga qarshi kurashgan 'Solidarnost' kasaba uyushmasi rahbari kim?",
     options: ["Voytex Yaruzelskiy", "Lex Valensa", "Nikolae Chaushesku", "Vatslav Gavel"],
     correctIndex: 1,
@@ -868,7 +868,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "Keyinchalik Lex Valensa Polshaning demokratik prezidenti bo'ldi.",
   },
   {
-    id: "hist-g11-t05-q16",
+    id: "his-11-t05-q16",
     question: "1970-yillarda GFRning Sharqiy Yevropa bilan munosabatlarni yaxshilash siyosati ('Ostpolitik') muallifi?",
     options: ["Angela Merkel", "Konrad Adenauer", "Olaf Shols", "Villi Brandt"],
     correctIndex: 3,
@@ -877,7 +877,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "U tinchlik uchun Nobel mukofotiga sazovor bo'ldi.",
   },
   {
-    id: "hist-g11-t05-q17",
+    id: "his-11-t05-q17",
     question: "1960-yillarda AQSH prezidenti Jon Kennedi va Martin Lyuter King qaysi harakat bilan bog'liq?",
     options: ["Fuqarolik huquqlari harakati (irqiy tenglik)", "Koloniyalizm", "Sotsializm", "Fashizm"],
     correctIndex: 0,
@@ -886,7 +886,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "1964-yilgi Fuqarolik huquqlari to'g'risidagi qonun segregatsiyani bekor qildi.",
   },
   {
-    id: "hist-g11-t05-q18",
+    id: "his-11-t05-q18",
     question: "Martin Lyuter Kingning 1963-yilgi mashhur nutqi qanday nomlanadi?",
     options: ["'Mening orzum bor' ('I Have a Dream')", "'Temir parda'", "'Yangi kurs'", "'14 band'"],
     correctIndex: 0,
@@ -895,7 +895,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "Nutq Vashingtonda 250 mingdan ortiq kishi oldida so'zlandi.",
   },
   {
-    id: "hist-g11-t05-q19",
+    id: "his-11-t05-q19",
     question: "1972–1974-yillarda AQSH prezidenti Richard Niksonning iste'fosiga sabab bo'lgan siyosiy janjal?",
     options: ["Makkartizm", "Karib inqirozi", "Uotergeyt (Watergate) janjali", "Suez inqirozi"],
     correctIndex: 2,
@@ -904,7 +904,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
     explanation: "Nikson AQSH tarixida iste'foga chiqqan yagona prezidentdir.",
   },
   {
-    id: "hist-g11-t05-q20",
+    id: "his-11-t05-q20",
     question: "1979-yilda Buyuk Britaniyaning birinchi ayol bosh vaziri bo'lgan 'Temir xonim' kim?",
     options: ["Margaret Tetcher", "Indira Gandi", "Golda Meir", "Yelizaveta II"],
     correctIndex: 0,
@@ -915,7 +915,7 @@ const TEST_05_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_06_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t06-q01",
+    id: "his-11-t06-q01",
     question: "1951-yilda Yevropa integratsiyasiga asos solgan birinchi birlashma nima deb atalgan?",
     options: ["Yevroparlament", "Yevropa ko'mir va po'lat birlashmasi (YEKPB)", "NATO", "BMT"],
     correctIndex: 1,
@@ -924,7 +924,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "Uni 6 davlat — Fransiya, GFR, Italiya, Belgiya, Niderlandiya va Lyuksemburg tuzdi.",
   },
   {
-    id: "hist-g11-t06-q02",
+    id: "his-11-t06-q02",
     question: "1957-yilgi Rim shartnomasi natijasida qaysi tashkilot tashkil etildi?",
     options: ["NATO", "Varshava shartnomasi", "Yevropa Iqtisodiy Hamjamiyati ('Umumiy bozor')", "O'IYK"],
     correctIndex: 2,
@@ -933,7 +933,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu tashkilot keyinchalik Yevropa Ittifoqiga aylandi.",
   },
   {
-    id: "hist-g11-t06-q03",
+    id: "his-11-t06-q03",
     question: "Yevropa Ittifoqi (YI) qaysi shartnoma bilan rasman tashkil topgan?",
     options: ["1957-yilgi Rim shartnomasi", "1992-yilgi Maastrixt shartnomasi", "1975-yilgi Xelsinki akti", "1919-yilgi Versal shartnomasi"],
     correctIndex: 1,
@@ -942,7 +942,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "Maastrixt shartnomasi 1993-yilda kuchga kirdi.",
   },
   {
-    id: "hist-g11-t06-q04",
+    id: "his-11-t06-q04",
     question: "Yevropa Ittifoqining yagona pul birligi — Yevro naqd muomalaga qaysi yilda kiritildi?",
     options: ["2020-yil", "2002-yil 1-yanvar", "1991-yil", "1957-yil"],
     correctIndex: 1,
@@ -951,7 +951,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "Naqdsiz hisob-kitoblarda 1999-yildan qo'llanilgan edi.",
   },
   {
-    id: "hist-g11-t06-q05",
+    id: "his-11-t06-q05",
     question: "Yevropa mamlakatlari o'rtasida pasport nazoratisiz harakatlanish hududi nima deb ataladi?",
     options: ["NATO zonasi", "G7", "Yevrozona", "Shengen zonasi"],
     correctIndex: 3,
@@ -960,7 +960,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "Kelishuv 1985-yilda Lyuksemburgning Shengen shahrida imzolangan.",
   },
   {
-    id: "hist-g11-t06-q06",
+    id: "his-11-t06-q06",
     question: "2020-yilda Yevropa Ittifoqi tarkibidan chiqqan ('Brexit') davlat qaysi?",
     options: ["Buyuk Britaniya", "Italiya", "Germaniya", "Fransiya"],
     correctIndex: 0,
@@ -969,7 +969,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "2016-yilgi referendumda britaniyaliklarning ko'pchiligi chiqish uchun ovoz berdi.",
   },
   {
-    id: "hist-g11-t06-q07",
+    id: "his-11-t06-q07",
     question: "Yevropa Ittifoqining asosiy institutlari qaysi shaharlarda joylashgan?",
     options: ["Parij va Rim", "London va Madrid", "Berlin va Vena", "Brussel, Strasburg va Lyuksemburg"],
     correctIndex: 3,
@@ -978,7 +978,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "Yevropa Komissiyasi Brusselda, Yevroparlament sessiyalari Strasburgda ham o'tadi.",
   },
   {
-    id: "hist-g11-t06-q08",
+    id: "his-11-t06-q08",
     question: "1958-yilda Fransiyada Beshinchi Respublikaga asos solgan va uning birinchi prezidenti bo'lgan arbob?",
     options: ["Jak Shirak", "Fransua Mitteran", "Sharl de Goll", "Emmanuel Makron"],
     correctIndex: 2,
@@ -987,7 +987,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "U Fransiyaning mustaqil yadro kuchi va kuchli prezidentlik tizimini yaratdi.",
   },
   {
-    id: "hist-g11-t06-q09",
+    id: "his-11-t06-q09",
     question: "Urushdan keyingi 'Italiya iqtisodiy mo'jizasi' qaysi yillarda yuz berdi?",
     options: ["1990-yillar", "1950–1960-yillar", "1920-yillar", "1940-yillar"],
     correctIndex: 1,
@@ -996,7 +996,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "Avtomobilsozlik (FIAT), dizayn va maishiy texnika eksporti keskin o'sdi.",
   },
   {
-    id: "hist-g11-t06-q10",
+    id: "his-11-t06-q10",
     question: "1975-yilda diktator Fransisko Franko vafotidan keyin demokratiyaga qaytgan davlat qaysi?",
     options: ["Italiya", "Portugaliya", "Gretsiya", "Ispaniya"],
     correctIndex: 3,
@@ -1005,7 +1005,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "Qirol Xuan Karlos I demokratik islohotlarni qo'llab-quvvatladi.",
   },
   {
-    id: "hist-g11-t06-q11",
+    id: "his-11-t06-q11",
     question: "2004-yilda Yevropa Ittifoqining eng yirik kengayishi natijasida qaysi mintaqa davlatlari qabul qilindi?",
     options: ["Afrika", "Osiyo", "Markaziy va Sharqiy Yevropa (10 ta davlat)", "Janubiy Amerika"],
     correctIndex: 2,
@@ -1014,7 +1014,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "Polsha, Chexiya, Vengriya, Boltiqbo'yi davlatlari va boshqalar qo'shildi.",
   },
   {
-    id: "hist-g11-t06-q12",
+    id: "his-11-t06-q12",
     question: "Katta yettilik (G7) guruhiga qaysi davlatlar kiradi?",
     options: ["Faqat Yevropa davlatlari", "AQSH va Arab davlatlari", "AQSH, Kanada, Buyuk Britaniya, Fransiya, Germaniya, Italiya va Yaponiya", "Rossiya, Xitoy, Hindiston, Braziliya"],
     correctIndex: 2,
@@ -1023,7 +1023,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu dunyoning rivojlangan sanoat davlatlari norasmiy forumi.",
   },
   {
-    id: "hist-g11-t06-q13",
+    id: "his-11-t06-q13",
     question: "1994-yilda AQSH, Kanada va Meksika o'rtasida tuzilgan erkin savdo shartnomasi qaysi?",
     options: ["NAFTA (hozir USMCA)", "ASEAN", "Shengen", "OPEC"],
     correctIndex: 0,
@@ -1032,7 +1032,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shimoliy Amerikadagi bojxona to'siqlarini kamaytirdi.",
   },
   {
-    id: "hist-g11-t06-q14",
+    id: "his-11-t06-q14",
     question: "1990-yillarda Yugoslaviya parchalanishidan keyin qaysi mintaqada og'ir urushlar bo'lib o'tdi?",
     options: ["Bolqon yarimoroli (Bosniya, Kosovo)", "Pireney", "Britaniya orollari", "Skandinaviya"],
     correctIndex: 0,
@@ -1041,7 +1041,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bosniya urushi 1995-yilgi Dayton kelishuvi bilan tugadi.",
   },
   {
-    id: "hist-g11-t06-q15",
+    id: "his-11-t06-q15",
     question: "1993-yilda tinch yo'l bilan ikki mustaqil davlatga ajralgan ('Baxmal ajrashish') mamlakat qaysi?",
     options: ["Ispaniya", "Germaniya", "Chexoslovakiya (Chexiya va Slovakiya)", "Yugoslaviya"],
     correctIndex: 2,
@@ -1050,7 +1050,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "1989-yilgi 'Baxmal inqilobi'dan keyin demokratik yo'l bilan ajralishdi.",
   },
   {
-    id: "hist-g11-t06-q16",
+    id: "his-11-t06-q16",
     question: "2008-yilda AQSH ipoteka bozoridan boshlanib butun dunyoni qamrab olgan hodisa qaysi?",
     options: ["Karib inqirozi", "Neft inqirozi", "Buyuk depressiya", "Jahon moliyaviy-iqtisodiy inqirozi"],
     correctIndex: 3,
@@ -1059,7 +1059,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bank tizimini barqarorlashtirish uchun davlatlar katta qutqaruv paketlarini qabul qildi.",
   },
   {
-    id: "hist-g11-t06-q17",
+    id: "his-11-t06-q17",
     question: "1973-yilgi neft inqiroziga nima sabab bo'ldi?",
     options: ["Yadro urushi", "OPEC arab davlatlarining neft eksportiga embargo qo'yishi", "Sovuq urush tugashi", "Koinot poygasi"],
     correctIndex: 1,
@@ -1068,7 +1068,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "Neft narxi bir necha barobar oshib, G'arbda energiya tejashga olib keldi.",
   },
   {
-    id: "hist-g11-t06-q18",
+    id: "his-11-t06-q18",
     question: "2005–2021-yillarda Germaniya kansleri lavozimida ishlagan siyosatchi kim?",
     options: ["Angela Merkel", "Margaret Tetcher", "Villi Brandt", "Gelmut Kol"],
     correctIndex: 0,
@@ -1077,7 +1077,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "U Germaniya tarixidagi birinchi ayol kansler bo'ldi.",
   },
   {
-    id: "hist-g11-t06-q19",
+    id: "his-11-t06-q19",
     question: "Yevropa Ittifoqida yagona fuqarolik tamoyili nimani anglatadi?",
     options: ["A'zo davlat fuqarolari YI bo'ylab yashash, o'qish va ishlash huquqiga ega", "Hamma bir tilda gapiradi", "Puli yo'q", "Faqat prezidentlar saylanadi"],
     correctIndex: 0,
@@ -1086,7 +1086,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu Yevropa integratsiyasining asosiy yutuqlaridan biridir.",
   },
   {
-    id: "hist-g11-t06-q20",
+    id: "his-11-t06-q20",
     question: "2009-yilda kuchga kirgan va Yevropa Ittifoqining boshqaruv tizimini yangilagan shartnoma qaysi?",
     options: ["Versal shartnomasi", "Brest sulhi", "Rim shartnomasi", "Lissabon shartnomasi"],
     correctIndex: 3,
@@ -1097,7 +1097,7 @@ const TEST_06_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_07_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t07-q01",
+    id: "his-11-t07-q01",
     question: "Hindiston Buyuk Britaniyadan qaysi yilda mustaqillik oldi?",
     options: ["1960-yil", "1947-yil 15-avgust", "1955-yil", "1919-yil"],
     correctIndex: 1,
@@ -1106,7 +1106,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "Diniy belgi asosida Hindiston va Pokiston davlatlariga bo'lindi.",
   },
   {
-    id: "hist-g11-t07-q02",
+    id: "his-11-t07-q02",
     question: "Mustaqil Hindistonning birinchi bosh vaziri kim bo'ldi?",
     options: ["Indira Gandi", "Muhammad Ali Jinna", "Maxatma Gandi", "Javoharlal Neru"],
     correctIndex: 3,
@@ -1115,7 +1115,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "Neru dunyoviy, demokratik va sanoatlashgan Hindiston asosini qo'ydi.",
   },
   {
-    id: "hist-g11-t07-q03",
+    id: "his-11-t07-q03",
     question: "Pokiston davlatining asoschisi va birinchi rahbari kim?",
     options: ["Javoharlal Neru", "Zulfiqor Ali Bxutto", "Benazir Bxutto", "Muhammad Ali Jinna"],
     correctIndex: 3,
@@ -1124,7 +1124,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "U Butunhindiston musulmonlar ligasini boshqargan.",
   },
   {
-    id: "hist-g11-t07-q04",
+    id: "his-11-t07-q04",
     question: "Afrika tarixida qaysi yil 'Afrika yili' deb ataladi?",
     options: ["1975-yil", "1945-yil", "1960-yil", "1991-yil"],
     correctIndex: 2,
@@ -1133,7 +1133,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shu yili 17 ta Afrika davlati mustamlakachilikdan ozod bo'ldi.",
   },
   {
-    id: "hist-g11-t07-q05",
+    id: "his-11-t07-q05",
     question: "Janubiy Afrikada irqiy kamsitish (aparteid) tuzumiga qarshi kurashib, 1994-yilda prezident bo'lgan shaxs?",
     options: ["Jomo Keniata", "Nelson Mandela", "Kvame Nkruma", "Desmond Tutu"],
     correctIndex: 1,
@@ -1142,7 +1142,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "Mandela 27 yil qamoqda o'tirganidan so'ng tinchlik uchun Nobel mukofotini oldi.",
   },
   {
-    id: "hist-g11-t07-q06",
+    id: "his-11-t07-q06",
     question: "1957-yilda Sahroi Kabirdan janubdagi Afrikada birinchi bo'lib mustaqillikka erishgan davlat?",
     options: ["Nigeriya", "Keniya", "Misr", "Gana (Oltin Qirg'oq)"],
     correctIndex: 3,
@@ -1151,7 +1151,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "Unining rahbari Kvame Nkruma panafrikanizm g'oyasini targ'ib qilgan.",
   },
   {
-    id: "hist-g11-t07-q07",
+    id: "his-11-t07-q07",
     question: "1948-yil may oyida Yaqin Sharqda qaysi davlat tuzilgani e'lon qilindi?",
     options: ["Misr", "Suriya", "Isroil", "Iordaniya"],
     correctIndex: 2,
@@ -1160,7 +1160,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "BMTning Falastinni ikki davlatga bo'lish rejasidan so'ng birinchi arab-isroil urushi boshlandi.",
   },
   {
-    id: "hist-g11-t07-q08",
+    id: "his-11-t07-q08",
     question: "1960-yilda neft eksport qiluvchi mamlakatlar tashkiloti (OPEC) qaysi shaharda tuzildi?",
     options: ["Nyu-York", "Bag'dod", "Tokio", "Brussel"],
     correctIndex: 1,
@@ -1169,7 +1169,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "U neft qazib olish va narxlarni muvofiqlashtirish maqsadida tashkil etildi.",
   },
   {
-    id: "hist-g11-t07-q09",
+    id: "his-11-t07-q09",
     question: "1979-yilda Eronda shoh tuzumi ag'darilib, qanday davlat tashkil topdi?",
     options: ["Qirollik", "Sovet Respublikasi", "Eron Islom Respublikasi", "Harbiy xunta"],
     correctIndex: 2,
@@ -1178,7 +1178,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "Inqilobga Oyatulloh Xumayniy rahbarlik qildi.",
   },
   {
-    id: "hist-g11-t07-q10",
+    id: "his-11-t07-q10",
     question: "Misr va Isroil o'rtasida 1979-yilgi tinchlik shartnomasiga (Camp David) imzo chekkan Misr prezidenti?",
     options: ["Anvar Sadat", "Jamol Abdul Nosir", "Husni Muborak", "Muhammad Ali"],
     correctIndex: 0,
@@ -1187,7 +1187,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu shartnoma arab dunyosi va Isroil o'rtasidagi birinchi tinchlik kelishuvi edi.",
   },
   {
-    id: "hist-g11-t07-q11",
+    id: "his-11-t07-q11",
     question: "1962-yilda uzoq ozodlik urushidan keyin Fransiyadan mustaqillik olgan Shimoliy Afrika davlati?",
     options: ["Jazoir", "Liviya", "Tunis", "Marokash"],
     correctIndex: 0,
@@ -1196,7 +1196,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "Evian kelishuvlariga ko'ra Jazoir mustaqil bo'ldi.",
   },
   {
-    id: "hist-g11-t07-q12",
+    id: "his-11-t07-q12",
     question: "Indoneziya Niderlandiyadan mustaqillik e'lon qilgan yil (1945) uning birinchi prezidenti kim edi?",
     options: ["Den Syaopin", "Sukarno", "Li Kuan Yu", "Suxarto"],
     correctIndex: 1,
@@ -1205,7 +1205,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "1949-yilda Niderlandiya Indoneziya mustaqilligini rasman tan oldi.",
   },
   {
-    id: "hist-g11-t07-q13",
+    id: "his-11-t07-q13",
     question: "1959-yilda Hindistonning birinchi ayol bosh vaziri Indira Gandi qachon hokimiyatga kelgan?",
     options: ["2000-yil", "1947-yil", "1966-yil", "1991-yil"],
     correctIndex: 2,
@@ -1214,7 +1214,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "U 'Yashil inqilob' va banklarni milliylashtirish siyosatini olib bordi.",
   },
   {
-    id: "hist-g11-t07-q14",
+    id: "his-11-t07-q14",
     question: "1960–1970-yillarda Hindistonda g'alla hosildorligini keskin oshirgan qishloq xo'jaligi dasturi?",
     options: ["'Yashil inqilob'", "'Madaniy inqilob'", "'Katta sakrash'", "'Yangi kurs'"],
     correctIndex: 0,
@@ -1223,7 +1223,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "Yangi urug'lar, o'g'itlar va sug'orish usullari ocharchilik xavfini kamaytirdi.",
   },
   {
-    id: "hist-g11-t07-q15",
+    id: "his-11-t07-q15",
     question: "1971-yilda Sharqiy Pokiston ajralib chiqib, qaysi mustaqil davlat tashkil topdi?",
     options: ["Butan", "Bangladesh", "Shri-Lanka", "Nepal"],
     correctIndex: 1,
@@ -1232,7 +1232,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "Mustaqillik urushida Hindiston Bangladeshni qo'llab-quvvatladi.",
   },
   {
-    id: "hist-g11-t07-q16",
+    id: "his-11-t07-q16",
     question: "1963-yilda Afrika davlatlarining birligi va hamkorligi uchun qaysi tashkilot tuzildi?",
     options: ["Afrika Birligi Tashkiloti (hozir Afrika Ittifoqi)", "NATO", "ASEAN", "OPEC"],
     correctIndex: 0,
@@ -1241,7 +1241,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bosh qarorgohi Addis-Abeba (Efiopiya) shahrida joylashgan.",
   },
   {
-    id: "hist-g11-t07-q17",
+    id: "his-11-t07-q17",
     question: "1993-yilda Isroil va Falastin o'rtasida imzolangan tinchlik kelishuvlari qayerda bo'ldi?",
     options: ["Berlin", "Nyu-York", "Oslo (Norvegiya)", "Tokio"],
     correctIndex: 2,
@@ -1250,7 +1250,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "Falastin milliy ma'muriyati tashkil etildi.",
   },
   {
-    id: "hist-g11-t07-q18",
+    id: "his-11-t07-q18",
     question: "2010-yil oxirida Tunisdan boshlanib Yaqin Sharq va Shimoliy Afrikaga yoyilgan namoyishlar to'lqini?",
     options: ["'Sovuq urush'", "'Baxmal inqilobi'", "'Yashil inqilob'", "'Arab bahori'"],
     correctIndex: 3,
@@ -1259,7 +1259,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bir qator mamlakatlarda siyosiy o'zgarishlar va nizolar yuz berdi.",
   },
   {
-    id: "hist-g11-t07-q19",
+    id: "his-11-t07-q19",
     question: "Lotin Amerikasida 1973-yilda Chilida harbiy to'ntarish qilib hokimiyatga kelgan general kim?",
     options: ["Xuan Peron", "Fidel Kastro", "Che Gevara", "Avgusto Pinoshet"],
     correctIndex: 3,
@@ -1268,7 +1268,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
     explanation: "U qat'iy siyosiy nazorat va erkin bozor islohotlarini birga olib bordi.",
   },
   {
-    id: "hist-g11-t07-q20",
+    id: "his-11-t07-q20",
     question: "Braziliya 1960-yilda o'z poytaxtini Rio-de-Janeyrodan qaysi yangi shaharga ko'chirdi?",
     options: ["Braziliya shahri", "San-Paulu", "Lima", "Buenos-Ayres"],
     correctIndex: 0,
@@ -1279,7 +1279,7 @@ const TEST_07_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_08_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t08-q01",
+    id: "his-11-t08-q01",
     question: "1949-yil 1-oktabrda Xitoy Xalq Respublikasi (XXR) tashkil topganini kim e'lon qildi?",
     options: ["Den Syaopin", "Chan Kayshi", "Mao Szedun", "Sun Yatsen"],
     correctIndex: 2,
@@ -1288,7 +1288,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "Chan Kayshi boshchiligidagi Gomindan kuchlari Tayvanga chekindi.",
   },
   {
-    id: "hist-g11-t08-q02",
+    id: "his-11-t08-q02",
     question: "1958–1960-yillarda Xitoyda sanoat va qishloq xo'jaligini tezlashtirishga qaratilgan muvaffaqiyatsiz kampaniya?",
     options: ["'Yashil inqilob'", "'Marshall rejasi'", "'Katta sakrash'", "'Ochiq eshiklar'"],
     correctIndex: 2,
@@ -1297,7 +1297,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "U og'ir iqtisodiy inqiroz va ocharchilikka olib keldi.",
   },
   {
-    id: "hist-g11-t08-q03",
+    id: "his-11-t08-q03",
     question: "1966–1976-yillarda Mao Szedun boshlagan va ta'lim-madaniyatga katta zarar yetkazgan kampaniya?",
     options: ["'Qayta qurish'", "'Madaniy inqilob'", "'Tanzimot'", "'Yangi kurs'"],
     correctIndex: 1,
@@ -1306,7 +1306,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "Qizil gvardiyachilar (xunveybinlar) ziyolilar va an'anaviy madaniyatni ta'qib qildi.",
   },
   {
-    id: "hist-g11-t08-q04",
+    id: "his-11-t08-q04",
     question: "1978-yildan boshlab Xitoyda 'Islohotlar va ochiqlik' siyosatini boshlagan rahbar kim?",
     options: ["Mao Szedun", "Si Szinpin", "Xu Szintao", "Den Syaopin"],
     correctIndex: 3,
@@ -1315,7 +1315,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "'Mushukning qora yoki oq bo'lishi muhim emas, sichqon tutsa bo'ldi' degan g'oya bilan tanilgan.",
   },
   {
-    id: "hist-g11-t08-q05",
+    id: "his-11-t08-q05",
     question: "Den Syaopin islohotlari natijasida Xitoyda nimalar tashkil etildi?",
     options: ["Faqat qishloq xo'jaligi qoldi", "Hamma zavod yopildi", "Maxsus iqtisodiy zonalar (masalan, Shenchjen) va xususiy tadbirkorlik", "Pul bekor qilindi"],
     correctIndex: 2,
@@ -1324,7 +1324,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "Xitoy qisqa vaqtda dunyoning ikkinchi yirik iqtisodiyotiga aylandi.",
   },
   {
-    id: "hist-g11-t08-q06",
+    id: "his-11-t08-q06",
     question: "Ikkinchi jahon urushidan keyin Yaponiyada qabul qilingan (1947-yil) konstitutsiyaning asosiy xususiyati?",
     options: ["Yadro qurolini ko'paytirish", "Respublikaga aylanish", "Mutlaq monarxiya", "Urushdan voz kechish ('tinchlikparvar konstitutsiya') va imperatorning ramziy maqomi"],
     correctIndex: 3,
@@ -1333,7 +1333,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "Yaponiya harbiy xarajatlarni cheklab, barcha kuchni iqtisodiyot va texnologiyaga yo'naltirdi.",
   },
   {
-    id: "hist-g11-t08-q07",
+    id: "his-11-t08-q07",
     question: "1950–1970-yillardagi Yaponiya taraqqiyoti nima deb ataladi?",
     options: ["'Yangi kurs'", "'Sovuq urush'", "'Buyuk depressiya'", "'Yapon iqtisodiy mo'jizasi'"],
     correctIndex: 3,
@@ -1342,7 +1342,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "Avtomobilsozlik, elektronika va yuqori texnologiyalar dunyoda yetakchi bo'ldi.",
   },
   {
-    id: "hist-g11-t08-q08",
+    id: "his-11-t08-q08",
     question: "1964-yilda Yaponiya Osiyoda birinchi bo'lib qaysi yirik xalqaro musobaqaga mezbonlik qildi?",
     options: ["Tokio yozgi Olimpiya o'yinlari", "Qishki Olimpiada", "Osiyo o'yinlari", "Jahon chempionati (futbol)"],
     correctIndex: 0,
@@ -1351,7 +1351,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shu yili dunyodagi birinchi tezyurar 'Shinkansen' poyezdi ham ishga tushdi.",
   },
   {
-    id: "hist-g11-t08-q09",
+    id: "his-11-t08-q09",
     question: "'Osiyo yo'lbarslari' deb ataluvchi 4 ta tez rivojlangan davlat va hudud qaysilar?",
     options: ["Xitoy, Rossiya, Hindiston, Pokiston", "Janubiy Koreya, Singapur, Tayvan va Gonkong", "Vetnam, Laos, Kambodja", "Yaponiya, Avstraliya, Kanada"],
     correctIndex: 1,
@@ -1360,7 +1360,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ular eksportga yo'naltirilgan sanoat, ta'lim va investitsiyalar bilan boyidi.",
   },
   {
-    id: "hist-g11-t08-q10",
+    id: "his-11-t08-q10",
     question: "Singapurni qoloq oroldan dunyoning eng boy moliya markazlaridan biriga aylantirgan bosh vazir?",
     options: ["Li Kuan Yu", "Pak Chon Xi", "Den Syaopin", "Neru"],
     correctIndex: 0,
@@ -1369,7 +1369,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "U korrupsiyaga qarshi murosasiz kurash va ta'limga katta sarmoya kiritdi.",
   },
   {
-    id: "hist-g11-t08-q11",
+    id: "his-11-t08-q11",
     question: "1960–1970-yillarda Janubiy Koreya iqtisodiy mo'jizasi ('Xangan daryosi mo'jizasi') qaysi sohalarga tayandi?",
     options: ["Kemachilik, metallurgiya, elektronika (Samsung, Hyundai, LG)", "Faqat paxtachilik", "Faqat neft eksporti", "Faqat baliqchilik"],
     correctIndex: 0,
@@ -1378,7 +1378,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "Janubiy Koreya dunyoning eng rivojlangan texnologik davlatlaridan biriga aylandi.",
   },
   {
-    id: "hist-g11-t08-q12",
+    id: "his-11-t08-q12",
     question: "1967-yilda Janubi-Sharqiy Osiyo davlatlari assotsiatsiyasi (ASEAN) necha davlat bilan tuzilgan?",
     options: ["2 ta", "5 ta (Indoneziya, Malayziya, Filippin, Singapur, Tailand)", "25 ta", "15 ta"],
     correctIndex: 1,
@@ -1387,7 +1387,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "Hozirgi kunda ASEANga 10 ta davlat a'zo.",
   },
   {
-    id: "hist-g11-t08-q13",
+    id: "his-11-t08-q13",
     question: "1997-yilda Gonkong Buyuk Britaniyadan kimga qaytarildi?",
     options: ["AQSHga", "Yaponiyaga", "Xitoy Xalq Respublikasiga ('bir mamlakat, ikki tizim')", "Singapurga"],
     correctIndex: 2,
@@ -1396,7 +1396,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "1999-yilda Makao ham Portugaliyadan Xitoyga qaytarildi.",
   },
   {
-    id: "hist-g11-t08-q14",
+    id: "his-11-t08-q14",
     question: "1988-yilda Janubiy Koreya poytaxti Seulda qaysi yirik voqea bo'lib o'tdi?",
     options: ["NATO sammiti", "Yozgi Olimpiya o'yinlari", "BMT sessiyasi", "Yevro joriy etilishi"],
     correctIndex: 1,
@@ -1405,7 +1405,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu mamlakatning xalqaro obro'si va demokratiyaga o'tishini ko'rsatdi.",
   },
   {
-    id: "hist-g11-t08-q15",
+    id: "his-11-t08-q15",
     question: "1972-yilda AQSH prezidenti Richard Niksonning Xitoyga tarixiy tashrifi nimaga olib keldi?",
     options: ["Tayvanning yo'q bo'lishiga", "BMTning tarqalishiga", "Yangi urush boshlanishiga", "Ikki davlat o'rtasidagi munosabatlarning normallashuviga"],
     correctIndex: 3,
@@ -1414,7 +1414,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "1971-yilda XXR BMT Xavfsizlik Kengashida Tayvan o'rnini egallagan edi.",
   },
   {
-    id: "hist-g11-t08-q16",
+    id: "his-11-t08-q16",
     question: "Xitoy 2001-yilda qaysi yirik xalqaro savdo tashkilotiga a'zo bo'ldi?",
     options: ["OPEC", "Shengen zonasi", "Jahon Savdo Tashkiloti (JST/WTO)", "NATO"],
     correctIndex: 2,
@@ -1423,7 +1423,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu Xitoy eksportining yanada tez o'sishiga turtki berdi.",
   },
   {
-    id: "hist-g11-t08-q17",
+    id: "his-11-t08-q17",
     question: "1989-yilda Pekindagi qaysi maydonda talabalar demokratik islohotlar talab qilib namoyish o'tkazdi?",
     options: ["Tyananmen maydoni", "Qizil maydon", "Registon", "Trafalgar"],
     correctIndex: 0,
@@ -1432,7 +1432,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "Namoyishlar hukumat tomonidan bostirildi.",
   },
   {
-    id: "hist-g11-t08-q18",
+    id: "his-11-t08-q18",
     question: "2008-yilda Pekinda qaysi global tadbir bo'lib o'tdi?",
     options: ["BMT tashkil topishi", "G20 birinchi yig'ilishi", "Jahon futbol chempionati", "XXIX yozgi Olimpiya o'yinlari"],
     correctIndex: 3,
@@ -1441,7 +1441,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu Xitoyning global qudrat sifatida qaytishini namoyish etdi.",
   },
   {
-    id: "hist-g11-t08-q19",
+    id: "his-11-t08-q19",
     question: "1997-yilda Osiyoning ko'plab mamlakatlarini qamrab olgan inqiroz qanday boshlandi?",
     options: ["Xitoy zilzilasi", "Tailand bahtining qadrsizlanishi va Osiyo moliyaviy inqirozi", "Yaponiya urushi", "Neft qimmatlashishi"],
     correctIndex: 1,
@@ -1450,7 +1450,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
     explanation: "Janubiy Koreya va boshqa davlatlar XVJ yordami bilan islohotlar o'tkazib tiklandi.",
   },
   {
-    id: "hist-g11-t08-q20",
+    id: "his-11-t08-q20",
     question: "Yaponiyaning 1990-yillardagi uzoq davom etgan iqtisodiy turg'unlik davri nima deb ataladi?",
     options: ["'Yo'qotilgan o'n yillik'", "'Yangi kurs'", "'Katta sakrash'", "'Sovuq urush'"],
     correctIndex: 0,
@@ -1461,7 +1461,7 @@ const TEST_08_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_09_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t09-q01",
+    id: "his-11-t09-q01",
     question: "1953-yilda Iosif Stalin vafotidan keyin SSSR rahbariyatida ustunlikni kim qo'lga kiritdi?",
     options: ["Nikita Xrushchyov", "Yuriy Andropov", "Leonid Brejnev", "Mixail Gorbachyov"],
     correctIndex: 0,
@@ -1470,7 +1470,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "1953–1964-yillar Xrushchyov boshqaruvi davri hisoblanadi.",
   },
   {
-    id: "hist-g11-t09-q02",
+    id: "his-11-t09-q02",
     question: "1956-yilda KPSS XX syezdida Xrushchyov qanday tarixiy ma'ruza qildi?",
     options: ["Bozor iqtisodiyotini kiritdi", "Stalin shaxsiga sig'inish va qatag'onlarni fosh etdi", "Urush e'lon qildi", "SSSRni tarqatdi"],
     correctIndex: 1,
@@ -1479,7 +1479,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu davr adabiyot va jamiyatda 'Iliq davr' (Ottepel) deb ataldi.",
   },
   {
-    id: "hist-g11-t09-q03",
+    id: "his-11-t09-q03",
     question: "1954-yildan boshlab Xrushchyov tashabbusi bilan SSSRda qaysi yirik qishloq xo'jaligi kampaniyasi o'tkazildi?",
     options: ["Soliqlarni bekor qilish", "NEP", "Kollektivlashtirish", "Qo'riq va bo'z yerlarni o'zlashtirish"],
     correctIndex: 3,
@@ -1488,7 +1488,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "Asosan Qozog'iston va Sibirda millionlab gektar yer haydaldi.",
   },
   {
-    id: "hist-g11-t09-q04",
+    id: "his-11-t09-q04",
     question: "1964–1982-yillarda Leonid Brejnev boshqargan SSSR tarixidagi davr nima deb ataladi?",
     options: ["'Iliq davr'", "'Turg'unlik' (Zastoy) davri", "'Qayta qurish'", "'Yangi kurs'"],
     correctIndex: 1,
@@ -1497,7 +1497,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu davrda byurokratiya va iqtisodiy samaradorlik pasayishi kuchaydi.",
   },
   {
-    id: "hist-g11-t09-q05",
+    id: "his-11-t09-q05",
     question: "1977-yilda qabul qilingan SSSRning oxirgi Konstitutsiyasi qanday nomlandi?",
     options: ["'Bozor konstitutsiyasi'", "'Stalin konstitutsiyasi'", "'Demokratik konstitutsiya'", "'Rivojlangan sotsializm' konstitutsiyasi"],
     correctIndex: 3,
@@ -1506,7 +1506,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "Unda KPSSning yetakchi roli (6-modda) mustahkamlandi.",
   },
   {
-    id: "hist-g11-t09-q06",
+    id: "his-11-t09-q06",
     question: "1980-yilda SSSR poytaxti Moskvada qaysi yirik xalqaro tadbir bo'lib o'tdi?",
     options: ["Yevropa sammiti", "BMT sessiyasi", "Jahon futbol chempionati", "XXII yozgi Olimpiya o'yinlari"],
     correctIndex: 3,
@@ -1515,7 +1515,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "Afg'oniston urushi sababli AQSH va bir qator G'arb davlatlari uni boykot qildi.",
   },
   {
-    id: "hist-g11-t09-q07",
+    id: "his-11-t09-q07",
     question: "1985-yilda SSSR rahbari etib saylangan va islohotlar boshlagan shaxs kim?",
     options: ["Konstantin Chernenko", "Leonid Brejnev", "Mixail Gorbachyov", "Boris Yelsin"],
     correctIndex: 2,
@@ -1524,7 +1524,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "U sotsialistik tizimni isloh qilib saqlab qolmoqchi bo'ldi.",
   },
   {
-    id: "hist-g11-t09-q08",
+    id: "his-11-t09-q08",
     question: "Gorbachyov boshlagan ikki asosiy islohot shiori nima edi?",
     options: ["'NEP' va 'Harbiy kommunizm'", "'Katta sakrash' va 'Madaniy inqilob'", "'Qayta qurish' (Perestroyka) va 'Oshkoralik' (Glasnost)", "'Yangi kurs' va 'Detente'"],
     correctIndex: 2,
@@ -1533,7 +1533,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "'Oshkoralik' matbuot senzurasini yumshatdi va tarixiy haqiqatlarni ochdi.",
   },
   {
-    id: "hist-g11-t09-q09",
+    id: "his-11-t09-q09",
     question: "1986-yil 26-aprelda Ukrainada qaysi yirik texnogen falokat yuz berdi?",
     options: ["Toshkent zilzilasi", "Fukusima halokati", "Chernobil AES halokati", "Orol fojiasi"],
     correctIndex: 2,
@@ -1542,7 +1542,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "U insoniyat tarixidagi eng og'ir atom halokatlaridan biri bo'ldi.",
   },
   {
-    id: "hist-g11-t09-q10",
+    id: "his-11-t09-q10",
     question: "1989-yilda SSSRda birinchi marta muqobil asosda qaysi organ saylandi?",
     options: ["Davlat Dumasi", "SSSR Xalq deputatlari syezdi", "BMT Bosh Assambleyasi", "NATO Kengashi"],
     correctIndex: 1,
@@ -1551,7 +1551,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "Syezdda Andrey Saxarov kabi islohotchilar erkin nutq so'zladi.",
   },
   {
-    id: "hist-g11-t09-q11",
+    id: "his-11-t09-q11",
     question: "1991-yil 19–21-avgust kunlari Moskvada nima sodir bo'ldi?",
     options: ["GKCHP (Favqulodda holat davlat qo'mitasi) davlat to'ntarishi urunishi", "Chernobil halokati", "Olimpiada", "Toshkent sammiti"],
     correctIndex: 0,
@@ -1560,7 +1560,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "To'ntarish muvaffaqiyatsiz tugadi va ittifoq respublikalari mustaqillik e'lon qildi.",
   },
   {
-    id: "hist-g11-t09-q12",
+    id: "his-11-t09-q12",
     question: "1991-yil 8-dekabrda Belovej kelishuvini imzolagan uch respublika rahbarlari qaysilar edi?",
     options: ["Gruziya, Armaniston, Ozarbayjon", "Estoniya, Latviya, Litva", "O'zbekiston, Qozog'iston, Tojikiston", "Rossiya (Yelsin), Ukraina (Kravchuk) va Belarus (Shushkevich)"],
     correctIndex: 3,
@@ -1569,7 +1569,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "Kelishuvda SSSRning tugatilgani va MDH (SNG) tuzilgani e'lon qilindi.",
   },
   {
-    id: "hist-g11-t09-q13",
+    id: "his-11-t09-q13",
     question: "1991-yil 21-dekabrda Olma-Ota deklaratsiyasi natijasida qaysi tashkilot rasman kengaytirildi?",
     options: ["Yevropa Ittifoqi", "Mustaqil Davlatlar Hamdo'stligi (MDH)", "NATO", "SHHT"],
     correctIndex: 1,
@@ -1578,7 +1578,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "O'zbekiston ham shu kuni MDH ta'sischilari qatoriga kirdi.",
   },
   {
-    id: "hist-g11-t09-q14",
+    id: "his-11-t09-q14",
     question: "Mixail Gorbachyov SSSR prezidenti lavozimidan qachon iste'foga chiqdi?",
     options: ["1990-yil 24-mart", "1992-yil 1-yanvar", "1991-yil 25-dekabr", "1991-yil 1-sentabr"],
     correctIndex: 2,
@@ -1587,7 +1587,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ertasi kuni (26-dekabrda) SSSR rasman o'z faoliyatini tugatdi.",
   },
   {
-    id: "hist-g11-t09-q15",
+    id: "his-11-t09-q15",
     question: "1990-yilda SSSRdan mustaqilligini birinchi bo'lib e'lon qilgan Boltiqbo'yi respublikasi?",
     options: ["Litva", "O'zbekiston", "Qozog'iston", "Rossiya"],
     correctIndex: 0,
@@ -1596,7 +1596,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "1991-yil sentabrida Boltiqbo'yi davlatlarining mustaqilligi tan olindi.",
   },
   {
-    id: "hist-g11-t09-q16",
+    id: "his-11-t09-q16",
     question: "1965-yilda SSSRda o'tkazilgan iqtisodiy islohot ('Kosigin islohoti') nimaga qaratilgan edi?",
     options: ["Qishloqlarni yopishga", "Pulni bekor qilishga", "Xususiy mulkni taqiqlashga", "Korxonalarning mustaqilligi va foydaga qiziqishini oshirishga"],
     correctIndex: 3,
@@ -1605,7 +1605,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "Islohot byurokratik qarshilik tufayli to'liq amalga oshmay qoldi.",
   },
   {
-    id: "hist-g11-t09-q17",
+    id: "his-11-t09-q17",
     question: "Sovet tuzumiga qarshi chiqib, inson huquqlari uchun kurashgan fizik olim va Nobel mukofoti sohibi?",
     options: ["Andrey Saxarov", "Lev Landau", "Igor Kurchatov", "Sergey Korolyov"],
     correctIndex: 0,
@@ -1614,7 +1614,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "U G'arb bilan tinchlik va demokratiyani yoqlab chiqqan.",
   },
   {
-    id: "hist-g11-t09-q18",
+    id: "his-11-t09-q18",
     question: "1950–1960-yillarda SSSRda arzon uy-joy qurish dasturi natijasida paydo bo'lgan binolar nima deb atalgan?",
     options: ["'Xrushchyovka'lar", "'Pentxaus'lar", "'Stalinka'lar", "'Brezhnevka'lar"],
     correctIndex: 0,
@@ -1623,7 +1623,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu millionlab oilalarni alohida kvartira bilan ta'minladi.",
   },
   {
-    id: "hist-g11-t09-q19",
+    id: "his-11-t09-q19",
     question: "1985-yilda Gorbachyov tomonidan boshlangan iqtisodiy siyosatda 'Tezlashtirish' (Uskoreniye) nimani anglatardi?",
     options: ["Urush boshlash", "Mashinasozlik va texnologiyalarni yangilash orqali o'sishni tezlashtirish", "Barcha zavodni sotish", "Qishloq xo'jaligini tugatish"],
     correctIndex: 1,
@@ -1632,7 +1632,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu reja neft narxi tushishi va kamomad sabab muvaffaqiyatsizlikka uchradi.",
   },
   {
-    id: "hist-g11-t09-q20",
+    id: "his-11-t09-q20",
     question: "SSSR parchalanishining asosiy chuqur sabablari nimalardan iborat edi?",
     options: ["Sport yutuqlari kamligi", "Faqat ob-havo yomonligi", "Rejali iqtisodiyotning samarasizligi, qurollanish poygasi va milliy mustaqillik intilishlari", "Aholi yo'qligi"],
     correctIndex: 2,
@@ -1643,7 +1643,7 @@ const TEST_09_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_10_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t10-q01",
+    id: "his-11-t10-q01",
     question: "Ikkinchi jahon urushidan keyin O'zbekiston iqtisodiyotining asosiy yo'nalishi nima bo'lib qoldi?",
     options: ["Avtomobilsozlik", "Paxta yakka hokimligi (monokultura)", "Kosmokema qurish", "Kemachilik"],
     correctIndex: 1,
@@ -1652,7 +1652,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "Markaz O'zbekistondan har yili ko'proq paxta yetishtirishni talab qildi.",
   },
   {
-    id: "hist-g11-t10-q02",
+    id: "his-11-t10-q02",
     question: "1956-yildan boshlab O'zbekistonda qaysi yirik cho'l hududini o'zlashtirish boshlandi?",
     options: ["Pomir", "Mirzacho'l (Golodnaya step)", "Ustyurt", "Nurota"],
     correctIndex: 1,
@@ -1661,7 +1661,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "Minglab gektar yangi sug'oriladigan yerlar va yangi sovxozlar ochildi.",
   },
   {
-    id: "hist-g11-t10-q03",
+    id: "his-11-t10-q03",
     question: "1959–1983-yillarda O'zbekiston SSRni boshqargan taniqli davlat arbobi va yozuvchi kim?",
     options: ["Fayzulla Xo'jayev", "Akmal Ikromov", "Usmon Yusupov", "Sharof Rashidov"],
     correctIndex: 3,
@@ -1670,7 +1670,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "Uning davrida Toshkent metrosi, ko'plab zavodlar, teatrlar va yangi shaharlar barpo etildi.",
   },
   {
-    id: "hist-g11-t10-q04",
+    id: "his-11-t10-q04",
     question: "1948-yilda qaysi mashhur o'zbek adibi va dramaturgi shaxsan ta'qib va tazyiqqa uchradi?",
     options: ["Mirzo Ulug'bek", "Oybek, Maqsud Shayxzoda, Said Ahmad va boshqalar (1950-yillar boshi qatag'oni)", "Bobur", "Alisher Navoiy"],
     correctIndex: 1,
@@ -1679,7 +1679,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "1956-yildan keyin ularning aksariyati oqlandi.",
   },
   {
-    id: "hist-g11-t10-q05",
+    id: "his-11-t10-q05",
     question: "1950-yillarda O'zbekistonda tashkil etilgan yirik kimyo va sanoat shahri qaysi?",
     options: ["Buxoro", "Xiva", "Navoiy (1958-yilda asos solingan)", "Samarqand"],
     correctIndex: 2,
@@ -1688,7 +1688,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shuningdek Chirchiq, Olmaliq va Angren sanoat markazlari kengaydi.",
   },
   {
-    id: "hist-g11-t10-q06",
+    id: "his-11-t10-q06",
     question: "1943-yilda tuzilgan O'zbekiston Fanlar akademiyasining birinchi prezidenti kim edi?",
     options: ["Ibrohim Mo'minov", "Yahyoyev G'ulomov", "Habib Abdullayev", "Toshmuhammad Qori-Niyoziy"],
     correctIndex: 3,
@@ -1697,7 +1697,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "Urushdan keyin akademiyada o'nlab ilmiy-tadqiqot institutlari ochildi.",
   },
   {
-    id: "hist-g11-t10-q07",
+    id: "his-11-t10-q07",
     question: "1956-yilda Toshkentda qaysi ilmiy obyekt (Markaziy Osiyoda birinchi) qurila boshlandi?",
     options: ["Kosmmodrom", "Metropoliten", "Yadro fizikasi instituti va tadqiqot reaktori", "Teleminora"],
     correctIndex: 2,
@@ -1706,7 +1706,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ilmiy-tadqiqot ishlari Ubay Arifov rahbarligida rivojlandi.",
   },
   {
-    id: "hist-g11-t10-q08",
+    id: "his-11-t10-q08",
     question: "1940–1950-yillarda O'zbekiston qishloq xo'jaligida qaysi ekin maydonlari paxta hisobiga qisqartirildi?",
     options: ["Kofe", "G'alla, meva-sabzavot va bog'lar", "Shakarqamish", "Choy"],
     correctIndex: 1,
@@ -1715,7 +1715,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "Natijada respublika oziq-ovqat bo'yicha Markazga qaram bo'lib qoldi.",
   },
   {
-    id: "hist-g11-t10-q09",
+    id: "his-11-t10-q09",
     question: "1947-yilda Toshkentda qaysi mashhur opera va balet teatri binosi foydalanishga topshirildi?",
     options: ["Alisher Navoiy nomidagi Davlat akademik katta teatri", "O'zbekiston milliy teatri", "Samarqand teatri", "Muqimiy teatri"],
     correctIndex: 0,
@@ -1724,7 +1724,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "Binoni qurishda yapon asirlari ham ishtirok etgan, me'mori Aleksey Shchusev.",
   },
   {
-    id: "hist-g11-t10-q10",
+    id: "his-11-t10-q10",
     question: "1950-yillarda O'zbekistonda qaysi yirik rangli metallurgiya kombinati ishga tushdi?",
     options: ["Asaka avtozavodi", "Bekobod metallurgiya zavodi", "Olmaliq kon-metallurgiya kombinati (OKMK)", "Chkalov aviatsiya zavodi"],
     correctIndex: 2,
@@ -1733,7 +1733,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "U mis, rux va boshqa rangli metallar qazib olish markaziga aylandi.",
   },
   {
-    id: "hist-g11-t10-q11",
+    id: "his-11-t10-q11",
     question: "1950-yilda Toshkentda O'zbekiston Kompartiyasi MKning birinchi kotibi lavozimida kim ishlagan?",
     options: ["Amin Niyozov (Usmon Yusupovdan keyin)", "Islom Karimov", "Sharof Rashidov", "Akmal Ikromov"],
     correctIndex: 0,
@@ -1742,7 +1742,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "Keyinchalik Nuritdin Muhitdinov, 1959-yildan esa Sharof Rashidov rahbar bo'ldi.",
   },
   {
-    id: "hist-g11-t10-q12",
+    id: "his-11-t10-q12",
     question: "1950–1960-yillarda paxta yig'im-terimini mexanizatsiyalash uchun qaysi mashinalar ishlab chiqarildi?",
     options: ["Samolyotlar", "Avtomobillar", "Kemalar", "Paxta terish kombaynlari (Toshselmash zavodi)"],
     correctIndex: 3,
@@ -1751,7 +1751,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "Biroq paxtaning katta qismi baribir qo'lda terilar edi.",
   },
   {
-    id: "hist-g11-t10-q13",
+    id: "his-11-t10-q13",
     question: "1940-yillar oxiri – 1950-yillar boshida O'zbekistondan o'z vatani (Qirim, Kavkaz)ga ko'chirib yuborilgan xalqlar holati?",
     options: ["Darhol hamma qaytgan", "Hukumatda ishlagan", "Ularga maxsus ko'chirilganlar sifatida qattiq cheklovlar qo'yilgan edi", "Boshqa davlatga ketgan"],
     correctIndex: 2,
@@ -1760,7 +1760,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "1956-yildan so'ng cheklovlar asta-sekin yumshatildi.",
   },
   {
-    id: "hist-g11-t10-q14",
+    id: "his-11-t10-q14",
     question: "O'zbekistonda 1956-yildan keyin qaysi yirik gaz koni kashf etilib, 'Zangori olov' davri boshlandi?",
     options: ["Gazli (Buxoro viloyati)", "Shurtan", "Chust", "Muborak"],
     correctIndex: 0,
@@ -1769,7 +1769,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "Gaz quvurlari Ural va Markaziy Rossiyaga ham tortildi.",
   },
   {
-    id: "hist-g11-t10-q15",
+    id: "his-11-t10-q15",
     question: "1950–1960-yillarda O'zbekiston tarixidagi qaysi buyuk arxeologik kashfiyot Afrosiyob devoriy suratlarini ochdi?",
     options: ["Yahyo G'ulomov va Vasiliy Shishkin boshchiligidagi ekspeditsiyalar", "Howard Carter", "Bikram", "Schliemann"],
     correctIndex: 0,
@@ -1778,7 +1778,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu qadimiy Sug'diyona san'ati naqadar yuksak bo'lganini isbotladi.",
   },
   {
-    id: "hist-g11-t10-q16",
+    id: "his-11-t10-q16",
     question: "1948-yilda qaysi mashhur qo'shiqchi va san'atkor 'O'zbekiston xalq artisti' unvoniga ega bo'lgan edi?",
     options: ["Halima Nosirova (va Tamara Xonim)", "Yulduz Usmonova", "Sherali Jo'rayev", "Batir Zokirov"],
     correctIndex: 0,
@@ -1787,7 +1787,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "Halima Nosirova o'zbek opera san'atining yorqin yulduzi bo'lgan.",
   },
   {
-    id: "hist-g11-t10-q17",
+    id: "his-11-t10-q17",
     question: "1960-yillarda O'zbekistonda qishloq joylardan shaharga ko'chish (urbanizatsiya) qanday darajada edi?",
     options: ["90 foiz shaharda edi", "Teng edi", "Qishloqlar bo'shab qoldi", "Boshqa respublikalarga qaraganda past (aholining aksariyati qishloqda qoldi)"],
     correctIndex: 3,
@@ -1796,7 +1796,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "Sababi qishloq aholisi paxtachilik bilan band qilingan edi.",
   },
   {
-    id: "hist-g11-t10-q18",
+    id: "his-11-t10-q18",
     question: "1956-yilda Toshkentda qaysi xalqaro madaniy anjuman o'tkazila boshlandi?",
     options: ["Olimpiada", "Osiyo va Afrika yozuvchilarining Toshkent konferensiyasi (1958)", "BMT sessiyasi", "Yevrovideniye"],
     correctIndex: 1,
@@ -1805,7 +1805,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "U 'Toshkent ruhi' tushunchasini jahon adabiyotiga olib kirdi.",
   },
   {
-    id: "hist-g11-t10-q19",
+    id: "his-11-t10-q19",
     question: "Urushdan keyin O'zbekistonda necha nafar urush qatnashchisiga 'Sovet Ittifoqi Qahramoni' unvoni berilgan?",
     options: ["1000 nafar", "10 nafar", "50 nafar", "300 nafardan ortiq"],
     correctIndex: 3,
@@ -1814,7 +1814,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shuningdek 120 mingdan ortiq o'zbekistonlik orden va medallar bilan taqdirlangan.",
   },
   {
-    id: "hist-g11-t10-q20",
+    id: "his-11-t10-q20",
     question: "1960-yillar boshida Amudaryo va Sirdaryo suvlarining haddan tashqari paxtaga sarflanishi nimaga olib keldi?",
     options: ["Yomg'ir ko'payishiga", "Suv ko'tarilishiga", "Orol dengizining quriy boshlashiga", "Yangi dengiz paydo bo'lishiga"],
     correctIndex: 2,
@@ -1825,7 +1825,7 @@ const TEST_10_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_11_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t11-q01",
+    id: "his-11-t11-q01",
     question: "Toshkent shahrida dahshatli zilzila qachon sodir bo'lgan?",
     options: ["1966-yil 26-aprel", "1945-yil 9-may", "1991-yil 31-avgust", "1989-yil 21-oktabr"],
     correctIndex: 0,
@@ -1834,7 +1834,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "Zilzila kuchi episentrda 8 ballga yetdi va shaharning markaziy qismini vayron qildi.",
   },
   {
-    id: "hist-g11-t11-q02",
+    id: "his-11-t11-q02",
     question: "1966-yilgi zilziladan keyin Toshkent shahrini qayta qurishda kimlar ishtirok etdi?",
     options: ["Faqat xorijiy firmalar", "Hech kim", "Faqat maktab o'quvchilari", "Barcha ittifoq respublikalarining quruvchilari ('Do'stlik' yordami)"],
     correctIndex: 3,
@@ -1843,7 +1843,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shahar qisqa vaqtda zamonaviy va keng ko'chali megapolisga aylantirildi.",
   },
   {
-    id: "hist-g11-t11-q03",
+    id: "his-11-t11-q03",
     question: "Markaziy Osiyodagi birinchi metropoliten — Toshkent metrosi qachon ochildi?",
     options: ["1966-yil", "1977-yil 6-noyabr", "1991-yil", "1985-yil"],
     correctIndex: 1,
@@ -1852,7 +1852,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "Dastlabki 'Chilonzor' liniyasi 9 ta bekatdan iborat edi.",
   },
   {
-    id: "hist-g11-t11-q04",
+    id: "his-11-t11-q04",
     question: "1985-yilda foydalanishga topshirilgan Toshkent teleminorasining balandligi qancha?",
     options: ["500 metr", "150 metr", "220 metr", "375 metr"],
     correctIndex: 3,
@@ -1861,7 +1861,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "U Markaziy Osiyodagi eng baland inshootlardan biridir.",
   },
   {
-    id: "hist-g11-t11-q05",
+    id: "his-11-t11-q05",
     question: "1980-yillarda Moskva tomonidan O'zbekistonga qarshi uyushtirilgan va minglab kishilar nohaq jazolangan kampaniya?",
     options: ["'Orol dasturi'", "'Qayta qurish'", "'Paxta ishi' ('O'zbeklar ishi')", "'Yangi kurs'"],
     correctIndex: 2,
@@ -1870,7 +1870,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "Gdlyan va Ivanov tergov guruhi qonun buzilishlariga yo'l qo'yib, ko'plab rahbar va dehqonlarni qamoqqa oldi.",
   },
   {
-    id: "hist-g11-t11-q06",
+    id: "his-11-t11-q06",
     question: "1989-yil 23-iyunda O'zbekiston SSR rahbari etib kim saylandi?",
     options: ["Rafiq Nishonov", "Sharof Rashidov", "Islom Karimov", "Usmonxo'jayev"],
     correctIndex: 2,
@@ -1879,7 +1879,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "U og'ir ijtimoiy-iqtisodiy vaziyatda hokimiyatga keldi.",
   },
   {
-    id: "hist-g11-t11-q07",
+    id: "his-11-t11-q07",
     question: "O'zbek tiliga 'Davlat tili' maqomi berilgan qonun qachon qabul qilindi?",
     options: ["1989-yil 21-oktabr", "1992-yil 8-dekabr", "1991-yil 31-avgust", "1990-yil 20-iyun"],
     correctIndex: 0,
@@ -1888,7 +1888,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "Har yili 21-oktabr 'O'zbek tili bayrami kuni' sifatida nishonlanadi.",
   },
   {
-    id: "hist-g11-t11-q08",
+    id: "his-11-t11-q08",
     question: "O'zbekiston SSRda Prezidentlik lavozimi qachon ta'sis etildi?",
     options: ["1990-yil 24-mart", "1989-yil 21-oktabr", "1992-yil 2-mart", "1991-yil 1-sentabr"],
     correctIndex: 0,
@@ -1897,7 +1897,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "O'zbekiston SSR Oliy Soveti Islom Karimovni birinchi Prezident etib sayladi.",
   },
   {
-    id: "hist-g11-t11-q09",
+    id: "his-11-t11-q09",
     question: "O'zbekistonning 'Mustaqillik deklaratsiyasi' qachon qabul qilindi?",
     options: ["1992-yil 8-dekabr", "1989-yil 21-oktabr", "1990-yil 20-iyun", "1991-yil 31-avgust"],
     correctIndex: 2,
@@ -1906,7 +1906,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu hujjat O'zbekiston suvereniteti yo'lidagi birinchi huquqiy qadam edi.",
   },
   {
-    id: "hist-g11-t11-q10",
+    id: "his-11-t11-q10",
     question: "1960–1980-yillarda O'zbekistonda barpo etilgan yirik gidroelektr stansiyasi (GES)?",
     options: ["Chorvoq GES (Toshkent viloyati)", "Rog'un GES", "Bratsk GES", "Nurek GES"],
     correctIndex: 0,
@@ -1915,7 +1915,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "Chorvoq suv ombori ham sanoat, ham dam olish maskaniga aylandi.",
   },
   {
-    id: "hist-g11-t11-q11",
+    id: "his-11-t11-q11",
     question: "1980-yillar oxiriga kelib O'zbekistonda oziq-ovqat va keng iste'mol mollarida qanday muammo kuchaydi?",
     options: ["Ortiqchalik", "Faqat import edi", "Taqchillik va navbatlar (talon tizimi)", "Narxlar nolga tushdi"],
     correctIndex: 2,
@@ -1924,7 +1924,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "Rejali iqtisodiyot inqirozi kundalik hayotga salbiy ta'sir ko'rsatdi.",
   },
   {
-    id: "hist-g11-t11-q12",
+    id: "his-11-t11-q12",
     question: "1970-yillarda Qashqadaryo va Buxoro viloyatlarida qaysi yirik gaz-kimyo majmualari qurildi?",
     options: ["Olmaliq", "Chkalov zavodi", "Asaka avtozavodi", "Muborak va Sho'rtan gaz konlari/zavodlari"],
     correctIndex: 3,
@@ -1933,7 +1933,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "Gaz qazib olish keskin oshdi, ammo mahalliy aholi hammasidan ham foydalana olmasdi.",
   },
   {
-    id: "hist-g11-t11-q13",
+    id: "his-11-t11-q13",
     question: "O'zbekistonning qaysi mashhur shoiri 1980-yillar oxirida ona tili va milliy qadriyatlar uchun faol kurashdi?",
     options: ["Pushkin", "Erkin Vohidov va Abdulla Oripov (shuningdek Muhammad Yusuf)", "Yesenin", "Bayron"],
     correctIndex: 1,
@@ -1942,7 +1942,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ular O'zbekiston xalq shoiri unvoniga sazovor bo'lishgan.",
   },
   {
-    id: "hist-g11-t11-q14",
+    id: "his-11-t11-q14",
     question: "1979-yilda butunittifoq aholi ro'yxatiga ko'ra O'zbekiston aholisi taxminan qancha edi?",
     options: ["5 million", "40 million", "2 million", "15,4 million kishi"],
     correctIndex: 3,
@@ -1951,7 +1951,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "1989-yilga kelib aholi soni 20 millionga yaqinlashdi.",
   },
   {
-    id: "hist-g11-t11-q15",
+    id: "his-11-t11-q15",
     question: "1969-yilda tashkil etilgan va o'zbek estradasiga asos solgan afsonaviy qo'shiqchi?",
     options: ["Shukur Burxonov", "Botir Zokirov", "Nabir Rahim", "G'ani A'zamov"],
     correctIndex: 1,
@@ -1960,7 +1960,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "U 'Arabcha tango', 'Maqom' va zamonaviy estradani uyg'unlashtirgan.",
   },
   {
-    id: "hist-g11-t11-q16",
+    id: "his-11-t11-q16",
     question: "1968-yilda qaysi mashhur o'zbek filmi ekranlarga chiqdi va klassikaga aylandi?",
     options: ["'Titanik'", "'O'tkan kunlar' (rejissyor Yo'ldosh A'zamov)", "'Avatar'", "'Kelinlar qo'zg'oloni'"],
     correctIndex: 1,
@@ -1969,7 +1969,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "'Kelinlar qo'zg'oloni' esa 1984-yilda suratga olingan.",
   },
   {
-    id: "hist-g11-t11-q17",
+    id: "his-11-t11-q17",
     question: "1989-yil may–iyun oylarida qaysi vodiyda millatlararo og'ir to'qnashuv yuz berdi?",
     options: ["Surxondaryo", "Farg'ona vodiysi (Mesxeti turklari bilan)", "Zarafshon vodiysi", "Xorazm vohasi"],
     correctIndex: 1,
@@ -1978,7 +1978,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu voqea sovet tizimidagi chuqur ijtimoiy muammolarni ochib tashladi.",
   },
   {
-    id: "hist-g11-t11-q18",
+    id: "his-11-t11-q18",
     question: "O'zbekistonda 1980-yillarda maktab va kasb-hunar ta'limi bilan bog'liq qaysi salbiy odat keng tarqalgan edi?",
     options: ["O'quvchilar va talabalarni kuzda ommaviy paxta terimiga jalb qilish", "Darslarning hammasi ingliz tilida edi", "O'qish bepul emasdi", "Hamma chet elga borardi"],
     correctIndex: 0,
@@ -1987,7 +1987,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu ta'lim sifatiga va bolalar salomatligiga jiddiy zarar yetkazgan.",
   },
   {
-    id: "hist-g11-t11-q19",
+    id: "his-11-t11-q19",
     question: "1966–1985-yillarda O'zbekistonda paxta yetishtirish hajmi qanday miqdorga yetkazilgan?",
     options: ["50 million tonna", "500 ming tonna", "100 ming tonna", "Yiliga 5–6 million tonna"],
     correctIndex: 3,
@@ -1996,7 +1996,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu yerlarning sho'rlanishi va Orolning qurishiga sabab bo'ldi.",
   },
   {
-    id: "hist-g11-t11-q20",
+    id: "his-11-t11-q20",
     question: "1990-yilda O'zbekiston SSR Oliy Sovetida qabul qilingan yana qaysi muhim qaror respublikani o'zini o'zi boshqarishga yaqinlashtirdi?",
     options: ["Yadro quroli yaratish", "Tilni bekor qilish", "Ittifoq qonunlaridan respublika qonunlarining ustuvorligi haqidagi qoida", "Valyutani yevroga o'tkazish"],
     correctIndex: 2,
@@ -2007,7 +2007,7 @@ const TEST_11_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_12_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t12-q01",
+    id: "his-11-t12-q01",
     question: "O'zbekiston Respublikasining davlat mustaqilligi qachon e'lon qilindi?",
     options: ["1992-yil 8-dekabr", "1991-yil 31-avgust", "1990-yil 20-iyun", "1989-yil 21-oktabr"],
     correctIndex: 1,
@@ -2016,7 +2016,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "Oliy Kengashning navbatdan tashqari 6-sessiyasida Islom Karimov mustaqillikni e'lon qildi.",
   },
   {
-    id: "hist-g11-t12-q02",
+    id: "his-11-t12-q02",
     question: "O'zbekiston Respublikasining Mustaqillik kuni qachon nishonlanadi?",
     options: ["8-dekabr", "21-mart", "1-sentabr", "31-avgust"],
     correctIndex: 2,
@@ -2025,7 +2025,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "1991-yil 1-sentabr rasman Mustaqillik kuni etib belgilandi.",
   },
   {
-    id: "hist-g11-t12-q03",
+    id: "his-11-t12-q03",
     question: "1991-yil 31-avgustda qaysi muhim konstitutsiyaviy qonun qabul qilindi?",
     options: ["Mehnat kodeksi", "Soliq kodeksi", "Jinoyat kodeksi", "'O'zbekiston Respublikasining Davlat mustaqilligi asoslari to'g'risida'gi qonun"],
     correctIndex: 3,
@@ -2034,7 +2034,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "U Konstitutsiya qabul qilingunga qadar Asosiy qonun vazifasini o'tadi.",
   },
   {
-    id: "hist-g11-t12-q04",
+    id: "his-11-t12-q04",
     question: "O'zbekiston mustaqilligini birinchi bo'lib tan olgan davlat qaysi?",
     options: ["Germaniya", "Xitoy", "Turkiya (1991-yil 16-dekabr)", "AQSH"],
     correctIndex: 2,
@@ -2043,7 +2043,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "Tez orada AQSH, Yevropa, Osiyo va boshqa ko'plab davlatlar ham tan oldi.",
   },
   {
-    id: "hist-g11-t12-q05",
+    id: "his-11-t12-q05",
     question: "O'zbekiston Respublikasida birinchi umumxalq Prezident saylovi va mustaqillik referendumi qachon o'tkazildi?",
     options: ["1990-yil 24-mart", "1991-yil 1-sentabr", "1992-yil 8-dekabr", "1991-yil 29-dekabr"],
     correctIndex: 3,
@@ -2052,7 +2052,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "Referendumda aholining 98,2 foizi davlat mustaqilligini qo'llab-quvvatladi.",
   },
   {
-    id: "hist-g11-t12-q06",
+    id: "his-11-t12-q06",
     question: "1991-yil 29-dekabrdagi Prezident saylovida kimlar nomzod bo'lib qatnashdi?",
     options: ["Sharof Rashidov va Islom Karimov", "Islom Karimov va Muhammad Solih", "Faqat Islom Karimov", "Abdulla Oripov va Erkin Vohidov"],
     correctIndex: 1,
@@ -2061,7 +2061,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "Islom Karimov 86 foiz ovoz bilan g'alaba qozondi.",
   },
   {
-    id: "hist-g11-t12-q07",
+    id: "his-11-t12-q07",
     question: "O'zbekiston qaysi xalqaro tashkilotga 1992-yil 2-martda a'zo bo'ldi?",
     options: ["G7", "Birlashgan Millatlar Tashkiloti (BMT)", "Yevropa Ittifoqi", "NATO"],
     correctIndex: 1,
@@ -2070,7 +2070,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shu kuni Nyu-Yorkdagi BMT qarorgohida O'zbekiston bayrog'i hilpiradi.",
   },
   {
-    id: "hist-g11-t12-q08",
+    id: "his-11-t12-q08",
     question: "Mustaqillik e'lon qilingandan keyin O'zbekistonning birinchi tashqi siyosat tamoyili nima edi?",
     options: ["Boshqa davlatlarga hududiy da'vo", "Yopiq eshiklar", "Harbiy bloklarga kirish", "Tinchliksevarlik, teng huquqlilik va ichki ishlarga aralashmaslik"],
     correctIndex: 3,
@@ -2079,7 +2079,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "Harbiy-siyosiy bloklarga qo'shilmaslik qonun bilan mustahkamlandi.",
   },
   {
-    id: "hist-g11-t12-q09",
+    id: "his-11-t12-q09",
     question: "1991-yil 18-noyabrda O'zbekistonning qaysi davlat ramzi tasdiqlandi?",
     options: ["Davlat madhiyasi", "Davlat gerbi", "Konstitutsiya", "Davlat bayrog'i"],
     correctIndex: 3,
@@ -2088,7 +2088,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "1992-yil 2-iyulda gerb, 10-dekabrda madhiya tasdiqlandi.",
   },
   {
-    id: "hist-g11-t12-q10",
+    id: "his-11-t12-q10",
     question: "O'zbekiston Respublikasining davlat bayrog'idagi oq rang nimani anglatadi?",
     options: ["Hayotiy quvvatni", "Dengizni", "Yashil tabiatni", "Tinchlik, poklik va ezgulikni"],
     correctIndex: 3,
@@ -2097,7 +2097,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "Moviy — osmon va obihayot, yashil — tabiat va yangilanish, qizil chiziqlar — hayotiy quvvat.",
   },
   {
-    id: "hist-g11-t12-q11",
+    id: "his-11-t12-q11",
     question: "O'zbekiston bayrog'ida nechta yulduz tasvirlangan?",
     options: ["12 ta", "15 ta", "5 ta", "7 ta"],
     correctIndex: 0,
@@ -2106,7 +2106,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "12 yulduz yil oylari, tarixiy munajjimlik va komillik ramzidir.",
   },
   {
-    id: "hist-g11-t12-q12",
+    id: "his-11-t12-q12",
     question: "O'zbekiston Respublikasining Qurolli Kuchlari qaysi kundan boshlab tashkil topgan hisoblanadi?",
     options: ["1994-yil 1-iyul", "1991-yil 1-sentabr", "1992-yil 14-yanvar", "1992-yil 8-dekabr"],
     correctIndex: 2,
@@ -2115,7 +2115,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "14-yanvar 'Vatan himoyachilari kuni' sifatida nishonlanadi.",
   },
   {
-    id: "hist-g11-t12-q13",
+    id: "his-11-t12-q13",
     question: "Mustaqillikning dastlabki yillarida O'zbekistonda o'tish davri modeli qanday nomlandi?",
     options: ["'O'zbek modeli' (5 tamoyil)", "'Katta sakrash'", "'Yangi kurs'", "'Shok terapiyasi'"],
     correctIndex: 0,
@@ -2124,7 +2124,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "Iqtisodiyotning siyosatdan ustunligi, davlat bosh islohotchi, qonun ustuvorligi, kuchli ijtimoiy himoya, bosqichma-bosqich o'tish.",
   },
   {
-    id: "hist-g11-t12-q14",
+    id: "his-11-t12-q14",
     question: "'O'zbek modeli'ning birinchi tamoyili nima edi?",
     options: ["Siyosatning iqtisodiyotdan ustunligi", "Iqtisodiyotning siyosatdan ustunligi", "Tezda xususiylashtirish", "Harbiy xarajatlar ustunligi"],
     correctIndex: 1,
@@ -2133,7 +2133,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "Iqtisodiy islohotlar mafkuradan xoli bo'lishi belgilandi.",
   },
   {
-    id: "hist-g11-t12-q15",
+    id: "his-11-t12-q15",
     question: "1991–1992-yillarda O'zbekistonda aholini ijtimoiy himoya qilish maqsadida nima qilindi?",
     options: ["Eng zarur oziq-ovqat narxlari tartibga solindi va tomorqa yerlari kengaytirildi", "Pensiya to'xtatildi", "Hamma do'kon yopildi", "Oyliklar bekor qilindi"],
     correctIndex: 0,
@@ -2142,7 +2142,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu dastlabki inqirozning og'ir oqibatlarini yumshatishga yordam berdi.",
   },
   {
-    id: "hist-g11-t12-q16",
+    id: "his-11-t12-q16",
     question: "1992-yil 10-dekabrda tasdiqlangan O'zbekiston Davlat madhiyasi matni va musiqasi mualliflari kim?",
     options: ["Oybek va Sulaymon Yudakov", "Erkin Vohidov va Yunus Rajabiy", "So'zi — Abdulla Oripov, musiqasi — Mutal Burxonov", "Hamid Olimjon va Mukarrama Turg'unboyeva"],
     correctIndex: 2,
@@ -2151,7 +2151,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "Madhiya 'Serquyosh, hur o'lkam...' satrlari bilan boshlanadi.",
   },
   {
-    id: "hist-g11-t12-q17",
+    id: "his-11-t12-q17",
     question: "O'zbekiston Davlat gerbida qaysi afsonaviy qush tasvirlangan?",
     options: ["Humo qushi (baxt, erk va ozodlik ramzi)", "Laylak", "Burgut", "Lochin"],
     correctIndex: 0,
@@ -2160,7 +2160,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "Gerbda shuningdek ikki daryo (Amudaryo va Sirdaryo), bug'doy boshoqlari va paxta chanoqlari bor.",
   },
   {
-    id: "hist-g11-t12-q18",
+    id: "his-11-t12-q18",
     question: "1991-yil 29-sentabrda O'zbekistonning qaysi viloyatida mustaqillikning ilk iqtisodiy tadbirlari doirasida aholiga tomorqa yerlari berila boshlandi?",
     options: ["Butun respublika bo'ylab 1991–1992-yillarda 500 ming gektardan ortiq yer ajratildi", "Faqat Buxoroda", "Faqat Toshkentda", "Hech qayerda"],
     correctIndex: 0,
@@ -2169,7 +2169,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu oziq-ovqat xavfsizligini ta'minlashda muhim rol o'ynadi.",
   },
   {
-    id: "hist-g11-t12-q19",
+    id: "his-11-t12-q19",
     question: "O'zbekiston mustaqillikka erishgan paytda uning hududida qaysi valyuta dastlab muomalada bo'lgan?",
     options: ["Yevro", "Sovet rubli (keyin 1993-yilda so'm-kupon)", "AQSH dollari", "Tanga"],
     correctIndex: 1,
@@ -2178,7 +2178,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
     explanation: "Milliy valyuta — so'm 1994-yil 1-iyulda joriy etildi.",
   },
   {
-    id: "hist-g11-t12-q20",
+    id: "his-11-t12-q20",
     question: "1992-yil yanvar oyida O'zbekiston poytaxti Toshkentda qaysi tashkilot tarkibidan chiqib milliy armiya tuzish qarori qabul qilindi?",
     options: ["BMT tarkibidan", "MDH tarkibidan", "Turkiston harbiy okrugi qismlari O'zbekiston yurisdiksiyasiga o'tkazildi", "NATO tarkibidan"],
     correctIndex: 2,
@@ -2189,7 +2189,7 @@ const TEST_12_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_13_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t13-q01",
+    id: "his-11-t13-q01",
     question: "O'zbekiston Respublikasining birinchi Konstitutsiyasi qachon qabul qilindi?",
     options: ["1992-yil 8-dekabr", "1994-yil 1-iyul", "1990-yil 20-iyun", "1991-yil 1-sentabr"],
     correctIndex: 0,
@@ -2198,7 +2198,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "8-dekabr O'zbekistonda 'Konstitutsiya kuni' sifatida nishonlanadi.",
   },
   {
-    id: "hist-g11-t13-q02",
+    id: "his-11-t13-q02",
     question: "O'zbekiston Konstitutsiyasiga ko'ra davlat hokimiyatining birdan bir manbai kim?",
     options: ["Prezident", "Vazirlar Mahkamasi", "Xalq", "Oliy sud"],
     correctIndex: 2,
@@ -2207,7 +2207,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "O'zbekiston xalqi nomidan faqat u saylagan Oliy Majlis va Prezident ish olib borishi mumkin.",
   },
   {
-    id: "hist-g11-t13-q03",
+    id: "his-11-t13-q03",
     question: "O'zbekistonda davlat hokimiyati qaysi uch tarmoqqa bo'linadi?",
     options: ["Qonun chiqaruvchi, ijro etuvchi va sud hokimiyati", "Prezident, armiya, matbuot", "Mahalliy, xalqaro, shaxsiy", "Harbiy, iqtisodiy, diniy"],
     correctIndex: 0,
@@ -2216,7 +2216,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "Hokimiyatlar bo'linishi demokratik davlatning asosiy tamoyilidir.",
   },
   {
-    id: "hist-g11-t13-q04",
+    id: "his-11-t13-q04",
     question: "O'zbekistonda oliy davlat vakillik va qonun chiqaruvchi organi qanday ataladi?",
     options: ["Davlat Dumasi", "Senat (faqat)", "Vazirlar Mahkamasi", "Oliy Majlis"],
     correctIndex: 3,
@@ -2225,7 +2225,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "2005-yildan boshlab Oliy Majlis ikki palatali (Qonunchilik palatasi va Senat) bo'lib ishlaydi.",
   },
   {
-    id: "hist-g11-t13-q05",
+    id: "his-11-t13-q05",
     question: "O'zbekiston Oliy Majlisining Qonunchilik palatasida nechta deputat faoliyat yuritadi?",
     options: ["250 nafar", "150 nafar deputat", "50 nafar", "100 nafar"],
     correctIndex: 1,
@@ -2234,7 +2234,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "Qonunchilik palatasi quyi palata hisoblanadi.",
   },
   {
-    id: "hist-g11-t13-q06",
+    id: "his-11-t13-q06",
     question: "2023-yilgi yangilangan Konstitutsiyaga ko'ra Oliy Majlis Senati a'zolari soni nechta etib belgilandi?",
     options: ["150 nafar", "30 nafar", "65 nafar (ilgari 100 nafar edi)", "120 nafar"],
     correctIndex: 2,
@@ -2243,7 +2243,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "Har bir hududdan 4 nafardan saylanadi, 9 nafari Prezident tomonidan tayinlanadi.",
   },
   {
-    id: "hist-g11-t13-q07",
+    id: "his-11-t13-q07",
     question: "Yangi tahrirdagi O'zbekiston Konstitutsiyasi qaysi kungi umumxalq referendumida qabul qilindi?",
     options: ["2022-yil 1-may", "2021-yil 24-oktabr", "2016-yil 4-dekabr", "2023-yil 30-aprel"],
     correctIndex: 3,
@@ -2252,7 +2252,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "Referendumda saylovchilarning 90,2 foizi yangilangan Konstitutsiyani yoqlab ovoz berdi.",
   },
   {
-    id: "hist-g11-t13-q08",
+    id: "his-11-t13-q08",
     question: "2023-yilgi Konstitutsiyada O'zbekiston davlati qanday yangi ta'riflar bilan mustahkamlandi?",
     options: ["Suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat", "Faqat agrar davlat", "Monarxiya", "Konfederatsiya"],
     correctIndex: 0,
@@ -2261,7 +2261,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "'Ijtimoiy davlat' va 'dunyoviy davlat' tushunchalari 1-moddaga kiritildi.",
   },
   {
-    id: "hist-g11-t13-q09",
+    id: "his-11-t13-q09",
     question: "2023-yilgi Konstitutsiyaga ko'ra O'zbekiston Prezidentining vakolat muddati necha yil?",
     options: ["4 yil", "10 yil", "3 yil", "7 yil (surunkasiga ikki muddatdan ortiq emas)"],
     correctIndex: 3,
@@ -2270,7 +2270,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "Qonunchilik palatasi va Senat vakolat muddati 5 yil.",
   },
   {
-    id: "hist-g11-t13-q10",
+    id: "his-11-t13-q10",
     question: "O'zbekistonda ijro etuvchi hokimiyatni qaysi organ amalga oshiradi?",
     options: ["Konstitutsiyaviy sud", "Vazirlar Mahkamasi", "Oliy Majlis", "Oliy sud"],
     correctIndex: 1,
@@ -2279,7 +2279,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "Vazirlar Mahkamasiga Bosh vazir rahbarlik qiladi.",
   },
   {
-    id: "hist-g11-t13-q11",
+    id: "his-11-t13-q11",
     question: "O'zbekistonda eng yuqori adolat va qonuniylikni ta'minlovchi tizim qaysi?",
     options: ["Mahalla", "Soliq qo'mitasi", "Sud hokimiyati (mustaqil)", "Matbuot"],
     correctIndex: 2,
@@ -2288,7 +2288,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "Konstitutsiyaviy sud, Oliy sud va quyi sudlardan iborat.",
   },
   {
-    id: "hist-g11-t13-q12",
+    id: "his-11-t13-q12",
     question: "O'zbekiston Respublikasi fuqarolarining saylov huquqi necha yoshdan boshlanadi?",
     options: ["21 yoshdan", "25 yoshdan", "16 yoshdan", "18 yoshdan"],
     correctIndex: 3,
@@ -2297,7 +2297,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "Oliy Majlis deputatligiga 25 yoshdan, Prezidentlikka 35 yoshdan saylanish mumkin.",
   },
   {
-    id: "hist-g11-t13-q13",
+    id: "his-11-t13-q13",
     question: "1992-yilgi Konstitutsiyaning birinchi mualliflaridan biri va komissiya raisi kim edi?",
     options: ["Shavkat Mirziyoyev", "Islom Karimov", "Sharof Rashidov", "Erkin Vohidov"],
     correctIndex: 1,
@@ -2306,7 +2306,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "Konstitutsiya 2 yil davomida umumxalq muhokamasidan o'tkazilgan.",
   },
   {
-    id: "hist-g11-t13-q14",
+    id: "his-11-t13-q14",
     question: "2023-yilgi Konstitutsiyaga ko'ra O'zbekistonda o'lim jazosi haqida nima belgilangan?",
     options: ["Faqat xorijliklar uchun", "Ruxsat etilgan", "Taqiqlangan", "Ixtiyoriy"],
     correctIndex: 2,
@@ -2315,7 +2315,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "O'zbekistonda o'lim jazosi 2008-yilda bekor qilingan edi, 2023-yilda Konstitutsiyaga kiritildi.",
   },
   {
-    id: "hist-g11-t13-q15",
+    id: "his-11-t13-q15",
     question: "O'zbekistonda Konstitutsiyaning qabul qilinishi bilan qaysi qoida 'hamma narsa inson uchun' tamoyilini aks ettirdi?",
     options: ["Davlat hamma narsadan ustun", "Reja asosiy", "Faqat soliqlar muhim", "Inson, uning hayoti, erkinligi, sha'ni va qadr-qimmati oliy qadriyatdir"],
     correctIndex: 3,
@@ -2324,7 +2324,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu qoida Konstitutsiyaning asosiy g'oyasidir.",
   },
   {
-    id: "hist-g11-t13-q16",
+    id: "his-11-t13-q16",
     question: "Qoraqalpog'iston Respublikasi O'zbekiston tarkibidagi qanday maqomga ega?",
     options: ["Suveren respublika", "Shahar", "Avtonom okrug", "Tuman"],
     correctIndex: 0,
@@ -2333,7 +2333,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "O'z Konstitutsiyasi, bayrog'i, gerbi va madhiyasiga ega.",
   },
   {
-    id: "hist-g11-t13-q17",
+    id: "his-11-t13-q17",
     question: "O'zbekistonda mahalliy vakillik organi nima deb ataladi?",
     options: ["Vazirlar Mahkamasi", "Xalq deputatlari Kengashi", "Senat", "Oliy sud"],
     correctIndex: 1,
@@ -2342,7 +2342,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ular viloyat, tuman va shahar darajasida faoliyat yuritadi.",
   },
   {
-    id: "hist-g11-t13-q18",
+    id: "his-11-t13-q18",
     question: "2023-yilgi Konstitutsiyada fuqarolarning qaysi ekologik huquqi mustahkamlandi?",
     options: ["Daryolarni quritish huquqi", "Chiqindi tashlash", "Har kim qulay atrof-muhitga ega bo'lish huquqiga ega", "Daraxt kesish huquqi"],
     correctIndex: 2,
@@ -2351,7 +2351,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shuningdek o'qituvchining maqomi va mehnat huquqlari ham alohida kafolatlandi.",
   },
   {
-    id: "hist-g11-t13-q19",
+    id: "his-11-t13-q19",
     question: "O'zbekistonda Ombudsman (Inson huquqlari bo'yicha vakil) lavozimi qachon joriy etilgan?",
     options: ["1989-yilda", "1995-yilda", "1991-yilda", "2023-yilda"],
     correctIndex: 1,
@@ -2360,7 +2360,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
     explanation: "U fuqarolarning buzilgan huquqlarini tiklashga ko'maklashadi.",
   },
   {
-    id: "hist-g11-t13-q20",
+    id: "his-11-t13-q20",
     question: "O'zbekistonda O'zbekiston Respublikasi fuqarolarining davlat boshqaruvidagi ishtirokining noyob shakli?",
     options: ["Fuqarolarning o'zini o'zi boshqarish organlari — Mahalla", "Harbiy kengash", "Monarxiya", "Sovet"],
     correctIndex: 0,
@@ -2371,7 +2371,7 @@ const TEST_13_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_14_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t14-q01",
+    id: "his-11-t14-q01",
     question: "O'zbekiston Respublikasi 1992-yil 2-martda BMTga nechanchi a'zo sifatida qabul qilindi?",
     options: ["Ta'sischi", "Kuzatuvchi", "BMTning teng huquqli a'zosi (168-davlatlar qatorida)", "Doimiy Xavfsizlik Kengashi a'zosi"],
     correctIndex: 2,
@@ -2380,7 +2380,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "1993-yilda Toshkentda BMT vakolatxonasi ochildi.",
   },
   {
-    id: "hist-g11-t14-q02",
+    id: "his-11-t14-q02",
     question: "Shanxay Hamkorlik Tashkiloti (SHHT) qachon tashkil topgan?",
     options: ["2016-yil", "2001-yil 15-iyun", "1995-yil", "1991-yil"],
     correctIndex: 1,
@@ -2389,7 +2389,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "O'zbekiston SHHTning asoschi davlatlaridan biridir.",
   },
   {
-    id: "hist-g11-t14-q03",
+    id: "his-11-t14-q03",
     question: "SHHTning Mintaqaviy aksilterror tuzilmasi (MATT/RATS) qaysi shaharda joylashgan?",
     options: ["Ostona", "Moskva", "Pekin", "Toshkent"],
     correctIndex: 3,
@@ -2398,7 +2398,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu mintaqaviy xavfsizlikni ta'minlashda Toshkentning rolini ko'rsatadi.",
   },
   {
-    id: "hist-g11-t14-q04",
+    id: "his-11-t14-q04",
     question: "2022-yilda O'zbekistonning qaysi tarixiy shahrida SHHT sammiti bo'lib o'tdi?",
     options: ["Buxoro", "Farg'ona", "Xiva", "Samarqand"],
     correctIndex: 3,
@@ -2407,7 +2407,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "Sammitda 'Samarqand deklaratsiyasi' qabul qilindi.",
   },
   {
-    id: "hist-g11-t14-q05",
+    id: "his-11-t14-q05",
     question: "O'zbekiston 2019-yilda qaysi turkiy tilli davlatlar birlashmasiga to'laqonli a'zo bo'ldi?",
     options: ["OPEC", "NATO", "Yevropa Ittifoqi", "Turkiy Davlatlar Tashkiloti (TDT, ilgarigi Turkiy Kengash)"],
     correctIndex: 3,
@@ -2416,7 +2416,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "2022-yilda Samarqandda TDTning birinchi sammiti ham bo'lib o'tdi.",
   },
   {
-    id: "hist-g11-t14-q06",
+    id: "his-11-t14-q06",
     question: "1993-yilda O'zbekiston BMT minbaridan turib qaysi muhim ekologik muammoni hal qilishga chaqirdi?",
     options: ["Saxro cho'li", "Amazon o'rmonlari", "Shimoliy qutb", "Orol dengizi fojiasi"],
     correctIndex: 3,
@@ -2425,7 +2425,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "Keyinchalik Orolbo'yi mintaqasini 'ekologik innovatsiyalar va texnologiyalar zonasi' deb e'lon qilish rezolyutsiyasi qabul qilindi.",
   },
   {
-    id: "hist-g11-t14-q07",
+    id: "his-11-t14-q07",
     question: "Markaziy Osiyoni yadro qurolidan xoli zona deb e'lon qilish shartnomasi qachon va qayerda imzolandi?",
     options: ["2006-yil Semipalatinskda", "1999-yil Istanbulda", "1991-yil Toshkentda", "2001-yil Shanxayda"],
     correctIndex: 0,
@@ -2434,7 +2434,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ushbu tashabbus ham O'zbekiston tomonidan ilgari surilgan.",
   },
   {
-    id: "hist-g11-t14-q08",
+    id: "his-11-t14-q08",
     question: "O'zbekiston qaysi xalqaro moliyaviy institutlar bilan faol hamkorlik qiladi?",
     options: ["Hech qaysi", "Faqat OPEC", "Jahon banki, Osiyo taraqqiyot banki, XVJ, YETTB", "Faqat NATO"],
     correctIndex: 2,
@@ -2443,7 +2443,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ular infratuzilma, ta'lim va biznes loyihalarini moliyalashtiradi.",
   },
   {
-    id: "hist-g11-t14-q09",
+    id: "his-11-t14-q09",
     question: "2017-yildan boshlab O'zbekiston tashqi siyosatining eng ustuvor yo'nalishi nima etib belgilandi?",
     options: ["Chegaralarni yopish", "Markaziy Osiyo — qo'shni davlatlar bilan yaxshi qo'shnichilik va ochiq muloqot", "Harbiy blok tuzish", "Faqat Uzoq Sharq"],
     correctIndex: 1,
@@ -2452,7 +2452,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "Qozog'iston, Qirg'iziston, Tojikiston va Turkmaniston bilan chegaralar ochildi va savdo oshdi.",
   },
   {
-    id: "hist-g11-t14-q10",
+    id: "his-11-t14-q10",
     question: "2018-yil mart oyida Toshkentda qaysi mamlakat bo'yicha yuqori darajadagi xalqaro tinchlik konferensiyasi o'tkazildi?",
     options: ["Afg'oniston ('Tinchlik jarayoni, xavfsizlik sohasida hamkorlik')", "Koreya", "Ukraina", "Suriya"],
     correctIndex: 0,
@@ -2461,7 +2461,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "O'zbekiston Afg'onistonni tinchlik va mintaqaviy savdoga jalb etish tarafdori.",
   },
   {
-    id: "hist-g11-t14-q11",
+    id: "his-11-t14-q11",
     question: "2017-yil sentabrda BMT Bosh Assambleyasining 72-sessiyasida Shavkat Mirziyoyev qaysi rezolyutsiyani taklif etdi?",
     options: ["'Ma'rifat va diniy bag'rikenglik' to'g'risidagi rezolyutsiya", "Suv eksportini taqiqlash", "Yadro quroli", "NATO kengayishi"],
     correctIndex: 0,
@@ -2470,7 +2470,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "2018-yil dekabrda BMT bu rezolyutsiyani bir ovozdan qabul qildi.",
   },
   {
-    id: "hist-g11-t14-q12",
+    id: "his-11-t14-q12",
     question: "2021-yilda O'zbekiston Yevropa Ittifoqining qaysi imtiyozli savdo tizimiga (GSP+) qabul qilindi?",
     options: ["Yevrozona", "Shengen zonasi", "GSP+ (minglab mahsulotlarni bojsiz eksport qilish)", "NATO"],
     correctIndex: 2,
@@ -2479,7 +2479,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu to'qimachilik, qishloq xo'jaligi va boshqa mahsulotlar eksportini oshirdi.",
   },
   {
-    id: "hist-g11-t14-q13",
+    id: "his-11-t14-q13",
     question: "O'zbekiston 1992-yilda Yevropada Xavfsizlik va Hamkorlik Tashkilotiga (YXHT) qanday asosda qo'shildi?",
     options: ["A'zo bo'lmagan", "Kuzatuvchi bo'lib", "Xelsinki yakunlovchi aktini imzolab", "Harbiy kuch bilan"],
     correctIndex: 2,
@@ -2488,7 +2488,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "YXHT doirasida demokratik institutlar va xavfsizlik bo'yicha hamkorlik qilinadi.",
   },
   {
-    id: "hist-g11-t14-q14",
+    id: "his-11-t14-q14",
     question: "O'zbekiston qaysi tashkilotda 'harbiy-siyosiy bloklarga qo'shilmaslik' tamoyiliga amal qiladi?",
     options: ["Varshava shartnomasida", "Sovuq urush paktida", "Tashqi siyosiy faoliyat konsepsiyasida (2012)", "NATOda"],
     correctIndex: 2,
@@ -2497,7 +2497,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "Mamlakat hududida xorijiy harbiy bazalar joylashtirilmasligi belgilangan.",
   },
   {
-    id: "hist-g11-t14-q15",
+    id: "his-11-t14-q15",
     question: "O'zbekistonning Jahon Savdo Tashkiloti (JST/WTO)ga kirish bo'yicha asosiy maqsadi nima?",
     options: ["Chegaralarni yopish", "Xalqaro savdo tizimiga integratsiya, eksportni oshirish va raqobatni kuchaytirish", "Narxlarni oshirish", "Importni taqiqlash"],
     correctIndex: 1,
@@ -2506,7 +2506,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "2020-yillarda a'zolik bo'yicha muzokaralar jadallashtirildi.",
   },
   {
-    id: "hist-g11-t14-q16",
+    id: "his-11-t14-q16",
     question: "2021-yil iyul oyida Toshkentda qaysi ikki mintaqani bog'lashga qaratilgan xalqaro konferensiya bo'ldi?",
     options: ["Markaziy va Janubiy Osiyo: mintaqaviy o'zaro bog'liqlik", "Shimoliy Amerika va Afrika", "Arktika", "Avstraliya va Yevropa"],
     correctIndex: 0,
@@ -2515,7 +2515,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "Mozori Sharif — Kobul — Peshovar temir yo'li loyihasi muhokama qilindi.",
   },
   {
-    id: "hist-g11-t14-q17",
+    id: "his-11-t14-q17",
     question: "O'zbekiston BMTning Inson huquqlari kengashiga 2020-yilda qaysi davrga saylandi?",
     options: ["1991–1995-yillar", "2021–2023-yillar", "Hech qachon", "2000–2005-yillar"],
     correctIndex: 1,
@@ -2524,7 +2524,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu mamlakatda inson huquqlari sohasidagi islohotlarning e'tirofi bo'ldi.",
   },
   {
-    id: "hist-g11-t14-q18",
+    id: "his-11-t14-q18",
     question: "Mustaqil Davlatlar Hamdo'stligi (MDH) qachon tuzilgan va O'zbekiston unga qachon qo'shilgan?",
     options: ["2001-yilda", "1989-yilda", "1995-yilda", "1991-yil dekabrda"],
     correctIndex: 3,
@@ -2533,7 +2533,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "MDH doirasida iqtisodiy, transport va madaniy aloqalar saqlanib qolgan.",
   },
   {
-    id: "hist-g11-t14-q19",
+    id: "his-11-t14-q19",
     question: "O'zbekistonning 2017-yilda Qozog'iston, Xitoy va Turkmaniston bilan amalga oshirgan muhim loyihalari nimaga tegishli?",
     options: ["Transport koridorlari, gaz quvurlari va logistika", "Koinot stansiyasi", "Yadro quroli", "Okean kemalari"],
     correctIndex: 0,
@@ -2542,7 +2542,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
     explanation: "Xitoy — Qirg'iziston — O'zbekiston temir yo'li loyihasi ham ustuvor yo'nalishdir.",
   },
   {
-    id: "hist-g11-t14-q20",
+    id: "his-11-t14-q20",
     question: "O'zbekistonning Xalqaro hamkorlikda UNESCO bilan hamkorligining yorqin misoli nima?",
     options: ["Yadro zavodi", "Samarqand, Buxoro, Xiva va Shahrisabzning Jahon merosi ro'yxatiga kiritilishi", "Olimpiada o'tkazish", "Neft sotish"],
     correctIndex: 1,
@@ -2553,7 +2553,7 @@ const TEST_14_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_15_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t15-q01",
+    id: "his-11-t15-q01",
     question: "O'zbekistonning milliy valyutasi — so'm qachon muomalaga kiritildi?",
     options: ["1996-yil 1-yanvar", "1991-yil 1-sentabr", "1994-yil 1-iyul", "1992-yil 8-dekabr"],
     correctIndex: 2,
@@ -2562,7 +2562,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ungacha 1993-yil noyabrdan so'm-kupon muomalada edi.",
   },
   {
-    id: "hist-g11-t15-q02",
+    id: "his-11-t15-q02",
     question: "1996-yilda O'zbekistonda birinchi yengil avtomobil zavodi qaysi shaharda ochildi?",
     options: ["Toshkent", "Navoiy", "Asaka (Andijon viloyati)", "Samarqand"],
     correctIndex: 2,
@@ -2571,7 +2571,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "UzDaewoo (keyinchalik UzAuto Motors) mamlakatni avtomobil ishlab chiqaruvchi davlatga aylantirdi.",
   },
   {
-    id: "hist-g11-t15-q03",
+    id: "his-11-t15-q03",
     question: "2011-yilda Markaziy Osiyodagi birinchi tezyurar 'Afrosiyob' poyezdi qaysi yo'nalishda qatnay boshladi?",
     options: ["Termiz — Urganch", "Toshkent — Samarqand", "Buxoro — Andijon", "Toshkent — Xiva"],
     correctIndex: 1,
@@ -2580,7 +2580,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "Keyinchalik Buxoro, Qarshi va Xivagacha kengaytirish ishlari olib borildi.",
   },
   {
-    id: "hist-g11-t15-q04",
+    id: "his-11-t15-q04",
     question: "2016-yilda Farg'ona vodiysini Toshkent bilan bog'lovchi qaysi yirik temir yo'l inshooti ochildi?",
     options: ["Suvaysh kanali", "Toshkent metrosi", "Amudaryo ko'prigi", "Qamchiq dovoni orqali o'tuvchi 19,2 km lik temir yo'l tunneli"],
     correctIndex: 3,
@@ -2589,7 +2589,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu mamlakatning yagona temir yo'l tizimini shakllantirdi.",
   },
   {
-    id: "hist-g11-t15-q05",
+    id: "his-11-t15-q05",
     question: "2017-yil 5-sentabrda O'zbekistonda amalga oshirilgan eng muhim moliyaviy islohot nima edi?",
     options: ["Soliqlarni 50% ga oshirish", "So'mni bekor qilish", "Milliy valyutani erkin konvertatsiya qilish (valyuta liberallashtirilishi)", "Barcha bankni yopish"],
     correctIndex: 2,
@@ -2598,7 +2598,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu xorijiy investitsiyalar va tadbirkorlik rivojiga katta turtki berdi.",
   },
   {
-    id: "hist-g11-t15-q06",
+    id: "his-11-t15-q06",
     question: "O'zbekistonda 2008-yilda tashkil etilgan birinchi erkin iqtisodiy zona qaysi?",
     options: ["Navoiy erkin industrial-iqtisodiy zonasi", "Nukus", "Shahrisabz", "Chust"],
     correctIndex: 0,
@@ -2607,7 +2607,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "Keyinchalik Angren, Jizzax, Urgut va boshqa EIZlar tashkil etildi.",
   },
   {
-    id: "hist-g11-t15-q07",
+    id: "his-11-t15-q07",
     question: "2020-yildan O'zbekiston qishloq xo'jaligida paxta va g'allada qanday eski tizim bekor qilindi?",
     options: ["Majburiy davlat buyurtmasi va majburiy mehnat", "Sug'orish", "Texnika ishlatish", "G'alla ekish"],
     correctIndex: 0,
@@ -2616,7 +2616,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "Natijada klaster va kooperatsiya tizimiga o'tildi.",
   },
   {
-    id: "hist-g11-t15-q08",
+    id: "his-11-t15-q08",
     question: "2019–2025-yillarda O'zbekiston energetikasida qaysi yangi yo'nalish jadal rivojlana boshladi?",
     options: ["Qayta tiklanuvchi 'yashil' energetika (quyosh va shamol elektr stansiyalari)", "Yog'och yoqish", "Daryoni to'xtatish", "Faqat ko'mir stansiyalari"],
     correctIndex: 0,
@@ -2625,7 +2625,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "Navoiy, Samarqand, Buxoro va Qoraqalpog'istonda yirik quyosh-shamol stansiyalari qurildi.",
   },
   {
-    id: "hist-g11-t15-q09",
+    id: "his-11-t15-q09",
     question: "O'zbekistonning qaysi kombinati dunyodagi eng yirik oltin qazib oluvchi korxonalardan biridir?",
     options: ["Asaka zavodi", "Navoiy kon-metallurgiya kombinati (Muruntov koni)", "Olmaliq (faqat mis)", "Chirchiq"],
     correctIndex: 1,
@@ -2634,7 +2634,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "Muruntov oltin koni jahondagi eng yirik ochiq oltin konlaridan sanaladi.",
   },
   {
-    id: "hist-g11-t15-q10",
+    id: "his-11-t15-q10",
     question: "2016–2019-yillarda qabul qilingan soliq islohotlarining asosiy maqsadi nima edi?",
     options: ["Soliq turlarini ko'paytirish", "Eksportni to'xtatish", "Biznesni taqiqlash", "Soliq yukini kamaytirish, tadbirkorlarni qo'llab-quvvatlash va yashirin iqtisodiyotni qisqartirish"],
     correctIndex: 3,
@@ -2643,7 +2643,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "QQS (NDS) stavkasi 20% dan 15% ga, keyin 12% ga tushirildi.",
   },
   {
-    id: "hist-g11-t15-q11",
+    id: "his-11-t15-q11",
     question: "2020-yilda O'zbekistonda iqtisodiy raqamlashtirish uchun qaysi dastur qabul qilindi?",
     options: ["'O'tish davri'", "'Raqamli O'zbekiston — 2030' strategiyasi", "'Sovuq urush'", "'Katta sakrash'"],
     correctIndex: 1,
@@ -2652,7 +2652,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "IT-Park rezidentlari va eksport hajmi keskin oshdi.",
   },
   {
-    id: "hist-g11-t15-q12",
+    id: "his-11-t15-q12",
     question: "Toshkent shahrida barpo etilgan zamonaviy biznes va moliya markazi qaysi?",
     options: ["Registon", "Afrosiyob", "Ark", "Tashkent City"],
     correctIndex: 3,
@@ -2661,7 +2661,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu yirik xorijiy investitsiyalarni jalb qilgan loyihalardan biridir.",
   },
   {
-    id: "hist-g11-t15-q13",
+    id: "his-11-t15-q13",
     question: "O'zbekistonda 1990-yillarda don mustaqilligiga erishish uchun qanday siyosat yuritildi?",
     options: ["G'alla maydonlari kengaytirilib, bug'doy yetishtirish ko'paytirildi", "Non zavodlari yopildi", "Faqat importga tayanildi", "Paxta 2 barobar oshirildi"],
     correctIndex: 0,
@@ -2670,7 +2670,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu oziq-ovqat xavfsizligini mustahkamlashga xizmat qildi.",
   },
   {
-    id: "hist-g11-t15-q14",
+    id: "his-11-t15-q14",
     question: "2017-yilda O'zbekistonda tadbirkorlarni himoya qilish uchun qaysi yangi institut tashkil etildi?",
     options: ["Gosplan", "Kolxoz kengashi", "Soliq inspektori", "Biznes-ombudsman (Tadbirkorlar huquqlarini himoya qilish vakili)"],
     correctIndex: 3,
@@ -2679,7 +2679,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "Korxonalarga asossiz tekshiruvlar keskin qisqartirildi.",
   },
   {
-    id: "hist-g11-t15-q15",
+    id: "his-11-t15-q15",
     question: "2021-yilda Qashqadaryoda ishga tushgan yirik yuqori texnologiyali majmua qaysi?",
     options: ["Bekobod", "Uzbekistan GTL (sintetik suyuq yoqilg'i zavodi)", "Chkalov", "Asaka avtozavodi"],
     correctIndex: 1,
@@ -2688,7 +2688,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "U tabiiy gazdan dizel, aviakerosin va nafta ishlab chiqaradi.",
   },
   {
-    id: "hist-g11-t15-q16",
+    id: "his-11-t15-q16",
     question: "O'zbekistonda turizmni rivojlantirish uchun 2018-yildan boshlab nima qilindi?",
     options: ["Barcha mehmonxonalar yopildi", "Chegaralar yopildi", "Ko'plab mamlakatlar fuqarolariga vizasiz rejim va elektron viza (E-visa) joriy etildi", "Aeroportlar qisqartirildi"],
     correctIndex: 2,
@@ -2697,7 +2697,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "Turistlar soni millionlab oshdi.",
   },
   {
-    id: "hist-g11-t15-q17",
+    id: "his-11-t15-q17",
     question: "2024-yilga kelib O'zbekistonda qishloq xo'jaligidan tashqari qaysi eksport sohasi tez o'smoqda?",
     options: ["Faqat qurol", "IT-xizmatlar, to'qimachilik, zargarlik va elektrotexnika", "Faqat xom paxta", "Faqat ko'mir"],
     correctIndex: 1,
@@ -2706,7 +2706,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "Tayyor mahsulot eksporti ulushi yil sayin ortib bormoqda.",
   },
   {
-    id: "hist-g11-t15-q18",
+    id: "his-11-t15-q18",
     question: "O'zbekistonda 1995-yildan Samarqandda qaysi turdagi transport vositalari ishlab chiqarila boshlandi?",
     options: ["Avtobus va yuk mashinalari (SamAuto, MAN)", "Submarinalar", "Tramvay", "Samolyotlar"],
     correctIndex: 0,
@@ -2715,7 +2715,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "Keyinchalik Jizzaxda ham yengil avtomobil zavodlari ochildi.",
   },
   {
-    id: "hist-g11-t15-q19",
+    id: "his-11-t15-q19",
     question: "O'zbekistonda Xalq banki va tijorat banklari tizimida 2017-yildan qanday qulaylik yaratildi?",
     options: ["Banklar yopildi", "Plastik kartalar bekor qilindi", "Kreditlar taqiqlandi", "Naqd pul yechishdagi cheklovlar olib tashlandi va bankomatlar tarmog'i kengaytirildi"],
     correctIndex: 3,
@@ -2724,7 +2724,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shuningdek onlayn to'lov tizimlari (Payme, Click, Uzum) keng ommalashdi.",
   },
   {
-    id: "hist-g11-t15-q20",
+    id: "his-11-t15-q20",
     question: "O'zbekistonning 2022–2026-yillardagi asosiy makroiqtisodiy maqsadlaridan biri nima?",
     options: ["Inflyatsiyani 100% ga oshirish", "Faqat qishloq xo'jaligiga qaytish", "Aholi jon boshiga YIMni oshirish va kambag'allikni ikki barobar qisqartirish", "Importni 0 ga tushirish"],
     correctIndex: 2,
@@ -2735,7 +2735,7 @@ const TEST_15_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_16_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t16-q01",
+    id: "his-11-t16-q01",
     question: "1997-yilda qabul qilingan ta'lim sohasidagi yirik islohot hujjati qaysi?",
     options: ["Versal shartnomasi", "Soliq kodeksi", "Kollektivlashtirish", "'Kadrlar tayyorlash milliy dasturi' va 'Ta'lim to'g'risida'gi qonun"],
     correctIndex: 3,
@@ -2744,7 +2744,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "U 12 yillik (9+3) majburiy ta'limni joriy etgan edi.",
   },
   {
-    id: "hist-g11-t16-q02",
+    id: "his-11-t16-q02",
     question: "2017-yilda O'zbekistonda maktab ta'limida necha yillik tizim qayta tiklandi?",
     options: ["7 yillik", "11 yillik umumiy o'rta ta'lim", "8 yillik", "14 yillik"],
     correctIndex: 1,
@@ -2753,7 +2753,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shuningdek kasb-hunar maktablari, kollej va texnikumlar tizimi yangilandi.",
   },
   {
-    id: "hist-g11-t16-q03",
+    id: "his-11-t16-q03",
     question: "2019-yildan boshlab iqtidorli bolalar uchun qaysi yangi turdagi maktablar ochildi?",
     options: ["Kechki maktablar", "Prezident maktablari (shuningdek ijod va ixtisoslashtirilgan maktablar)", "Faqat kolxoz maktablari", "Harbiy lagerlar"],
     correctIndex: 1,
@@ -2762,7 +2762,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "Prezident maktablarida xalqaro STEM va Cambridge dasturlari qo'llaniladi.",
   },
   {
-    id: "hist-g11-t16-q04",
+    id: "his-11-t16-q04",
     question: "Yoshlarni xorijiy yetakchi universitetlarda o'qitish uchun 2018-yilda qaysi jamg'arma tashkil etildi?",
     options: ["OPEC", "FIFA", "'El-yurt umidi' jamg'armasi (ilgari 1997-yilda 'Umid' jamg'armasi bo'lgan)", "NATO"],
     correctIndex: 2,
@@ -2771,7 +2771,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "Minglab o'zbek yoshlari AQSH, Yevropa va Osiyo universitetlarida ta'lim olmoqda.",
   },
   {
-    id: "hist-g11-t16-q05",
+    id: "his-11-t16-q05",
     question: "2002-yilda Toshkentda qaysi nufuzli xorijiy universitetning filiali birinchi bo'lib ochildi?",
     options: ["Garvard", "Westminster xalqaro universiteti (WIUT)", "MIT", "Oksford"],
     correctIndex: 1,
@@ -2780,7 +2780,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "Keyinchalik Turin, Singapur, Inha, Amiti va boshqa universitetlar ham ochildi.",
   },
   {
-    id: "hist-g11-t16-q06",
+    id: "his-11-t16-q06",
     question: "O'zbekistonda 1999-yilda '9-may' qanday bayram sifatida belgilandi?",
     options: ["Mustaqillik kuni", "Xotira va Qadrlash kuni", "Konstitutsiya kuni", "Navro'z"],
     correctIndex: 1,
@@ -2789,7 +2789,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "Toshkentda Xotira maydoni va 'Motamsaro ona' haykali barpo etildi.",
   },
   {
-    id: "hist-g11-t16-q07",
+    id: "his-11-t16-q07",
     question: "1997-yildan boshlab Samarqandning Registon maydonida qaysi xalqaro musiqa festivali o'tkaziladi?",
     options: ["Grammy", "Glastonbury", "'Sharq taronalari' xalqaro musiqa festivali", "Eurovision"],
     correctIndex: 2,
@@ -2798,7 +2798,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "Har ikki yilda o'tkaziladigan festivalga o'nlab davlatlardan san'atkorlar keladi.",
   },
   {
-    id: "hist-g11-t16-q08",
+    id: "his-11-t16-q08",
     question: "1996-yilda O'zbekistonda qaysi buyuk sarkarda va davlat arbobining 660 yilligi keng nishonlandi?",
     options: ["Alisher Navoiy", "Amir Temur (Toshkentda Temuriylar tarixi davlat muzeyi ochildi)", "Jaloliddin Manguberdi", "Mirzo Ulug'bek"],
     correctIndex: 1,
@@ -2807,7 +2807,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shuningdek 1994-yilda Mirzo Ulug'bekning 600 yilligi ham nishonlangan.",
   },
   {
-    id: "hist-g11-t16-q09",
+    id: "his-11-t16-q09",
     question: "2020-yilda Toshkentda Ikkinchi jahon urushidagi g'alabaning 75 yilligiga bag'ishlab qaysi majmua ochildi?",
     options: ["Tashkent City", "Olimpiya stadioni", "Teleminora", "'G'alaba bog'i' yodgorlik majmuasi va 'Shon-sharaf' muzeyi"],
     correctIndex: 3,
@@ -2816,7 +2816,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu o'zbek xalqining urushdagi ulkan hissasini abadiylashtirdi.",
   },
   {
-    id: "hist-g11-t16-q10",
+    id: "his-11-t16-q10",
     question: "O'zbekistonda 2021-yilda ochilgan 'Yangi O'zbekiston' bog'ida qaysi monument qad rostlagan?",
     options: ["Mustaqillik monumenti", "Eyfel minorasi", "Piramida", "Ozodlik haykali"],
     correctIndex: 0,
@@ -2825,7 +2825,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "Unda 3000 yillik milliy davlatchilik tarixi aks ettirilgan.",
   },
   {
-    id: "hist-g11-t16-q11",
+    id: "his-11-t16-q11",
     question: "2017-yildan boshlab Toshkentda qaysi yirik ma'rifiy markaz barpo etildi?",
     options: ["Neft birjasi", "Harbiy akademiya", "Avtozavod", "Islom sivilizatsiyasi markazi (shuningdek Imom Buxoriy xalqaro ilmiy-tadqiqot markazi)"],
     correctIndex: 3,
@@ -2834,7 +2834,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "Markaz buyuk allomalar merosini o'rganish va targ'ib etishga qaratilgan.",
   },
   {
-    id: "hist-g11-t16-q12",
+    id: "his-11-t16-q12",
     question: "2023-yildan boshlab O'zbekistonda kitobxonlikni rivojlantirish uchun qaysi mashhur tanlov ommalashdi?",
     options: ["'Yosh kitobxon' tanlovi", "'Temir daftar'", "'Yashil makon'", "'Katta sakrash'"],
     correctIndex: 0,
@@ -2843,7 +2843,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "G'oliblar avtomobil va boshqa sovrinlar bilan taqdirlanadi.",
   },
   {
-    id: "hist-g11-t16-q13",
+    id: "his-11-t16-q13",
     question: "UNESCOning nomoddiy madaniy merosi ro'yxatiga O'zbekistonning qaysi an'analari kiritilgan?",
     options: ["Faqat kino", "Hech biri", "Faqat futbol", "Shashmaqom, Navro'z, palov madaniyati, askiya, katta ashula, baxshichilik, lazgi va atlas-adras"],
     correctIndex: 3,
@@ -2852,7 +2852,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu milliy madaniyatning jahon miqyosidagi e'tirofidir.",
   },
   {
-    id: "hist-g11-t16-q14",
+    id: "his-11-t16-q14",
     question: "2018-yilda qabul qilingan 'Yoshlar — kelajagimiz' va keyinchalik 2021-yilgi qaysi yutuqlar yoshlarni qo'llab-quvvatladi?",
     options: ["Yoshlar ishlari agentligi va 'Yoshlar daftari'", "Majburiy paxta", "Internet bloklanishi", "Ta'lim to'xtatilishi"],
     correctIndex: 0,
@@ -2861,7 +2861,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "Yoshlar tadbirkorligi va IT ta'limiga imtiyozli kreditlar berildi.",
   },
   {
-    id: "hist-g11-t16-q15",
+    id: "his-11-t16-q15",
     question: "O'zbekistonda 1991-yilda kimning 550 yilligi keng nishonlandi?",
     options: ["Alisher Navoiy (O'zbekiston Milliy bog'i va haykali ochildi)", "Bobur", "Beruniy", "Ibn Sino"],
     correctIndex: 0,
@@ -2870,7 +2870,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "Toshkentdagi Milliy kutubxonaga ham Alisher Navoiy nomi berilgan.",
   },
   {
-    id: "hist-g11-t16-q16",
+    id: "his-11-t16-q16",
     question: "2019-yildan boshlab qaysi dastur doirasida maktablarda kompyuter savodxonligi va dasturlash o'rgatilmoqda?",
     options: ["'Quruq qonun'", "'Yangi kurs'", "'Marshall rejasi'", "'Bir million o'zbek dasturchi' (One Million Uzbek Coders)"],
     correctIndex: 3,
@@ -2879,7 +2879,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "IT-Park va xalqaro platformalar bilan hamkorlikda amalga oshirildi.",
   },
   {
-    id: "hist-g11-t16-q17",
+    id: "his-11-t16-q17",
     question: "O'zbekistonda 'O'zbekiston Qahramoni' oliy unvoni nechanchi yilda ta'sis etilgan?",
     options: ["2000-yil", "1991-yil", "1994-yil 5-may", "1989-yil"],
     correctIndex: 2,
@@ -2888,7 +2888,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ilk sohiblaridan biri Abdulla Oripov va Erkin Vohidov kabi siymolardir.",
   },
   {
-    id: "hist-g11-t16-q18",
+    id: "his-11-t16-q18",
     question: "2001-yilda qaysi mashhur yozuvchi ('Mehrobdan chayon' muallifi) emas, balki zamonaviy adiblar — Said Ahmad va Ozod Sharafiddinov qaysi unvonga ega?",
     options: ["Bosh vazir", "Olimpiya chempioni", "O'zbekiston Qahramoni", "General"],
     correctIndex: 2,
@@ -2897,7 +2897,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ular o'zbek adabiyoti va ilm-faniga ulkan hissa qo'shdilar.",
   },
   {
-    id: "hist-g11-t16-q19",
+    id: "his-11-t16-q19",
     question: "1997-yilda Xiva va Buxoro shaharlarining necha yillik yubileylari UNESCO ishtirokida nishonlandi?",
     options: ["500 yilligi", "5000 yilligi", "2500 yilligi", "100 yilligi"],
     correctIndex: 2,
@@ -2906,7 +2906,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
     explanation: "2007-yilda Samarqandning 2750 yilligi, 2002-yilda Shahrisabzning 2700 yilligi nishonlandi.",
   },
   {
-    id: "hist-g11-t16-q20",
+    id: "his-11-t16-q20",
     question: "O'zbekistonda 2021-yilda qaysi yirik umummilliy ekologik loyiha boshlandi?",
     options: ["'Yashil makon' (yiliga 200 million tup daraxt ekish)", "'Temir parda'", "'Sovuq urush'", "'Katta sakrash'"],
     correctIndex: 0,
@@ -2917,7 +2917,7 @@ const TEST_16_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_17_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t17-q01",
+    id: "his-11-t17-q01",
     question: "O'zbekiston mustaqil davlat sifatida birinchi marta qaysi qishki Olimpiada o'yinlarida oltin medal oldi?",
     options: ["2016-yil Rio", "2008-yil Pekin", "2024-yil Parij", "1994-yil Lillexammer (Lina Cheryazova — fristayl)"],
     correctIndex: 3,
@@ -2926,7 +2926,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "Lina Cheryazova mustaqil O'zbekiston tarixidagi birinchi Olimpiya chempioni.",
   },
   {
-    id: "hist-g11-t17-q02",
+    id: "his-11-t17-q02",
     question: "2000-yil Sidney Olimpiadasida boks bo'yicha birinchi oltin medalni qo'lga kiritgan o'zbek bokschisi?",
     options: ["Hasanboy Do'smatov", "Ruslan Nurudinov", "Muhammadqodir Abdullayev", "Bahodir Jalolov"],
     correctIndex: 2,
@@ -2935,7 +2935,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu o'zbek boks maktabining jahon miqyosidagi yuksak e'tirofi bo'ldi.",
   },
   {
-    id: "hist-g11-t17-q03",
+    id: "his-11-t17-q03",
     question: "2016-yil Rio-de-Janeyro Olimpiadasida O'zbekiston jamoasi nechta oltin medal qo'lga kiritdi?",
     options: ["1 ta oltin", "8 ta oltin", "10 ta oltin", "4 ta oltin (jami 13 medal)"],
     correctIndex: 3,
@@ -2944,7 +2944,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "Hasanboy Do'smatov esa Olimpiadaning eng yaxshi bokschisi (Vel Barker kubogi) bo'ldi.",
   },
   {
-    id: "hist-g11-t17-q04",
+    id: "his-11-t17-q04",
     question: "2024-yil Parij yozgi Olimpiya o'yinlarida O'zbekiston qanday tarixiy rekord o'rnatdi?",
     options: ["2 ta oltin", "4 ta oltin", "8 ta oltin, 2 ta kumush, 3 ta bronza (13-o'rin!)", "15 ta oltin"],
     correctIndex: 2,
@@ -2953,7 +2953,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu mustaqil O'zbekiston tarixidagi eng yaxshi Olimpiya natijasi bo'ldi.",
   },
   {
-    id: "hist-g11-t17-q05",
+    id: "his-11-t17-q05",
     question: "Parij-2024 Olimpiadasida ikki karra Olimpiya chempioni bo'lgan o'zbek bokschilari kim?",
     options: ["Ruslan Nurudinov", "Hasanboy Do'smatov va Bahodir Jalolov", "Diyora Keldiyorova", "Ulug'bek Rashitov (taekvondo)"],
     correctIndex: 1,
@@ -2962,7 +2962,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shuningdek taekvondochi Ulug'bek Rashitov ham ikki karra Olimpiya chempioni (Tokio va Parij) bo'ldi.",
   },
   {
-    id: "hist-g11-t17-q06",
+    id: "his-11-t17-q06",
     question: "2024-yil Parij Olimpiadasida dzyudo bo'yicha O'zbekiston ayollar tarixida ilk bor oltin medal olgan sportchi?",
     options: ["Lina Cheryazova", "Diyora Keldiyorova", "Oksana Chusovitina", "Svetlana Radzivil"],
     correctIndex: 1,
@@ -2971,7 +2971,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "U finalda amaldagi chempion Uta Abeni mag'lub etib, butun dunyoni hayratda qoldirdi.",
   },
   {
-    id: "hist-g11-t17-q07",
+    id: "his-11-t17-q07",
     question: "2021-yil Tokio Olimpiadasida og'ir atletika bo'yicha Olimpiya rekordini o'rnatib oltin olgan sportchi?",
     options: ["Ruslan Nurudinov (2016 Rio)", "Akbar Jo'rayev", "Fazliddin G'oibnazarov", "Artur Taymazov"],
     correctIndex: 1,
@@ -2980,7 +2980,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "O'zbekiston og'ir atletikachilari ketma-ket ikki Olimpiadada oltin medal olishdi.",
   },
   {
-    id: "hist-g11-t17-q08",
+    id: "his-11-t17-q08",
     question: "2022-yilda Hindistonning Chennay shahrida bo'lib o'tgan 44-Butunjahon shaxmat olimpiadasida kim g'olib bo'ldi?",
     options: ["Hindiston", "Rossiya", "O'zbekiston erkaklar terma jamoasi (oltin medal!)", "AQSH"],
     correctIndex: 2,
@@ -2989,7 +2989,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "Nodirbek Abdusattorov, Javohir Sindarov, Nodirbek Yoqubboyev, Jahongir Vohidov va Shamsiddin Vohidov.",
   },
   {
-    id: "hist-g11-t17-q09",
+    id: "his-11-t17-q09",
     question: "2004-yilda FIDE bo'yicha jahon chempioni unvonini qo'lga kiritgan o'zbek shaxmatchisi kim?",
     options: ["Garri Kasparov", "Nodirbek Abdusattorov", "Magnus Karlsen", "Rustam Qosimjonov"],
     correctIndex: 3,
@@ -2998,7 +2998,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "2021-yilda esa Nodirbek Abdusattorov rapid bo'yicha eng yosh jahon chempioni bo'ldi.",
   },
   {
-    id: "hist-g11-t17-q10",
+    id: "his-11-t17-q10",
     question: "Gimnastika bo'yicha rekord darajada 8 ta Olimpiya o'yinlarida qatnashgan afsonaviy o'zbek sportchisi?",
     options: ["Diyora Keldiyorova", "Zarina Nizomiddinova", "Oksana Chusovitina", "Lina Cheryazova"],
     correctIndex: 2,
@@ -3007,7 +3007,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "U Barselona-1992 dan Tokio-2020 gacha barcha Olimpiadalarda qatnashgan.",
   },
   {
-    id: "hist-g11-t17-q11",
+    id: "his-11-t17-q11",
     question: "1994-yilda Xirosima Osiyo o'yinlarida O'zbekiston futbol terma jamoasi qanday natija ko'rsatdi?",
     options: ["Guruhdan chiqmadi", "Kumush", "Bronza", "Oltin medal (chempion!)"],
     correctIndex: 3,
@@ -3016,7 +3016,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "O'zbekiston futboli tarixidagi eng yirik xalqaro g'alabalardan biridir.",
   },
   {
-    id: "hist-g11-t17-q12",
+    id: "his-11-t17-q12",
     question: "2023-yilda O'zbekiston U-20 futbol terma jamoasi qaysi turnirda g'olib bo'ldi?",
     options: ["Yevro", "Osiyo kubogi U-20 (Toshkentda)", "Jahon chempionati", "Olimpiada"],
     correctIndex: 1,
@@ -3025,7 +3025,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "Keyin 2024-yilda O'zbekiston olimpiya jamoasi ilk bor Olimpiada yo'llanmasini qo'lga kiritdi.",
   },
   {
-    id: "hist-g11-t17-q13",
+    id: "his-11-t17-q13",
     question: "2024-yilgi Parij Olimpiadasida O'zbekiston boks terma jamoasi erkaklar o'rtasida nechta oltin medal oldi?",
     options: ["5 ta oltin", "3 ta", "2 ta", "1 ta"],
     correctIndex: 0,
@@ -3034,7 +3034,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu jahon boks tarixidagi misli ko'rilmagan natijalardan biri bo'ldi.",
   },
   {
-    id: "hist-g11-t17-q14",
+    id: "his-11-t17-q14",
     question: "2024-yilda O'zbekiston ilk bor qaysi yirik FIFA turniriga mezbonlik qildi?",
     options: ["Futzal bo'yicha Jahon chempionati (Toshkent, Buxoro, Andijon)", "Yevro-2024", "Katta futbol Jahon chempionati", "Osiyo kubogi"],
     correctIndex: 0,
@@ -3043,7 +3043,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "O'zbekiston Markaziy Osiyoda FIFA Jahon chempionatini o'tkazgan birinchi davlat bo'ldi.",
   },
   {
-    id: "hist-g11-t17-q15",
+    id: "his-11-t17-q15",
     question: "2024-yilgi Parij Olimpiadasida erkin kurash bo'yicha oltin medal olgan sportchi?",
     options: ["Beksod Abdurahmonov", "Razambek Jamalov", "Artur Taymazov", "Elmurat Tasmuradov"],
     correctIndex: 1,
@@ -3052,7 +3052,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu O'zbekistonga 8-oltin medalni taqdim etdi.",
   },
   {
-    id: "hist-g11-t17-q16",
+    id: "his-11-t17-q16",
     question: "O'zbekistonlik bolalar va o'smirlar sporti rivoji uchun 2002-yilda qaysi uch bosqichli musobaqalar tizimi tuzilgan?",
     options: ["'Umid nihollari', 'Barkamol avlod' va 'Universiada'", "Faqat futbol ligasi", "Faqat Olimpiada", "Boks ligasi"],
     correctIndex: 0,
@@ -3061,7 +3061,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu maktab, kollej-litsey va oliy ta'lim sportchilarini birlashtiradi.",
   },
   {
-    id: "hist-g11-t17-q17",
+    id: "his-11-t17-q17",
     question: "2024-yilda Toshkentda qurilayotgan yirik sport majmuasi (2025-yilgi Yoshlar Osiyo o'yinlari uchun tayyorlangan)?",
     options: ["Olimpiya shaharchasi", "Bunyodkor", "Paxtakor", "Humo Arena"],
     correctIndex: 0,
@@ -3070,7 +3070,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "2019-yilda Toshkentda zamonaviy 'Humo Arena' muz saroyi ham ochilgan edi.",
   },
   {
-    id: "hist-g11-t17-q18",
+    id: "his-11-t17-q18",
     question: "2024-yilda O'zbekiston 45-Butunjahon shaxmat olimpiadasida (Budapesht) qaysi medalni qo'lga kiritdi?",
     options: ["Bronza medali", "Medalsiz", "Kumush", "Oltin"],
     correctIndex: 0,
@@ -3079,7 +3079,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu jamoaning jahon shaxmatidagi barqaror kuchini ko'rsatdi.",
   },
   {
-    id: "hist-g11-t17-q19",
+    id: "his-11-t17-q19",
     question: "2025-yilda O'zbekiston tarixida futbol bo'yicha qanday tarixiy yutuqqa erishildi?",
     options: ["Yevro chempioni bo'ldi", "FIFA tugadi", "Kriket chempioni", "Milliy terma jamoa ilk bor Jahon chempionati (JCH-2026)ga yo'llanma oldi"],
     correctIndex: 3,
@@ -3088,7 +3088,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu o'zbek futboli tarixidagi eng yorqin sahifalardan biriga aylandi.",
   },
   {
-    id: "hist-g11-t17-q20",
+    id: "his-11-t17-q20",
     question: "O'zbekistonning mustaqillik yillarida qaysi sport turi bo'yicha 'O'zbek maktabi' dunyoda eng mashhur bo'ldi?",
     options: ["Kyorling", "Beysbol", "Boks, kurash, dzyudo va og'ir atletika (hamda shaxmat)", "Regbi"],
     correctIndex: 2,
@@ -3099,7 +3099,7 @@ const TEST_17_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_18_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t18-q01",
+    id: "his-11-t18-q01",
     question: "2016-yil 4-dekabrdagi Prezident saylovida g'alaba qozonib, 'Yangi O'zbekiston' islohotlarini boshlagan rahbar?",
     options: ["Sharof Rashidov", "Abdulla Aripov", "Islom Karimov", "Shavkat Mirziyoyev"],
     correctIndex: 3,
@@ -3108,7 +3108,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "U 'Xalq davlat idoralariga emas, davlat idoralari xalqqa xizmat qilishi kerak' g'oyasini ilgari surdi.",
   },
   {
-    id: "hist-g11-t18-q02",
+    id: "his-11-t18-q02",
     question: "2017–2021-yillarda mamlakatni rivojlantirish bo'yicha qaysi dastur amalga oshirildi?",
     options: ["Yangi kurs", "Harakatlar strategiyasi (5 ta ustuvor yo'nalish)", "Marshall rejasi", "Sovuq urush"],
     correctIndex: 1,
@@ -3117,7 +3117,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "Davlat boshqaruvi, qonun ustuvorligi, iqtisodiyot, ijtimoiy soha va xavfsizlik/tashqi siyosat.",
   },
   {
-    id: "hist-g11-t18-q03",
+    id: "his-11-t18-q03",
     question: "2022–2026-yillarga mo'ljallangan 'Taraqqiyot strategiyasi' nechta ustuvor yo'nalishdan iborat?",
     options: ["20 ta", "3 ta", "2 ta", "7 ta ustuvor yo'nalish (100 ta maqsad)"],
     correctIndex: 3,
@@ -3126,7 +3126,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "'Inson qadri uchun' bosh tamoyili sifatida belgilandi.",
   },
   {
-    id: "hist-g11-t18-q04",
+    id: "his-11-t18-q04",
     question: "2023-yilda qabul qilingan uzoq muddatli rivojlanish dasturi qanday nomlanadi?",
     options: ["'O'zbekiston — 2000'", "'Besh yillik reja'", "'O'zbekiston — 2030' strategiyasi", "'Yangi asr'"],
     correctIndex: 2,
@@ -3135,7 +3135,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "Unda ta'lim, sog'liqni saqlash, yashil iqtisodiyot va daromadli ish o'rinlari asosiy o'rinda.",
   },
   {
-    id: "hist-g11-t18-q05",
+    id: "his-11-t18-q05",
     question: "2017-yildan boshlab fuqarolar murojaatlarini tezkor ko'rib chiqish uchun qaysi tizim tashkil etildi?",
     options: ["Sovet idoralari", "Faqat pochta qutilari", "Maxfiy qo'mita", "Prezident Virtual qabulxonasi va Xalq qabulxonalari"],
     correctIndex: 3,
@@ -3144,7 +3144,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu hokimiyat va xalq o'rtasidagi muloqotni kuchaytirdi.",
   },
   {
-    id: "hist-g11-t18-q06",
+    id: "his-11-t18-q06",
     question: "2020-yilda ijtimoiy yordam va kambag'allikni qisqartirish uchun qaysi tizimlar joriy etildi?",
     options: ["'Temir daftar', 'Ayollar daftari' va 'Yoshlar daftari'", "'Paxta rejasi'", "'Qora ro'yxat'", "'Soliq daftari'"],
     correctIndex: 0,
@@ -3153,7 +3153,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "Manzilli yordam va kasb-hunar o'rgatish orqali oilalarning daromadini oshirish maqsad qilindi.",
   },
   {
-    id: "hist-g11-t18-q07",
+    id: "his-11-t18-q07",
     question: "2017-yildan boshlab O'zbekistonda ommaviy axborot vositalari va matbuotda qanday o'zgarish yuz berdi?",
     options: ["Internet o'chirildi", "Gazetalar yopildi", "Ochiqlik, tanqidiy fikr va blogerlar/jurnalistlar faoliyati kengaydi", "Senzura kuchaytirildi"],
     correctIndex: 2,
@@ -3162,7 +3162,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shuningdek barcha vazirliklar ochiqlik va matbuot kotiblari orqali jamoatchilikka hisobot bera boshladi.",
   },
   {
-    id: "hist-g11-t18-q08",
+    id: "his-11-t18-q08",
     question: "2018-yilda qabul qilingan qaysi davlat dasturi qishloq va mahallalar qiyofasini tubdan yangiladi?",
     options: ["'Quruq qonun'", "'Obod qishloq' va 'Obod mahalla'", "'Katta sakrash'", "'Yangi kurs'"],
     correctIndex: 1,
@@ -3171,7 +3171,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "Yo'llar, ichimlik suvi, elektr tarmoqlari, maktab va bog'chalar ta'mirlandi.",
   },
   {
-    id: "hist-g11-t18-q09",
+    id: "his-11-t18-q09",
     question: "2023-yilda O'zbekistonda ijtimoiy xizmatlarni birlashtiruvchi qaysi yangi agentlik tashkil etildi?",
     options: ["Koinot agentligi", "Neft agentligi", "Ijtimoiy himoya milliy agentligi ('Inson' markazlari)", "NATO agentligi"],
     correctIndex: 2,
@@ -3180,7 +3180,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "U nogironligi bo'lgan shaxslar, keksalar va ehtiyojmand oilalarga xizmat ko'rsatadi.",
   },
   {
-    id: "hist-g11-t18-q10",
+    id: "his-11-t18-q10",
     question: "2020–2021-yillardagi COVID-19 pandemiyasi paytida O'zbekistonda nimalar amalga oshirildi?",
     options: ["'Mehr-saxovat' harakati, karantin shifoxonalari va aholini ommaviy emlash", "Chegaralar hech qachon ochilmadi", "Maktablar abadiy yopildi", "Tibbiyot bekor qilindi"],
     correctIndex: 0,
@@ -3189,7 +3189,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "Inqirozga qarshi kurashish jamg'armasi tashkil etildi.",
   },
   {
-    id: "hist-g11-t18-q11",
+    id: "his-11-t18-q11",
     question: "2018-yilda O'zbekistonda maktabgacha ta'lim qamrovini oshirish uchun nima qilindi?",
     options: ["Faqat Toshkentda qoldi", "Bog'chalar yopildi", "Maktabgacha ta'lim vazirligi tuzildi, xususiy va oilaviy bog'chalar rivojlantirildi", "Bepul ta'lim tugadi"],
     correctIndex: 2,
@@ -3198,7 +3198,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bog'cha qamrovi 27% dan 70% dan yuqoriga ko'tarildi.",
   },
   {
-    id: "hist-g11-t18-q12",
+    id: "his-11-t18-q12",
     question: "2019-yildan boshlab oliy ta'lim qamrovini oshirishda qanday o'zgarishlar bo'ldi?",
     options: ["Qabul to'xtatildi", "Faqat bitta OTM qoldi", "Yangi davlat, xususiy va xorijiy OTMlar ochildi, kvotalar keskin oshirildi", "OTMlar yopildi"],
     correctIndex: 2,
@@ -3207,7 +3207,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "Oliy ta'lim qamrovi 9% dan 40% ga yaqinlashdi.",
   },
   {
-    id: "hist-g11-t18-q13",
+    id: "his-11-t18-q13",
     question: "2021-yilda qishloqlarda yangi zamonaviy uy-joylar va mahalla infratuzilmasi qaysi loyiha bilan rivojlantirildi?",
     options: ["'Yangi O'zbekiston' massivlari", "'Xrushchyovka'lar", "Vagon uylar", "Barraklar"],
     correctIndex: 0,
@@ -3216,7 +3216,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "Maktab, bog'cha, poliklinika va ish o'rinlari bilan birga qurilmoqda.",
   },
   {
-    id: "hist-g11-t18-q14",
+    id: "his-11-t18-q14",
     question: "2019–2021-yillarda 'Mehr' insonparvarlik operatsiyalari doirasida O'zbekiston nima qildi?",
     options: ["Suriya va Iroqdagi mojaro hududlaridan ayollar va bolalarni Vatanga qaytardi", "Chegarani yopdi", "Urushga kirdi", "Harbiy baza qurdi"],
     correctIndex: 0,
@@ -3225,7 +3225,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ular reabilitatsiya qilinib, tinch hayotga va ta'limga qaytarildi.",
   },
   {
-    id: "hist-g11-t18-q15",
+    id: "his-11-t18-q15",
     question: "2017-yilda qabul qilingan 'Korrupsiyaga qarshi kurashish to'g'risida'gi qonundan keyin 2020-yilda nima tashkil etildi?",
     options: ["Korrupsiyaga qarshi kurashish agentligi", "Maxfiy politsiya", "Gosplan", "Xalq sudi"],
     correctIndex: 0,
@@ -3234,7 +3234,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "Davlat xaridlari va byudjet shaffofligi oshirildi.",
   },
   {
-    id: "hist-g11-t18-q16",
+    id: "his-11-t18-q16",
     question: "2022-yilda O'zbekistonda 'Tashabbusli budjet' (Open Budget) loyihasi qanday ishlaydi?",
     options: ["Soliq bekor qilinadi", "Fuqarolar o'z mahallasi muammolari uchun ovoz berib, byudjet mablag'larini yo'naltiradi", "Faqat vazirlar hal qiladi", "Lotereya o'ynaladi"],
     correctIndex: 1,
@@ -3243,7 +3243,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "Minglab ko'chalar, maktablar va suv tarmoqlari aholining o'z tanlovi bilan ta'mirlandi.",
   },
   {
-    id: "hist-g11-t18-q17",
+    id: "his-11-t18-q17",
     question: "2024-yilda O'zbekistonda ma'muriy islohotlar doirasida vazirliklar va idoralar soni nima qilindi?",
     options: ["3 barobar oshirildi", "Hammasi tugatildi", "Harbiyga aylantirildi", "Ixchamlashtirildi va qisqartirildi, ularning vazifalari aniq belgilandi"],
     correctIndex: 3,
@@ -3252,7 +3252,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "Raqamlashtirish orqali byurokratiya va qog'ozbozlik qisqartirilmoqda.",
   },
   {
-    id: "hist-g11-t18-q18",
+    id: "his-11-t18-q18",
     question: "2016–2025-yillarda O'zbekistonda 'propiska' (doimiy ro'yxatga olish) bilan bog'liq qaysi cheklov olib tashlandi?",
     options: ["Propiska majburiy qilindi", "Toshkent shahri va viloyatida uy-joy sotib olish va yashashdagi cheklovlar bekor qilindi", "Shahar yopildi", "Fuqarolik olindi"],
     correctIndex: 1,
@@ -3261,7 +3261,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu fuqarolarning erkin harakatlanish huquqini tikladi.",
   },
   {
-    id: "hist-g11-t18-q19",
+    id: "his-11-t18-q19",
     question: "2023-yilda Shavkat Mirziyoyev nechanchi muddatga (yangilangan Konstitutsiya bo'yicha) Prezident etib saylandi?",
     options: ["1 yilga", "9-iyulda 7 yillik muddatga", "2 yilga", "10 yilga"],
     correctIndex: 1,
@@ -3270,7 +3270,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
     explanation: "Saylovda 87% dan ortiq ovoz bilan g'alaba qozondi.",
   },
   {
-    id: "hist-g11-t18-q20",
+    id: "his-11-t18-q20",
     question: "O'zbekistonda 'Yangi O'zbekiston' g'oyasining asosiy maqsadi nima?",
     options: ["O'tmishga qaytish", "Faqat harbiy qudrat", "Yopiq jamiyat tuzish", "Erkin, farovon, adolatli, huquqiy va dunyoga ochiq demokratik davlat barpo etish"],
     correctIndex: 3,
@@ -3281,7 +3281,7 @@ const TEST_18_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_19_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t19-q01",
+    id: "his-11-t19-q01",
     question: "XXI asrning eng yirik texnologik hodisalaridan biri — Butunjahon o'rgimchak to'ri (WWW)ni kim yaratgan?",
     options: ["Bill Geyts", "Ilon Mask", "Stiv Jobs", "Tim Berners-Li (1989–1991)"],
     correctIndex: 3,
@@ -3290,7 +3290,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu global axborot almashinuvi va raqamli iqtisodiyotga yo'l ochdi.",
   },
   {
-    id: "hist-g11-t19-q02",
+    id: "his-11-t19-q02",
     question: "2007-yilda qaysi kompaniya birinchi iPhone ni taqdim etib, smartfon inqilobini boshladi?",
     options: ["Samsung", "Apple (Stiv Jobs)", "Nokia", "Microsoft"],
     correctIndex: 1,
@@ -3299,7 +3299,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "Smartfonlar aloqa, ta'lim, savdo va ish hayotini tubdan o'zgartirdi.",
   },
   {
-    id: "hist-g11-t19-q03",
+    id: "his-11-t19-q03",
     question: "2015-yilda iqlim o'zgarishiga qarshi qaysi global shartnoma imzolandi?",
     options: ["Versal shartnomasi", "Brest sulhi", "Parij iqlim kelishuvi", "Maastrixt"],
     correctIndex: 2,
@@ -3308,7 +3308,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "Mamlakatlar global isishni 1,5–2°C darajasida cheklashga kelishib oldilar.",
   },
   {
-    id: "hist-g11-t19-q04",
+    id: "his-11-t19-q04",
     question: "2015-yilda BMT tomonidan 2030-yilgacha mo'ljallangan nechta Barqaror Rivojlanish Maqsadlari (BRM) qabul qilindi?",
     options: ["3 ta", "50 ta", "5 ta", "17 ta maqsad"],
     correctIndex: 3,
@@ -3317,7 +3317,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "Kambag'allikni tugatish, sifatli ta'lim, toza suv, iqlim va tinchlik kiradi.",
   },
   {
-    id: "hist-g11-t19-q05",
+    id: "his-11-t19-q05",
     question: "2020-yilda butun dunyoni qamrab olib, iqtisodiyot va ta'limni o'zgartirgan pandemiya qaysi?",
     options: ["Qora o'lim", "Ispan grippi (1918)", "Vabo", "COVID-19 pandemiyasi"],
     correctIndex: 3,
@@ -3326,7 +3326,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "Masofaviy ta'lim, onlayn ish va raqamli xizmatlar jadal rivojlandi.",
   },
   {
-    id: "hist-g11-t19-q06",
+    id: "his-11-t19-q06",
     question: "2001-yil 11-sentabrda AQSHda yuz bergan fojia nimaga olib keldi?",
     options: ["Xalqaro terrorizmga qarshi global kurashning boshlanishiga", "BMT tuzilishiga", "Sovuq urush tugashiga", "Yevro joriy etilishiga"],
     correctIndex: 0,
@@ -3335,7 +3335,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "Nyu-Yorkdagi Jahon savdo markazi va Pentagonga hujum uyushtirildi.",
   },
   {
-    id: "hist-g11-t19-q07",
+    id: "his-11-t19-q07",
     question: "XXI asrda qaysi iqtisodiyot tushunchasi uglerod chiqindilarini kamaytirish va qayta tiklanuvchi energiyaga asoslanadi?",
     options: ["'Merkantilizm'", "'Rejali iqtisodiyot'", "'Yashil iqtisodiyot'", "'Harbiy kommunizm'"],
     correctIndex: 2,
@@ -3344,7 +3344,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "Quyosh, shamol va elektromobillar jadal ommalashmoqda.",
   },
   {
-    id: "hist-g11-t19-q08",
+    id: "his-11-t19-q08",
     question: "2020-yillarda generativ sun'iy intellekt (masalan, katta til modellari) qaysi sohalarni o'zgartirmoqda?",
     options: ["Faqat dehqonchilikni", "Hech qaysi sohani", "Ta'lim, dasturlash, tibbiyot, dizayn va ishlab chiqarish", "Faqat arxeologiyani"],
     correctIndex: 2,
@@ -3353,7 +3353,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "Sun'iy intellekt odamlar unumdorligini oshirish bilan birga axloqiy savollarni ham ko'tarmoqda.",
   },
   {
-    id: "hist-g11-t19-q09",
+    id: "his-11-t19-q09",
     question: "2011-yilda Yaponiyada kuchli zilzila va sunami oqibatida qaysi AESda avariya yuz berdi?",
     options: ["Chernobil AES", "Fukusima-1 AES", "Ignalina", "Chornogor"],
     correctIndex: 1,
@@ -3362,7 +3362,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu atom energetikasi xavfsizligi standartlarini qayta ko'rib chiqishga undadi.",
   },
   {
-    id: "hist-g11-t19-q10",
+    id: "his-11-t19-q10",
     question: "XXI asrning dastlabki o'n yilliklarida global iqtisodiy kuch markazi qayerga siljimoqda?",
     options: ["Osiyo-Tinch okeani mintaqasiga (Xitoy, Hindiston, ASEAN)", "Faqat Sharqiy Yevropaga", "Sahroi Kabirga", "Antarktidaga"],
     correctIndex: 0,
@@ -3371,7 +3371,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "Rivojlanayotgan Osiyo davlatlari jahon YIMidagi ulushini oshirmoqda.",
   },
   {
-    id: "hist-g11-t19-q11",
+    id: "his-11-t19-q11",
     question: "2009-yilda tuzilgan BRICS birlashmasining dastlabki a'zolari qaysi davlatlar edi?",
     options: ["AQSH, Kanada, Fransiya", "Braziliya, Rossiya, Hindiston, Xitoy va Janubiy Afrika (2010)", "Yaponiya, Germaniya, Italiya", "Polsha, Chexiya, Vengriya"],
     correctIndex: 1,
@@ -3380,7 +3380,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "2024-yilda birlashma yangi a'zolar bilan kengaydi.",
   },
   {
-    id: "hist-g11-t19-q12",
+    id: "his-11-t19-q12",
     question: "XXI asrda koinotni o'rganishda qanday yangi tendensiya paydo bo'ldi?",
     options: ["Oy yo'qoldi", "Faqat bitta davlat uchmoqda", "Xususiy kosmik kompaniyalarning (masalan, SpaceX) faol ishtiroki", "Koinotga uchish to'xtatildi"],
     correctIndex: 2,
@@ -3389,7 +3389,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "Qayta ishlatiladigan raketalar parvoz xarajatlarini keskin kamaytirdi.",
   },
   {
-    id: "hist-g11-t19-q13",
+    id: "his-11-t19-q13",
     question: "2021-yilda koinotga uchirilgan va olamning eng qadimgi galaktikalarini o'rganuvchi ulkan teleskop?",
     options: ["Jeyms Uebb kosmik teleskopi (JWST)", "Galiley durbini", "Sputnik-1", "Mir"],
     correctIndex: 0,
@@ -3398,7 +3398,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "U NASA, Yevropa va Kanada kosmik agentliklarining qo'shma loyihasidir.",
   },
   {
-    id: "hist-g11-t19-q14",
+    id: "his-11-t19-q14",
     question: "2020-yillarda kiberxavfsizlik nimaning asosiy qismiga aylandi?",
     options: ["Milliy xavfsizlik va raqamli davlat infratuzilmasini himoya qilishning", "Faqat musiqa san'atining", "Faqat sportning", "Faqat dehqonchilikning"],
     correctIndex: 0,
@@ -3407,7 +3407,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "Banklar, elektr tarmoqlari va davlat tizimlari kiberhujumlardan himoyalanmoqda.",
   },
   {
-    id: "hist-g11-t19-q15",
+    id: "his-11-t19-q15",
     question: "1990-yillardan boshlab butun dunyoni iqtisodiy, madaniy va axborot jihatdan bog'lagan jarayon nima?",
     options: ["Globallashuv", "Mustamlakachilik", "Feodalizm", "Izolyatsionizm"],
     correctIndex: 0,
@@ -3416,7 +3416,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "Globallashuv yangi imkoniyatlar bilan birga raqobat va tengsizlik muammolarini ham olib keldi.",
   },
   {
-    id: "hist-g11-t19-q16",
+    id: "his-11-t19-q16",
     question: "XXI asrda urbanizatsiya (shaharlarda yashovchilar ulushi) jahonda qanday darajaga yetdi?",
     options: ["Faqat 10%", "99%", "5%", "Jahon aholisining yarmidan ko'pi (55% dan ortiq) shaharlarda yashaydi"],
     correctIndex: 3,
@@ -3425,7 +3425,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shaharlarda transport, ekologiya va 'aqlli shahar' (Smart City) yechimlari dolzarb.",
   },
   {
-    id: "hist-g11-t19-q17",
+    id: "his-11-t19-q17",
     question: "2022-yilda Yer yuzi aholisi taxminan qancha kishiga yetdi?",
     options: ["5 milliard", "15 milliard", "8 milliard kishi", "2 milliard"],
     correctIndex: 2,
@@ -3434,7 +3434,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "1950-yilda dunyo aholisi atigi 2,5 milliard edi.",
   },
   {
-    id: "hist-g11-t19-q18",
+    id: "his-11-t19-q18",
     question: "XXI asrda suv tanqisligi va cho'llanish qaysi mintaqalarda ayniqsa dolzarb?",
     options: ["Amazon", "Shimoliy Kanada", "Antarktida", "Markaziy Osiyo (Orolbo'yi), Yaqin Sharq va Afrika"],
     correctIndex: 3,
@@ -3443,7 +3443,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "Tomchilatib sug'orish va suvni tejash hayotiy zaruratga aylandi.",
   },
   {
-    id: "hist-g11-t19-q19",
+    id: "his-11-t19-q19",
     question: "Iqlim o'zgarishi va global muammolar bo'yicha BMTning har yilgi yirik konferensiyasi nima deb ataladi?",
     options: ["OPEC", "COP (Tomonlar konferensiyasi)", "NATO", "FIFA"],
     correctIndex: 1,
@@ -3452,7 +3452,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
     explanation: "Har yili turli mamlakatlarda dunyo yetakchilari ishtirokida o'tkaziladi.",
   },
   {
-    id: "hist-g11-t19-q20",
+    id: "his-11-t19-q20",
     question: "XXI asrda ta'limning eng muhim tamoyili nima bo'lib qoldi?",
     options: ["Faqat qog'oz yodlash", "'Umr bo'yi ta'lim' (Lifelong learning) va raqamli ko'nikmalar", "Faqat bir marta o'qib to'xtash", "Kompyutersiz ishlash"],
     correctIndex: 1,
@@ -3463,7 +3463,7 @@ const TEST_19_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_20_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t20-q01",
+    id: "his-11-t20-q01",
     question: "2022-yilda O'zbekistonning Samarqand shahri qaysi ikki yirik xalqaro tashkilot sammitiga mezbonlik qildi?",
     options: ["NATO va G7", "SHHT va Turkiy Davlatlar Tashkiloti (TDT)", "NAFTA va ASEAN", "Yevropa Ittifoqi va OPEC"],
     correctIndex: 1,
@@ -3472,7 +3472,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Samarqand 'Yangi O'zbekistonning xalqaro muloqot markazi'ga aylandi.",
   },
   {
-    id: "hist-g11-t20-q02",
+    id: "his-11-t20-q02",
     question: "2023-yilda BMTning Jahon turizm tashkiloti (UNWTO) Bosh Assambleyasi qaysi shaharda bo'lib o'tdi?",
     options: ["Nyu-York", "Tokio", "Samarqand", "Rim"],
     correctIndex: 2,
@@ -3481,7 +3481,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu O'zbekistonning global turizm bozoridagi nufuzini oshirdi.",
   },
   {
-    id: "hist-g11-t20-q03",
+    id: "his-11-t20-q03",
     question: "2024–2025-yillarda O'zbekistonning qaysi qadimiy shahri 'Islom dunyosining turizm poytaxti' deb e'lon qilindi?",
     options: ["London", "Xiva (2024)", "Seul", "Parij"],
     correctIndex: 1,
@@ -3490,7 +3490,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ichan-Qal'a ochiq osmon ostidagi muzey sifatida minglab sayyohlarni jalb etmoqda.",
   },
   {
-    id: "hist-g11-t20-q04",
+    id: "his-11-t20-q04",
     question: "2018-yildan boshlab Markaziy Osiyo davlatlari rahbarlarining muntazam uchrashuvlari nima deb ataladi?",
     options: ["Versal", "Maslahat uchrashuvlari", "Sovuq urush", "Berlin kongressi"],
     correctIndex: 1,
@@ -3499,7 +3499,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Birinchi uchrashuv Ostonada, keyingilari Toshkent, Avaza, Cho'lpon-Ota va Dushanbeda o'tdi.",
   },
   {
-    id: "hist-g11-t20-q05",
+    id: "his-11-t20-q05",
     question: "2023-yilda Markaziy Osiyo + AQSH (C5+1) birinchi prezidentlar sammiti qayerda bo'lib o'tdi?",
     options: ["Pekin", "Dehli", "Nyu-York (BMT Bosh Assambleyasi doirasida)", "London"],
     correctIndex: 2,
@@ -3508,7 +3508,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shuningdek C5+Xitoy, C5+YI va C5+Germaniya formatlari ham faol.",
   },
   {
-    id: "hist-g11-t20-q06",
+    id: "his-11-t20-q06",
     question: "O'zbekistonning raqamli davlat xizmatlari portali nima deb ataladi?",
     options: ["Telegraph", "Wikipedia", "Gosplan", "My.gov.uz (Yagona interaktiv davlat xizmatlari portali)"],
     correctIndex: 3,
@@ -3517,7 +3517,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Yuzlab davlat xizmatlarini onlayn, navbatsiz olish imkonini beradi.",
   },
   {
-    id: "hist-g11-t20-q07",
+    id: "his-11-t20-q07",
     question: "2019-yilda Toshkentda ishga tushgan va IT-kompaniyalarni birlashtiruvchi texnopark?",
     options: ["Silicon Valley", "Registon", "Asaka Park", "IT Park Uzbekistan"],
     correctIndex: 3,
@@ -3526,7 +3526,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Solik imtiyozlari tufayli IT xizmatlari eksporti keskin oshdi.",
   },
   {
-    id: "hist-g11-t20-q08",
+    id: "his-11-t20-q08",
     question: "O'zbekistonda 2023-yilda qaysi mashhur xorijiy avtozavodlar mahsulotlari (Jizzax va Toshkent) ishlab chiqarilmoqda?",
     options: ["Chevrolet, Kia, Chery, BYD va boshqalar", "Faqat kema", "Faqat Moskvich", "Faqat Volga"],
     correctIndex: 0,
@@ -3535,7 +3535,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "BYD elektromobillar zavodi Jizzaxda ishga tushirildi.",
   },
   {
-    id: "hist-g11-t20-q09",
+    id: "his-11-t20-q09",
     question: "2025-yilda Samarqandda UNESCO Bosh konferensiyasining 43-sessiyasi qanday tarixiy ahamiyatga ega?",
     options: ["40 yil ichida birinchi marta Parijdan tashqarida (Samarqandda) o'tkazildi", "Birinchi Olimpiada", "NATO yig'ilishi", "BMT yopilishi"],
     correctIndex: 0,
@@ -3544,7 +3544,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu O'zbekistonning madaniy diplomatiyadagi ulkan yutug'i bo'ldi.",
   },
   {
-    id: "hist-g11-t20-q10",
+    id: "his-11-t20-q10",
     question: "O'zbekiston 2022–2026-yillarda eksport va logistikani oshirish uchun qaysi temir yo'l loyihasini ilgari surmoqda?",
     options: ["Xitoy — Qirg'iziston — O'zbekiston temir yo'li (va Transafg'on yo'li)", "Panama", "Sibir-Alaska yo'li", "Suvaysh yo'li"],
     correctIndex: 0,
@@ -3553,7 +3553,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu mamlakatga okean portlariga chiqish imkonini kengaytiradi.",
   },
   {
-    id: "hist-g11-t20-q11",
+    id: "his-11-t20-q11",
     question: "2023–2024-yillarda O'zbekiston aholisi soni qaysi muhim chegaradan oshdi?",
     options: ["37 million kishi", "100 million", "20 million", "10 million"],
     correctIndex: 0,
@@ -3562,7 +3562,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Aholining katta qismini yoshlar tashkil etadi, bu ulkan 'demografik dividend'dir.",
   },
   {
-    id: "hist-g11-t20-q12",
+    id: "his-11-t20-q12",
     question: "O'zbekiston qaysi xalqaro tashkilot orqali 'Yashil energiya'ni Yevropaga eksport qilishni rejalashtirmoqda?",
     options: ["Antarktida", "Ozarbayjon va Qozog'iston bilan qo'shma loyiha (Kaspiy tubi kabeli)", "NAFTA", "OPEC"],
     correctIndex: 1,
@@ -3571,7 +3571,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu Markaziy Osiyoni yashil energiya xabiga aylantiradi.",
   },
   {
-    id: "hist-g11-t20-q13",
+    id: "his-11-t20-q13",
     question: "O'zbekistonda 2024-yilda qaysi mashhur xorijiy oliy ta'lim va IT loyihalari yoshlar uchun yo'lga qo'yildi?",
     options: ["Xalqaro IT sertifikatlari xarajatlarini qoplash va 'Raqamli avlod' loyihalari", "Kitob taqiqlanishi", "Internet cheklovi", "Maktab yopilishi"],
     correctIndex: 0,
@@ -3580,7 +3580,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Davlat xalqaro imtihon (IELTS, TOEFL, IT) xarajatlarini ham qaytarib bermoqda.",
   },
   {
-    id: "hist-g11-t20-q14",
+    id: "his-11-t20-q14",
     question: "2024-yilgi Parij Olimpiadasida erishilgan 13-o'rin O'zbekistonni qaysi mintaqada birinchi o'ringa olib chiqdi?",
     options: ["100-o'rin", "So'nggi o'rin", "Markaziy Osiyo va Turkiy davlatlar orasida 1-o'rin", "Faqat Toshkentda"],
     correctIndex: 2,
@@ -3589,7 +3589,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Mamlakatimiz dunyoning 200 dan ortiq davlatlari orasida kuchli 15 talikka kirdi.",
   },
   {
-    id: "hist-g11-t20-q15",
+    id: "his-11-t20-q15",
     question: "O'zbekistonning 'Ochiq ma'lumotlar' reytingidagi yutuqlari nimani ko'rsatadi?",
     options: ["Qog'ozbozlik oshishini", "Hech narsa yo'qligini", "Davlat organlari faoliyati shaffofligi va raqamlashtirish darajasining o'sishini", "Ma'lumotlar yopilganini"],
     correctIndex: 2,
@@ -3598,7 +3598,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Statistika va budjet ma'lumotlari ochiq portallarda e'lon qilinadi.",
   },
   {
-    id: "hist-g11-t20-q16",
+    id: "his-11-t20-q16",
     question: "O'zbekistonda 2021-yilda tashkil etilgan 'Yangi O'zbekiston' universiteti qaysi mashhur universitet bilan hamkorlikda ochilgan?",
     options: ["Faqat mahalliy kollej", "Yo'q", "Parij san'at maktabi", "Myunxen texnika universiteti (TUM) va MIT mutaxassislari"],
     correctIndex: 3,
@@ -3607,7 +3607,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "U xalqaro standartlardagi muhandislik va menejment kadrlarini tayyorlaydi.",
   },
   {
-    id: "hist-g11-t20-q17",
+    id: "his-11-t20-q17",
     question: "2020-yillarda O'zbekiston to'qimachilik sanoatidagi eng muhim o'zgarish nima?",
     options: ["Paxta ekish taqiqlandi", "Zavodlar yopildi", "Faqat qo'lda tikish", "Xom paxta eksporti to'xtatilib, tayyor ip, mato va kiyim-kechak eksportiga o'tildi"],
     correctIndex: 3,
@@ -3616,7 +3616,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu qo'shilgan qiymat va ish o'rinlarini bir necha barobar oshirdi.",
   },
   {
-    id: "hist-g11-t20-q18",
+    id: "his-11-t20-q18",
     question: "O'zbekiston 2024–2025-yillarda ekologik holatni yaxshilash uchun qaysi energiya va transport turini qo'llab-quvvatladi?",
     options: ["Eski dizel mashinalar", "Yog'och o'tin", "Elektromobillar va quyosh panellari (subsidiya va soliq imtiyozlari)", "Ko'mir pechlari"],
     correctIndex: 2,
@@ -3625,7 +3625,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu havo ifloslanishini kamaytirishga qaratilgan.",
   },
   {
-    id: "hist-g11-t20-q19",
+    id: "his-11-t20-q19",
     question: "O'zbekistonning xalqaro maydondagi 'Toshkent ruhi' va 'Samarqand ruhi' tushunchalari nimani anglatadi?",
     options: ["Savdo urushini", "Tinchlik, o'zaro hurmat, bag'rikenglik va konstruktiv muloqotni", "Yopiq siyosatni", "Harbiy tahdidni"],
     correctIndex: 1,
@@ -3634,7 +3634,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ular O'zbekiston diplomatiyasining brendiga aylangan.",
   },
   {
-    id: "hist-g11-t20-q20",
+    id: "his-11-t20-q20",
     question: "Zamonaviy dunyoda muvaffaqiyatli rivojlanayotgan O'zbekistonning eng katta boyligi nima hisoblanadi?",
     options: ["Faqat yer maydoni", "Faqat qor", "Faqat qurol", "Bilimli, tashabbuskor yoshlar (inson kapitali) va boy tarixiy-madaniy meros"],
     correctIndex: 3,
@@ -3645,7 +3645,7 @@ const TEST_20_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_21_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t21-q01",
+    id: "his-11-t21-q01",
     question: "Hindistonning mustaqilligiga zo'ravonliksiz kurash orqali erishgan 'Xalq otasi'?",
     options: ["Maxatma Gandi", "Javoharlal Neru", "Indira Gandi", "Muhammad Ali Jinna"],
     correctIndex: 0,
@@ -3654,7 +3654,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "U 'satyagraxa' (tinch qarshilik) harakatining asoschisi edi.",
   },
   {
-    id: "hist-g11-t21-q02",
+    id: "his-11-t21-q02",
     question: "27 yil qamoqdan chiqib, Janubiy Afrikada aparteidga chek qo'ygan va yarashuv siyosatini yuritgan lider?",
     options: ["Martin Lyuter King", "Uinston Cherchill", "Fidel Kastro", "Nelson Mandela"],
     correctIndex: 3,
@@ -3663,7 +3663,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "1994-yilda mamlakatning birinchi qora tanli prezidenti bo'ldi.",
   },
   {
-    id: "hist-g11-t21-q03",
+    id: "his-11-t21-q03",
     question: "1946-yilgi Fulton nutqida 'Temir parda' iborasini ishlatgan britaniyalik siyosatchi?",
     options: ["Devid Lloyd Jorj", "Uinston Cherchill", "Margaret Tetcher", "Toni Bler"],
     correctIndex: 1,
@@ -3672,7 +3672,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "U Ikkinchi jahon urushida ham Buyuk Britaniyani boshqargan.",
   },
   {
-    id: "hist-g11-t21-q04",
+    id: "his-11-t21-q04",
     question: "1963-yilda 'Mening orzum bor' nutqini so'zlagan AQSH fuqarolik huquqlari yetakchisi?",
     options: ["Ronald Reygan", "Martin Lyuter King", "Jon Kennedi", "Franklin Ruzvelt"],
     correctIndex: 1,
@@ -3681,7 +3681,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "1964-yilda tinchlik bo'yicha Nobel mukofotiga sazovor bo'ldi.",
   },
   {
-    id: "hist-g11-t21-q05",
+    id: "his-11-t21-q05",
     question: "Singapurni rivojlangan davlatga aylantirgan va 31 yil bosh vazir bo'lgan islohotchi?",
     options: ["Sukarno", "Mao Szedun", "Li Kuan Yu", "Den Syaopin"],
     correctIndex: 2,
@@ -3690,7 +3690,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "U qonun ustuvorligi, halol hukumat va sifatli ta'limga tayangan.",
   },
   {
-    id: "hist-g11-t21-q06",
+    id: "his-11-t21-q06",
     question: "1978-yilda Xitoyda bozor islohotlarini boshlab, mamlakatni global gigantga aylantirgan rahbar?",
     options: ["Den Syaopin", "Chan Kayshi", "Si Szinpin", "Mao Szedun"],
     correctIndex: 0,
@@ -3699,7 +3699,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "Maxsus iqtisodiy zonalar g'oyasining muallifi.",
   },
   {
-    id: "hist-g11-t21-q07",
+    id: "his-11-t21-q07",
     question: "1985–1991-yillarda SSSRda 'Qayta qurish' va 'Oshkoralik' siyosatini olib borgan oxirgi sovet rahbari?",
     options: ["Leonid Brejnev", "Boris Yelsin", "Mixail Gorbachyov", "Nikita Xrushchyov"],
     correctIndex: 2,
@@ -3708,7 +3708,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "1990-yilda tinchlik uchun Nobel mukofotini olgan.",
   },
   {
-    id: "hist-g11-t21-q08",
+    id: "his-11-t21-q08",
     question: "1979–1990-yillarda Buyuk Britaniyani boshqargan 'Temir xonim'?",
     options: ["Margaret Tetcher", "Angela Merkel", "Yelizaveta II", "Indira Gandi"],
     correctIndex: 0,
@@ -3717,7 +3717,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "U iqtisodiyotda xususiylashtirish va qat'iy islohotlar o'tkazdi.",
   },
   {
-    id: "hist-g11-t21-q09",
+    id: "his-11-t21-q09",
     question: "1961-yilda koinotga uchgan birinchi inson va 1969-yilda Oyga qadam qo'ygan birinchi inson?",
     options: ["Andrey Saxarov va Eynshteyn", "Nikola Tesla va Edison", "Yuriy Gagarin va Nil Armstrong", "Tim Berners-Li va Bill Geyts"],
     correctIndex: 2,
@@ -3726,7 +3726,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu ikki voqea kosmik asrning eng buyuk g'alabalaridir.",
   },
   {
-    id: "hist-g11-t21-q10",
+    id: "his-11-t21-q10",
     question: "1962-yilgi Karib inqirozida tinchlik yo'lini tanlagan AQSH prezidenti?",
     options: ["Jorj Bush", "Jon Kennedi", "Richard Nikson", "Garri Trumen"],
     correctIndex: 1,
@@ -3735,7 +3735,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "1963-yilda Dallasda suiqasd natijasida halok bo'ldi.",
   },
   {
-    id: "hist-g11-t21-q11",
+    id: "his-11-t21-q11",
     question: "1990-yilda Germaniyaning qayta birlashishiga rahbarlik qilgan GFR kansleri?",
     options: ["Villi Brandt", "Konrad Adenauer", "Angela Merkel", "Gelmut Kol"],
     correctIndex: 3,
@@ -3744,7 +3744,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "U 'Birlashish kansleri' sifatida tarixda qoldi.",
   },
   {
-    id: "hist-g11-t21-q12",
+    id: "his-11-t21-q12",
     question: "1958-yilda Fransiya Beshinchi Respublikasiga asos solgan general va prezident?",
     options: ["Fransua Mitteran", "Sharl de Goll", "Napoleon", "Jak Shirak"],
     correctIndex: 1,
@@ -3753,7 +3753,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "U Yevropada mustaqil Fransiya siyosatini olib bordi.",
   },
   {
-    id: "hist-g11-t21-q13",
+    id: "his-11-t21-q13",
     question: "1989-yilda Polshada demokratik o'zgarishlarga boshchilik qilgan 'Solidarnost' rahbari?",
     options: ["Lex Valensa", "Imre Nadj", "Vatslav Gavel", "Aleksandr Dubchek"],
     correctIndex: 0,
@@ -3762,7 +3762,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "U 1983-yilda Nobel tinchlik mukofotini olgan.",
   },
   {
-    id: "hist-g11-t21-q14",
+    id: "his-11-t21-q14",
     question: "1989-yilda Chexoslovakiyada 'Baxmal inqilobi'dan keyin prezident bo'lgan dramaturg va mutafakkir?",
     options: ["Vatslav Gavel", "Aleksandr Dubchek", "Yosip Tito", "Lex Valensa"],
     correctIndex: 0,
@@ -3771,7 +3771,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "Tinch demokratik o'tish ramziga aylandi.",
   },
   {
-    id: "hist-g11-t21-q15",
+    id: "his-11-t21-q15",
     question: "1966–1984-yillarda Hindistonni boshqargan va 'Yashil inqilob'ni qo'llab-quvvatlagan birinchi ayol bosh vazir?",
     options: ["Margaret Tetcher", "Golda Meir", "Indira Gandi", "Benazir Bxutto"],
     correctIndex: 2,
@@ -3780,7 +3780,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "Javoharlal Neruning qizi.",
   },
   {
-    id: "hist-g11-t21-q16",
+    id: "his-11-t21-q16",
     question: "1988-yilda musulmon dunyosida birinchi ayol bosh vazir (Pokiston) bo'lgan siyosatchi?",
     options: ["Sheyx Hasina", "Aung San Suu Kyi", "Indira Gandi", "Benazir Bxutto"],
     correctIndex: 3,
@@ -3789,7 +3789,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "U ikki marta Pokiston bosh vaziri lavozimida ishlagan.",
   },
   {
-    id: "hist-g11-t21-q17",
+    id: "his-11-t21-q17",
     question: "1991-yilda Rossiya Federatsiyasining birinchi prezidenti bo'lgan siyosatchi?",
     options: ["Leonid Brejnev", "Boris Yelsin", "Mixail Gorbachyov", "Vladimir Putin"],
     correctIndex: 1,
@@ -3798,7 +3798,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "U 1991-yilgi GKCHP to'ntarishiga qarshi chiqqan.",
   },
   {
-    id: "hist-g11-t21-q18",
+    id: "his-11-t21-q18",
     question: "1989-yilda WWW (Butunjahon o'rgimchak to'ri)ni ixtiro qilgan britaniyalik olim?",
     options: ["Bill Geyts", "Mark Sukerberg", "Ilon Mask", "Tim Berners-Li"],
     correctIndex: 3,
@@ -3807,7 +3807,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "U internetni bepul va hamma uchun ochiq qildi.",
   },
   {
-    id: "hist-g11-t21-q19",
+    id: "his-11-t21-q19",
     question: "1979-yilda Kalkuttadagi kambag'al va bemorlarga yordami uchun Nobel tinchlik mukofotini olgan inson?",
     options: ["Martin Lyuter King", "Nelson Mandela", "Maxatma Gandi", "Ona Tereza"],
     correctIndex: 3,
@@ -3816,7 +3816,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
     explanation: "Insonparvarlik va xayriya timsoli.",
   },
   {
-    id: "hist-g11-t21-q20",
+    id: "his-11-t21-q20",
     question: "1956-yilda KPSS XX syezdida Stalin shaxsiga sig'inishni fosh etgan sovet rahbari?",
     options: ["Leonid Brejnev", "Mixail Gorbachyov", "Nikita Xrushchyov", "Iosif Stalin"],
     correctIndex: 2,
@@ -3827,7 +3827,7 @@ const TEST_21_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_22_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t22-q01",
+    id: "his-11-t22-q01",
     question: "1966-yil 26-aprel qanday voqea bilan tarixda qolgan?",
     options: ["O'zbek tili qonuni", "Mustaqillik kuni", "Toshkent zilzilasi", "Toshkent metrosi ochilishi"],
     correctIndex: 2,
@@ -3836,7 +3836,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shahar keyin butun ittifoq yordamida qayta qurildi.",
   },
   {
-    id: "hist-g11-t22-q02",
+    id: "his-11-t22-q02",
     question: "1977-yil 6-noyabrda O'zbekistonda qaysi transport inshooti ishga tushirildi?",
     options: ["Toshkent metropoliteni", "Toshkent teleminorasi", "Afrosiyob poyezdi", "Qamchiq tunneli"],
     correctIndex: 0,
@@ -3845,7 +3845,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "Markaziy Osiyodagi birinchi metro.",
   },
   {
-    id: "hist-g11-t22-q03",
+    id: "his-11-t22-q03",
     question: "1989-yil 21-oktabr qaysi muhim hujjat qabul qilingan sana?",
     options: ["So'm joriy etilishi", "Konstitutsiya", "Mustaqillik deklaratsiyasi", "'Davlat tili haqida'gi qonun (o'zbek tiliga davlat tili maqomi)"],
     correctIndex: 3,
@@ -3854,7 +3854,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "O'zbekiston tarixida milliy uyg'onishning muhim bosqichi.",
   },
   {
-    id: "hist-g11-t22-q04",
+    id: "his-11-t22-q04",
     question: "1990-yil 24-martda O'zbekiston SSRda qanday lavozim ta'sis etildi?",
     options: ["Xonlik", "Ombudsman", "Prezidentlik lavozimi", "Bosh vazirlik"],
     correctIndex: 2,
@@ -3863,7 +3863,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "Birinchi Prezident — Islom Karimov.",
   },
   {
-    id: "hist-g11-t22-q05",
+    id: "his-11-t22-q05",
     question: "1990-yil 20-iyunda qaysi muhim hujjat qabul qilindi?",
     options: ["BMT nizomi", "Mustaqillik deklaratsiyasi", "Gerb qonuni", "SHHT nizomi"],
     correctIndex: 1,
@@ -3872,7 +3872,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "Respublikaning suverenitet huquqi e'lon qilindi.",
   },
   {
-    id: "hist-g11-t22-q06",
+    id: "his-11-t22-q06",
     question: "1991-yil 31-avgust qanday tarixiy sana?",
     options: ["Konstitutsiya qabul qilindi", "O'zbekiston Respublikasining davlat mustaqilligi e'lon qilindi", "BMTga kirildi", "So'm kiritildi"],
     correctIndex: 1,
@@ -3881,7 +3881,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "1-sentabr Mustaqillik kuni deb belgilandi.",
   },
   {
-    id: "hist-g11-t22-q07",
+    id: "his-11-t22-q07",
     question: "1991-yil 18-noyabrda qaysi davlat ramzi tasdiqlandi?",
     options: ["Davlat gerbi", "O'zbekiston Respublikasi Davlat bayrog'i", "Milliy valyuta", "Davlat madhiyasi"],
     correctIndex: 1,
@@ -3890,7 +3890,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "Uning mualliflari rasmiy komissiya va rassomlar jamoasidir.",
   },
   {
-    id: "hist-g11-t22-q08",
+    id: "his-11-t22-q08",
     question: "1992-yil 14-yanvar qaysi tashkilotning tuzilgan kuni sifatida nishonlanadi?",
     options: ["Oliy Majlis", "Toshkent metrosi", "O'zbekiston Qurolli Kuchlari (Vatan himoyachilari kuni)", "Milliy bank"],
     correctIndex: 2,
@@ -3899,7 +3899,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "Turkiston harbiy okrugi qismlari respublika yurisdiksiyasiga o'tkazildi.",
   },
   {
-    id: "hist-g11-t22-q09",
+    id: "his-11-t22-q09",
     question: "1992-yil 2-martda O'zbekiston qaysi xalqaro tashkilotga a'zo bo'ldi?",
     options: ["NATOga", "G7ga", "Yevropa Ittifoqiga", "BMTga"],
     correctIndex: 3,
@@ -3908,7 +3908,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "Har yili 2-mart O'zbekistonning BMTga a'zo bo'lgan kuni sifatida eslanadi.",
   },
   {
-    id: "hist-g11-t22-q10",
+    id: "his-11-t22-q10",
     question: "1992-yil 2-iyulda qaysi davlat ramzi tasdiqlandi?",
     options: ["Davlat bayrog'i", "Davlat madhiyasi", "Davlat gerbi", "Konstitutsiya"],
     correctIndex: 2,
@@ -3917,7 +3917,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "Gerbda Humo qushi, quyosh, tog'lar va ikki daryo tasvirlangan.",
   },
   {
-    id: "hist-g11-t22-q11",
+    id: "his-11-t22-q11",
     question: "1992-yil 8-dekabrda nima qabul qilindi?",
     options: ["O'zbekiston Respublikasi Konstitutsiyasi", "Mustaqillik deklaratsiyasi", "SHHT nizomi", "Davlat bayrog'i"],
     correctIndex: 0,
@@ -3926,7 +3926,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ikki kundan so'ng, 10-dekabrda Davlat madhiyasi tasdiqlandi.",
   },
   {
-    id: "hist-g11-t22-q12",
+    id: "his-11-t22-q12",
     question: "1994-yil 1-iyulda O'zbekistonda qanday tarixiy iqtisodiy voqea yuz berdi?",
     options: ["BMTga kirildi", "Asaka zavodi ochildi", "Toshkent zilzilasi", "Milliy valyuta — so'm muomalaga kiritildi"],
     correctIndex: 3,
@@ -3935,7 +3935,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "1 so'm 1000 so'm-kuponga almashtirildi.",
   },
   {
-    id: "hist-g11-t22-q13",
+    id: "his-11-t22-q13",
     question: "1996-yilda qaysi shaharda O'zbekistonning birinchi yengil avtomobil zavodi ochildi?",
     options: ["Urganch", "Buxoro", "Samarqand", "Asaka"],
     correctIndex: 3,
@@ -3944,7 +3944,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "UzDaewoo (keyinroq UzAuto Motors).",
   },
   {
-    id: "hist-g11-t22-q14",
+    id: "his-11-t22-q14",
     question: "1997-yilda O'zbekiston qaysi ta'lim dasturini qabul qildi?",
     options: ["Kadrlar tayyorlash milliy dasturi", "Harakatlar strategiyasi", "Yashil makon", "O'zbekiston — 2030"],
     correctIndex: 0,
@@ -3953,7 +3953,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "1997-yilda shuningdek Samarqandda 'Sharq taronalari' festivali ham boshlandi.",
   },
   {
-    id: "hist-g11-t22-q15",
+    id: "his-11-t22-q15",
     question: "2001-yil 15-iyunda O'zbekiston qaysi mintaqaviy tashkilot ta'sischilaridan biri bo'ldi?",
     options: ["Shanxay Hamkorlik Tashkiloti (SHHT)", "NATO", "ASEAN", "MDH"],
     correctIndex: 0,
@@ -3962,7 +3962,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "Toshkentda SHHT Mintaqaviy aksilterror tuzilmasi joylashgan.",
   },
   {
-    id: "hist-g11-t22-q16",
+    id: "his-11-t22-q16",
     question: "2005-yil yanvar oyida O'zbekiston parlamenti (Oliy Majlis) qanday tuzilishga o'tdi?",
     options: ["Bir palatali", "Tarqatildi", "Uch palatali", "Ikki palatali (Qonunchilik palatasi va Senat)"],
     correctIndex: 3,
@@ -3971,7 +3971,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "Avval 2002-yilda bu bo'yicha umumxalq referendumi o'tkazilgan edi.",
   },
   {
-    id: "hist-g11-t22-q17",
+    id: "his-11-t22-q17",
     question: "2011-yilda qaysi ikki shahar o'rtasida 'Afrosiyob' tezyurar poyezdi qatnay boshladi?",
     options: ["Nukus — Termiz", "Buxoro — Andijon", "Toshkent — Samarqand", "Toshkent — Moskva"],
     correctIndex: 2,
@@ -3980,7 +3980,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "Zamonaviy temir yo'l transportining boshlanishi.",
   },
   {
-    id: "hist-g11-t22-q18",
+    id: "his-11-t22-q18",
     question: "2017-yil 5-sentabrda moliya sohasida qanday yirik o'zgarish yuz berdi?",
     options: ["Banklar yopildi", "Valyuta bozorini liberallashtirish (so'mning erkin konvertatsiyasi)", "Yevro kiritildi", "So'm bekor qilindi"],
     correctIndex: 1,
@@ -3989,7 +3989,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "Xorijiy investitsiyalar oqimi sezilarli oshdi.",
   },
   {
-    id: "hist-g11-t22-q19",
+    id: "his-11-t22-q19",
     question: "2019-yil oktabrda O'zbekiston qaysi xalqaro birlashmaga to'laqonli a'zo bo'ldi?",
     options: ["G7", "Turkiy Davlatlar Tashkiloti (Turkiy Kengash)", "Yevropa Ittifoqi", "NATO"],
     correctIndex: 1,
@@ -3998,7 +3998,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
     explanation: "2022-yilda Samarqandda uning birinchi sammiti bo'ldi.",
   },
   {
-    id: "hist-g11-t22-q20",
+    id: "his-11-t22-q20",
     question: "2023-yil 30-aprel O'zbekiston tarixida qanday kun bo'lib qoldi?",
     options: ["Yangi tahrirdagi Konstitutsiya umumxalq referendumida qabul qilindi", "Birinchi Prezident saylovi", "Parij Olimpiadasi", "SHHT tuzilishi"],
     correctIndex: 0,
@@ -4009,7 +4009,7 @@ const TEST_22_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_23_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t23-q01",
+    id: "his-11-t23-q01",
     question: "1945-yil 24-oktabrda qaysi xalqaro tashkilot rasman ish boshladi?",
     options: ["SHHT", "Yevropa Ittifoqi", "Birlashgan Millatlar Tashkiloti (BMT)", "NATO"],
     correctIndex: 2,
@@ -4018,7 +4018,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "Xalqaro tinchlik va hamkorlikning bosh organi.",
   },
   {
-    id: "hist-g11-t23-q02",
+    id: "his-11-t23-q02",
     question: "1947-yil 15-avgustda qaysi yirik Osiyo davlati mustaqillikka erishdi?",
     options: ["Yaponiya", "Xitoy", "Hindiston", "Indoneziya"],
     correctIndex: 2,
@@ -4027,7 +4027,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "Shu kunlarda Pokiston ham mustaqil bo'ldi.",
   },
   {
-    id: "hist-g11-t23-q03",
+    id: "his-11-t23-q03",
     question: "1948-yil 10-dekabrda BMT qaysi hujjatni qabul qildi?",
     options: ["Maastrixt shartnomasi", "Inson huquqlari umumjahon deklaratsiyasi", "Versal shartnomasi", "Rim shartnomasi"],
     correctIndex: 1,
@@ -4036,7 +4036,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "Barcha insonlar teng va erkin tug'iladi deb e'lon qilindi.",
   },
   {
-    id: "hist-g11-t23-q04",
+    id: "his-11-t23-q04",
     question: "1949-yil 4-aprelda qaysi harbiy-siyosiy blok tuzildi?",
     options: ["NATO", "SHHT", "BMT", "Varshava shartnomasi"],
     correctIndex: 0,
@@ -4045,7 +4045,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "1949-yil 1-oktabrda esa Xitoy Xalq Respublikasi e'lon qilindi.",
   },
   {
-    id: "hist-g11-t23-q05",
+    id: "his-11-t23-q05",
     question: "1955-yil 14-mayda SSSR va Sharqiy Yevropa davlatlari qaysi tashkilotni tuzdi?",
     options: ["Yevropa Ittifoqi", "Varshava shartnomasi tashkiloti", "NATO", "OPEC"],
     correctIndex: 1,
@@ -4054,7 +4054,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "1991-yilda tarqatildi.",
   },
   {
-    id: "hist-g11-t23-q06",
+    id: "his-11-t23-q06",
     question: "1957-yil 25-martda imzolangan va 'Umumiy bozor'ga asos solgan shartnoma qaysi?",
     options: ["Parij kelishuvi", "Xelsinki akti", "Rim shartnomasi", "Lissabon shartnomasi"],
     correctIndex: 2,
@@ -4063,7 +4063,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "1957-yil 4-oktabrda esa SSSR birinchi sun'iy yo'ldoshni uchirdi.",
   },
   {
-    id: "hist-g11-t23-q07",
+    id: "his-11-t23-q07",
     question: "1960-yil jahon tarixida nima uchun 'Afrika yili' deb ataladi?",
     options: ["17 ta Afrika davlati mustaqillik oldi", "Afrika topildi", "Yevropa Afrika bilan birlashdi", "BMT Afrikaga ko'chdi"],
     correctIndex: 0,
@@ -4072,7 +4072,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "Mustamlakachilik tizimi qulay boshladi.",
   },
   {
-    id: "hist-g11-t23-q08",
+    id: "his-11-t23-q08",
     question: "1961-yil 12-aprelda qaysi tarixiy voqea sodir bo'ldi?",
     options: ["Oyga qo'nish", "Berlin devori quladi", "Yuriy Gagarin koinotga uchdi", "Karib inqirozi"],
     correctIndex: 2,
@@ -4081,7 +4081,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "1961-yil avgustida esa Berlin devori qurildi.",
   },
   {
-    id: "hist-g11-t23-q09",
+    id: "his-11-t23-q09",
     question: "1962-yil oktabr oyida qaysi inqiroz yadro urushi xavfini keltirib chiqardi?",
     options: ["Karib (Kuba) raketa inqirozi", "Suvaysh inqirozi", "Koreya urushi", "Vyetnam urushi"],
     correctIndex: 0,
@@ -4090,7 +4090,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "Kennedi va Xrushchyov muzokaralar orqali urushning oldini oldilar.",
   },
   {
-    id: "hist-g11-t23-q10",
+    id: "his-11-t23-q10",
     question: "1969-yil 20-iyulda qaysi kosmik yutuq amalga oshirildi?",
     options: ["JWST uchirildi", "Sputnik-1 uchirildi", "Gagarin uchdi", "Nil Armstrong Oyga birinchi qadam qo'ydi"],
     correctIndex: 3,
@@ -4099,7 +4099,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "'Apollo-11' missiyasi.",
   },
   {
-    id: "hist-g11-t23-q11",
+    id: "his-11-t23-q11",
     question: "1975-yil 1-avgustda Yevropa xavfsizligi bo'yicha qaysi yakunlovchi akt imzolandi?",
     options: ["Versal shartnomasi", "Xelsinki yakunlovchi akti", "Brest sulhi", "Dayton kelishuvi"],
     correctIndex: 1,
@@ -4108,7 +4108,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "Chegaralar daxlsizligi va hamkorlik tamoyillari tasdiqlandi.",
   },
   {
-    id: "hist-g11-t23-q12",
+    id: "his-11-t23-q12",
     question: "1978-yilda qaysi davlatda Den Syaopin 'islohotlar va ochiqlik' siyosatini boshladi?",
     options: ["AQSHda", "Yaponiyada", "Xitoyda", "Hindistonda"],
     correctIndex: 2,
@@ -4117,7 +4117,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "Xitoy iqtisodiy mo'jizasi boshlandi.",
   },
   {
-    id: "hist-g11-t23-q13",
+    id: "his-11-t23-q13",
     question: "1986-yil 26-aprelda qaysi yirik texnogen halokat yuz berdi?",
     options: ["Titanic", "Chernobil AES halokati", "Toshkent zilzilasi", "Fukusima"],
     correctIndex: 1,
@@ -4126,7 +4126,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "Sovet rahbariyati uchun ham katta siyosiy-iqtisodiy zarba bo'ldi.",
   },
   {
-    id: "hist-g11-t23-q14",
+    id: "his-11-t23-q14",
     question: "1989-yil 9-noyabrda Yevropada qaysi ramziy to'siq quladi?",
     options: ["Buyuk Xitoy devori", "Suvaysh kanali", "Eyfel minorasi", "Berlin devori"],
     correctIndex: 3,
@@ -4135,7 +4135,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "1990-yil 3-oktabrda Germaniya birlashdi.",
   },
   {
-    id: "hist-g11-t23-q15",
+    id: "his-11-t23-q15",
     question: "1991-yil 25-dekabrda Mixail Gorbachyov iste'fosidan so'ng nima tugadi?",
     options: ["Yevropa Ittifoqi", "NATO", "BMT", "SSSR (Sovet Ittifoqi)"],
     correctIndex: 3,
@@ -4144,7 +4144,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "Sovuq urush davri rasman yakuniga yetdi.",
   },
   {
-    id: "hist-g11-t23-q16",
+    id: "his-11-t23-q16",
     question: "1992-yil 7-fevralda imzolangan va Yevropa Ittifoqini tuzgan shartnoma qaysi?",
     options: ["Maastrixt shartnomasi", "Versal", "Lokarno", "Rim shartnomasi"],
     correctIndex: 0,
@@ -4153,7 +4153,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "2002-yil 1-yanvarda yevro naqd muomalaga kiritildi.",
   },
   {
-    id: "hist-g11-t23-q17",
+    id: "his-11-t23-q17",
     question: "1997-yil 1-iyulda Buyuk Britaniya qaysi hududni Xitoyga qaytardi?",
     options: ["Tayvan", "Singapur", "Hindiston", "Gonkong"],
     correctIndex: 3,
@@ -4162,7 +4162,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "1999-yilda Makao ham Portugaliyadan qaytdi.",
   },
   {
-    id: "hist-g11-t23-q18",
+    id: "his-11-t23-q18",
     question: "2001-yil 11-sentabrda AQSHda qanday fojia sodir bo'ldi?",
     options: ["Oyga parvoz", "Jahon savdo markazi va Pentagonga terrorchilik hujumi", "Moliyaviy inqiroz", "Karib inqirozi"],
     correctIndex: 1,
@@ -4171,7 +4171,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "Dunyo xavfsizlik siyosati tubdan o'zgardi.",
   },
   {
-    id: "hist-g11-t23-q19",
+    id: "his-11-t23-q19",
     question: "2015-yil 12-dekabrda qaysi global ekologik shartnoma imzolandi?",
     options: ["BMT nizomi", "Kyoto (1997)", "Shengen", "Parij iqlim kelishuvi"],
     correctIndex: 3,
@@ -4180,7 +4180,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
     explanation: "Global isishni cheklash maqsad qilingan.",
   },
   {
-    id: "hist-g11-t23-q20",
+    id: "his-11-t23-q20",
     question: "2020-yil mart oyida JSST nimani global pandemiya deb e'lon qildi?",
     options: ["COVID-19", "Chernobil", "Ispan grippi", "Vabo"],
     correctIndex: 0,
@@ -4191,7 +4191,7 @@ const TEST_23_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_24_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t24-q01",
+    id: "his-11-t24-q01",
     question: "Rejali iqtisodiyotdan bozor iqtisodiyotiga o'tishning asosiy belgisi nima?",
     options: ["Banklarni yopish", "Xususiy mulk, raqobat va erkin narx shakllanishining joriy etilishi", "Hamma narxni davlat belgilashi", "Tadbirkorlikni taqiqlash"],
     correctIndex: 1,
@@ -4200,7 +4200,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "1990-yillarda barcha sobiq sovet respublikalari shu jarayondan o'tdi.",
   },
   {
-    id: "hist-g11-t24-q02",
+    id: "his-11-t24-q02",
     question: "1948-yilgi Inson huquqlari umumjahon deklaratsiyasining 1-moddasi nimani e'lon qiladi?",
     options: ["Hamma odamlar erkin, qadr-qimmat va huquqlarda teng bo'lib tug'iladi", "Hamma davlat bir xil", "Faqat erkaklar teng", "Faqat boylar teng"],
     correctIndex: 0,
@@ -4209,7 +4209,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu zamonaviy xalqaro huquqning asosi.",
   },
   {
-    id: "hist-g11-t24-q03",
+    id: "his-11-t24-q03",
     question: "Bozor iqtisodiyotida narxlarni asosan nima belgilaydi?",
     options: ["Talab va taklif", "Ob-havo", "Faqat gazeta", "Faqat harbiylar"],
     correctIndex: 0,
@@ -4218,7 +4218,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "Raqobat sifatni oshirish va narxni muvozanatlashtirishga xizmat qiladi.",
   },
   {
-    id: "hist-g11-t24-q04",
+    id: "his-11-t24-q04",
     question: "O'zbekiston 1995-yilda Inson huquqlari bo'yicha qaysi muhim xalqaro organ (Ombudsman)ni tashkil etdi?",
     options: ["OPEC", "NATO", "Oliy Majlisning Inson huquqlari bo'yicha vakili", "Gosplan"],
     correctIndex: 2,
@@ -4227,7 +4227,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "Fuqarolar huquq va erkinliklarini himoya qilishga xizmat qiladi.",
   },
   {
-    id: "hist-g11-t24-q05",
+    id: "his-11-t24-q05",
     question: "Globallashuv jarayonining ijobiy tomoni nima?",
     options: ["Yopiq chegaralar", "Kasalliklarning ko'payishi", "Urushlar ko'payishi", "Texnologiya, savdo, bilim va madaniyat almashinuvining tezlashishi"],
     correctIndex: 3,
@@ -4236,7 +4236,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ammo u tengsizlik va madaniy bir xillashuv xavfini ham tug'diradi.",
   },
   {
-    id: "hist-g11-t24-q06",
+    id: "his-11-t24-q06",
     question: "Jahon Savdo Tashkiloti (JST/WTO) qaysi yilda tuzilgan?",
     options: ["1975-yil", "1945-yil", "2010-yil", "1995-yil 1-yanvar"],
     correctIndex: 3,
@@ -4245,7 +4245,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "U xalqaro savdo qoidalarini muvofiqlashtiradi va bojxona to'siqlarini kamaytiradi.",
   },
   {
-    id: "hist-g11-t24-q07",
+    id: "his-11-t24-q07",
     question: "Aholining daromadi va yashash darajasini o'lchashda ishlatiladigan eng keng tarqalgan ko'rsatkich?",
     options: ["Hudud maydoni", "Telefonlar soni", "Aholi jon boshiga YIM (yalpi ichki mahsulot)", "Daryolar soni"],
     correctIndex: 2,
@@ -4254,7 +4254,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu iqtisodiy o'sishni taqqoslash uchun qo'llaniladi.",
   },
   {
-    id: "hist-g11-t24-q08",
+    id: "his-11-t24-q08",
     question: "Yevropa Ittifoqida davlatlararo bojsiz savdo nimani ta'minladi?",
     options: ["Yagona tilni", "Savdoni to'xtatishni", "Tovarlar, xizmatlar, kapital va ishchi kuchining erkin harakatini", "Faqat chegara qurishni"],
     correctIndex: 2,
@@ -4263,7 +4263,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu Yevropa yagona bozorining 4 erkinligi deyiladi.",
   },
   {
-    id: "hist-g11-t24-q09",
+    id: "his-11-t24-q09",
     question: "BMTning Barqaror Rivojlanish Maqsadlarida 'barqarorlik' nimani anglatadi?",
     options: ["Tabiatni to'liq tugatish", "Bugungi ehtiyojlarni kelajak avlod imkoniyatlariga zarar yetkazmasdan qondirish", "Faqat bugunni o'ylash", "Hech narsa ishlab chiqarmaslik"],
     correctIndex: 1,
@@ -4272,7 +4272,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "Iqtisodiy o'sish, ijtimoiy adolat va ekologiya uyg'unligi.",
   },
   {
-    id: "hist-g11-t24-q10",
+    id: "his-11-t24-q10",
     question: "Zamonaviy demokratik jamiyatda 'to'rtinchi hokimiyat' deb nimaga aytiladi?",
     options: ["Armiya", "Bank", "Soliq", "Mustaqil ommaviy axborot vositalari (matbuot, jurnalistika)"],
     correctIndex: 3,
@@ -4281,7 +4281,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "OAV jamoatchilik nazorati va shaffoflikni ta'minlaydi.",
   },
   {
-    id: "hist-g11-t24-q11",
+    id: "his-11-t24-q11",
     question: "Raqamli iqtisodiyotda elektron hukumat tizimining asosiy foydasi nima?",
     options: ["Qog'ozni ko'paytirish", "Navbatlarni ko'paytirish", "Vaqt va mablag'ni tejash, korrupsiyani kamaytirish va shaffoflik", "Xizmatni yopish"],
     correctIndex: 2,
@@ -4290,7 +4290,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "O'zbekistonda bunga My.gov.uz yaqqol misol.",
   },
   {
-    id: "hist-g11-t24-q12",
+    id: "his-11-t24-q12",
     question: "1990-yillardan boshlab xalqaro munosabatlarda 'ko'p qutbli dunyo' deganda nima tushuniladi?",
     options: ["Faqat bitta imperiya", "Dunyoda bir yoki ikki emas, bir nechta qudratli markazlarning mavjudligi", "Hech qanday davlat yo'qligi", "Faqat Antarktida"],
     correctIndex: 1,
@@ -4299,7 +4299,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "AQSH, YI, Xitoy, Hindiston va boshqa mintaqaviy kuchlarning o'rni oshmoqda.",
   },
   {
-    id: "hist-g11-t24-q13",
+    id: "his-11-t24-q13",
     question: "Mamlakatda qonunlarning barcha fuqarolar va mansabdorlar uchun teng ishlashi nima deb ataladi?",
     options: ["Qonun ustuvorligi", "Monopolizm", "Anarxiya", "Mutlaq hokimiyat"],
     correctIndex: 0,
@@ -4308,7 +4308,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "Huquqiy davlatning eng asosiy ustuni.",
   },
   {
-    id: "hist-g11-t24-q14",
+    id: "his-11-t24-q14",
     question: "Xususiy tadbirkorlikni rivojlantirish nima uchun mamlakatga foydali?",
     options: ["Eksportni to'xtatadi", "Yangi ish o'rinlari, innovatsiyalar va soliq tushumlarini yaratadi", "Sifatni pasaytiradi", "Ishsizlikni oshiradi"],
     correctIndex: 1,
@@ -4317,7 +4317,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "Kichik biznes ko'plab rivojlangan davlatlarda YIMning yarmini beradi.",
   },
   {
-    id: "hist-g11-t24-q15",
+    id: "his-11-t24-q15",
     question: "O'zbekistonda 2023-yilgi Konstitutsiyada qaysi ijtimoiy tamoyil alohida kiritildi?",
     options: ["O'zbekiston — ijtimoiy davlat (ta'lim, sog'liq, nogironlik va ehtiyojmandlarni qo'llab-quvvatlash)", "Yopiq davlat", "Faqat harbiy davlat", "Soliqsiz davlat"],
     correctIndex: 0,
@@ -4326,7 +4326,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "Ijtimoiy adolat va inson kapitalini rivojlantirish kafolatlandi.",
   },
   {
-    id: "hist-g11-t24-q16",
+    id: "his-11-t24-q16",
     question: "Moliyaviy savodxonlik nimani anglatadi?",
     options: ["Daromad, xarajat, jamg'arma, kredit va investitsiyani ongli boshqarish", "Faqat ko'p pul sarflash", "Soliqdan qochish", "Pulni yo'qotish"],
     correctIndex: 0,
@@ -4335,7 +4335,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu XXI asrda har bir yosh uchun zarur hayotiy ko'nikma.",
   },
   {
-    id: "hist-g11-t24-q17",
+    id: "his-11-t24-q17",
     question: "BMTning 1989-yilgi 'Bola huquqlari to'g'risidagi konvensiyasi' nimani kafolatlaydi?",
     options: ["Bolalarning ishlash majburiyatini", "Ta'limsiz qolishni", "Bolalarning yashash, ta'lim olish, himoyalanish va majburiy mehnatdan xoli bo'lish huquqini", "Faqat kattalar huquqini"],
     correctIndex: 2,
@@ -4344,7 +4344,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "O'zbekiston ushbu konvensiyani 1992-yilda ratifikatsiya qilgan.",
   },
   {
-    id: "hist-g11-t24-q18",
+    id: "his-11-t24-q18",
     question: "2015-yilda qabul qilingan Parij kelishuvining asosiy vositasi nima?",
     options: ["Ko'mir zavodlarini ko'paytirish", "O'rmonlarni kesish", "Neftni yoqish", "Issiqxona gazlari chiqindilarini kamaytirish va yashil texnologiyaga o'tish"],
     correctIndex: 3,
@@ -4353,7 +4353,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "O'zbekiston ham 2018-yilda Parij kelishuvini ratifikatsiya qilgan.",
   },
   {
-    id: "hist-g11-t24-q19",
+    id: "his-11-t24-q19",
     question: "Iqtisodiyotda inflyatsiya nima?",
     options: ["Ish o'rinlari oshishi", "Narxlarning umumiy o'sishi va pul xarid qobiliyatining pasayishi", "Narxlarning pasayishi", "Eksport ko'payishi"],
     correctIndex: 1,
@@ -4362,7 +4362,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
     explanation: "Markaziy banklar inflyatsiyani jilovlash uchun pul-kredit siyosatini yuritadi.",
   },
   {
-    id: "hist-g11-t24-q20",
+    id: "his-11-t24-q20",
     question: "XXI asrda global tinchlik va barqarorlikning eng ishonchli kafolati nima?",
     options: ["Izolyatsiya", "Qurollanish poygasi", "Sanksiyalar urushi", "Xalqaro huquqqa hurmat, diplomatiya, o'zaro manfaatli hamkorlik va ta'lim"],
     correctIndex: 3,
@@ -4373,7 +4373,7 @@ const TEST_24_QUESTIONS: HistoryQuestion[] = [
 ];
 const TEST_25_QUESTIONS: HistoryQuestion[] = [
   {
-    id: "hist-g11-t25-q01",
+    id: "his-11-t25-q01",
     question: "1945-yil 24-oktabrda tuzilgan va 193 davlatni birlashtirgan global tashkilot?",
     options: ["SHHT", "ASEAN", "BMT", "NATO"],
     correctIndex: 2,
@@ -4382,7 +4382,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "Urushlarning oldini olish va hamkorlikni rivojlantirish uchun tashkil etilgan.",
   },
   {
-    id: "hist-g11-t25-q02",
+    id: "his-11-t25-q02",
     question: "1946–1991-yillardagi AQSH va SSSR qarama-qarshiligi nima deb ataladi?",
     options: ["Katta o'yin", "Yuz yillik urush", "Birinchi jahon urushi", "Sovuq urush"],
     correctIndex: 3,
@@ -4391,7 +4391,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu ikki qutbli dunyo tartibini belgiladi.",
   },
   {
-    id: "hist-g11-t25-q03",
+    id: "his-11-t25-q03",
     question: "1949-yilda NATO va 1955-yilda unga javoban tuzilgan harbiy blok?",
     options: ["Varshava shartnomasi tashkiloti", "MDH", "Yevropa Ittifoqi", "OPEC"],
     correctIndex: 0,
@@ -4400,7 +4400,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "1991-yilda Varshava shartnomasi tugatildi.",
   },
   {
-    id: "hist-g11-t25-q04",
+    id: "his-11-t25-q04",
     question: "1961-yil 12-aprel va 1969-yil 20-iyul sanalari qaysi sohaning buyuk yutuqlari bilan bog'liq?",
     options: ["Kosmonavtika (Gagarin va Oyga qadam)", "Arxeologiya", "Okeanologiya", "Kimyo"],
     correctIndex: 0,
@@ -4409,7 +4409,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "Koinotni o'rganishda yangi davr ochildi.",
   },
   {
-    id: "hist-g11-t25-q05",
+    id: "his-11-t25-q05",
     question: "1960-yil jahon tarixida nima sababdan 'Afrika yili' deb ataladi?",
     options: ["BMT ko'chdi", "17 ta Afrika davlati mustaqillikka erishdi", "Afrika birlashdi", "Yevropa urushi"],
     correctIndex: 1,
@@ -4418,7 +4418,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "Mustamlakachilik tizimi qulay boshladi.",
   },
   {
-    id: "hist-g11-t25-q06",
+    id: "his-11-t25-q06",
     question: "1962-yilda dunyoni yadro urushi yoqasiga olib kelgan inqiroz qaysi?",
     options: ["Suvaysh inqirozi", "Karib (Kuba) raketa inqirozi", "Koreya urushi", "Praga bahori"],
     correctIndex: 1,
@@ -4427,7 +4427,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "Kennedi va Xrushchyov kelishuvi bilan hal etildi.",
   },
   {
-    id: "hist-g11-t25-q07",
+    id: "his-11-t25-q07",
     question: "1978-yilda Xitoyda iqtisodiy islohotlar va ochiqlik siyosatini boshlagan lider?",
     options: ["Li Kuan Yu", "Mao Szedun", "Neru", "Den Syaopin"],
     correctIndex: 3,
@@ -4436,7 +4436,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "Xitoyni dunyoning yetakchi iqtisodiyotiga olib chiqdi.",
   },
   {
-    id: "hist-g11-t25-q08",
+    id: "his-11-t25-q08",
     question: "1989-yil 9-noyabrda qulagan va Sovuq urush tugashini ramziy ko'rsatgan inshoot?",
     options: ["Kolizey", "Buyuk devor", "Berlin devori", "Eyfel minorasi"],
     correctIndex: 2,
@@ -4445,7 +4445,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "1990-yil 3-oktabrda Germaniya birlashdi.",
   },
   {
-    id: "hist-g11-t25-q09",
+    id: "his-11-t25-q09",
     question: "1991-yil 25-dekabrda qaysi yirik davlat o'z faoliyatini tugatdi?",
     options: ["Yaponiya", "AQSH", "Xitoy", "SSSR"],
     correctIndex: 3,
@@ -4454,7 +4454,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "15 ta mustaqil respublika paydo bo'ldi.",
   },
   {
-    id: "hist-g11-t25-q10",
+    id: "his-11-t25-q10",
     question: "1992-yilgi Maastrixt shartnomasi asosida qaysi integratsiya tashkiloti tuzildi?",
     options: ["OPEC", "SHHT", "Yevropa Ittifoqi (YI)", "NATO"],
     correctIndex: 2,
@@ -4463,7 +4463,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "2002-yilda yevro naqd muomalaga kiritildi.",
   },
   {
-    id: "hist-g11-t25-q11",
+    id: "his-11-t25-q11",
     question: "1966-yil 26-aprel va 1977-yil 6-noyabr sanalari Toshkent tarixida nimani anglatadi?",
     options: ["Konstitutsiya va so'm", "Zilzila va Toshkent metrosining ochilishi", "Mustaqillik va BMT", "SHHT va TDT"],
     correctIndex: 1,
@@ -4472,7 +4472,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu shahar tarixidagi ikki eng muhim hodisa.",
   },
   {
-    id: "hist-g11-t25-q12",
+    id: "his-11-t25-q12",
     question: "1989-yil 21-oktabr O'zbekiston tarixida qaysi qonun qabul qilingan kun?",
     options: ["Mustaqillik qonuni", "O'zbek tiliga Davlat tili maqomi berish qonuni", "Gerb qonuni", "Bayroq qonuni"],
     correctIndex: 1,
@@ -4481,7 +4481,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "Har yili O'zbek tili bayrami sifatida nishonlanadi.",
   },
   {
-    id: "hist-g11-t25-q13",
+    id: "his-11-t25-q13",
     question: "1991-yil 31-avgust va 1-sentabr sanalari nimani bildiradi?",
     options: ["BMTga a'zolik", "So'm", "Konstitutsiya", "O'zbekiston mustaqilligining e'lon qilinishi va Mustaqillik kuni"],
     correctIndex: 3,
@@ -4490,7 +4490,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "1991-yil 29-dekabrda birinchi Prezident saylovi va referendum o'tkazildi.",
   },
   {
-    id: "hist-g11-t25-q14",
+    id: "his-11-t25-q14",
     question: "1992-yil 2-martda O'zbekiston qaysi tashkilotga a'zo bo'lib, jahon hamjamiyatida o'z o'rnini egalladi?",
     options: ["Yevropa Ittifoqi", "NATO", "Birlashgan Millatlar Tashkiloti (BMT)", "G7"],
     correctIndex: 2,
@@ -4499,7 +4499,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "1993-yilda Toshkentda BMT vakolatxonasi ochildi.",
   },
   {
-    id: "hist-g11-t25-q15",
+    id: "his-11-t25-q15",
     question: "1992-yil 8-dekabr va 2023-yil 30-aprel O'zbekiston tarixida nima bilan bog'liq?",
     options: ["Asaka va Navoiy", "Toshkent metrosi va zilzila", "Birinchi Konstitutsiya va yangilangan Konstitutsiyaning qabul qilinishi", "SHHT va TDT"],
     correctIndex: 2,
@@ -4508,7 +4508,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "2023-yilgi Konstitutsiya O'zbekistonni suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat deb belgiladi.",
   },
   {
-    id: "hist-g11-t25-q16",
+    id: "his-11-t25-q16",
     question: "1994-yil 1-iyulda O'zbekistonda qanday muhim iqtisodiy qadam tashlandi?",
     options: ["Valyuta bekor qilindi", "Milliy valyuta — so'm muomalaga kiritildi", "Barcha zavod sotildi", "BMTga kirildi"],
     correctIndex: 1,
@@ -4517,7 +4517,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "1996-yilda esa Asaka avtomobil zavodi ochildi.",
   },
   {
-    id: "hist-g11-t25-q17",
+    id: "his-11-t25-q17",
     question: "O'zbekiston qaysi mintaqaviy tashkilotlarning faol a'zosi (SHHT va TDT)?",
     options: ["G7 va ASEAN", "YI va OPEC", "NATO va NAFTA", "Shanxay Hamkorlik Tashkiloti (2001) va Turkiy Davlatlar Tashkiloti (2019)"],
     correctIndex: 3,
@@ -4526,7 +4526,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "2022-yilda ikkala tashkilotning ham sammitlari Samarqandda o'tdi.",
   },
   {
-    id: "hist-g11-t25-q18",
+    id: "his-11-t25-q18",
     question: "2017-yil 5-sentabrda O'zbekistonda qaysi moliyaviy islohot amalga oshirildi?",
     options: ["So'mning erkin konvertatsiyasi (valyuta liberallashtirilishi)", "QQS 50% bo'ldi", "Banklar yopildi", "So'm bekor qilindi"],
     correctIndex: 0,
@@ -4535,7 +4535,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "Bu biznes va investitsiya muhitini tubdan yaxshiladi.",
   },
   {
-    id: "hist-g11-t25-q19",
+    id: "his-11-t25-q19",
     question: "2024-yilgi Parij Olimpiya o'yinlarida O'zbekiston terma jamoasi qanday tarixiy natija qayd etdi?",
     options: ["8 ta oltin, 2 ta kumush, 3 ta bronza bilan umumjamoa hisobida 13-o'rin", "50-o'rin", "Medalsiz", "1 ta oltin"],
     correctIndex: 0,
@@ -4544,7 +4544,7 @@ const TEST_25_QUESTIONS: HistoryQuestion[] = [
     explanation: "Markaziy Osiyo va Turkiy davlatlar orasida 1-o'rin.",
   },
   {
-    id: "hist-g11-t25-q20",
+    id: "his-11-t25-q20",
     question: "2025-yilda Samarqandda UNESCO Bosh konferensiyasining 43-sessiyasi o'tkazilishi nimani isbotlaydi?",
     options: ["O'zbekistonning global madaniy diplomatiyadagi yuksak obro'sini", "Turizm yopilganini", "Tarix tugaganini", "Hech narsani"],
     correctIndex: 0,

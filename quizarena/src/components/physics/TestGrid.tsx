@@ -1,14 +1,15 @@
 import Link from "next/link";
-import { Clock, ListChecks, ArrowRight } from "lucide-react";
+import { ArrowRight, PlayCircle } from "lucide-react";
 import type { PhysicsTest } from "@/types/physics";
-
-const DEFAULT_DURATION_MINUTES = 20;
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 
 interface TestGridProps {
   tests: PhysicsTest[];
+  grade?: number;
 }
 
-export function TestGrid({ tests }: TestGridProps) {
+export function TestGrid({ tests, grade }: TestGridProps) {
   if (tests.length === 0) {
     return (
       <div className="rounded-2xl border border-border bg-card p-10 text-center text-sm text-muted-foreground">
@@ -20,37 +21,36 @@ export function TestGrid({ tests }: TestGridProps) {
   return (
     <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
       {tests.map((test) => {
-        const grade = test.questions[0]?.id.split("-")[1] ?? "7";
-
+        const resolvedGrade =
+          grade ?? Number((test.questions[0]?.id.split("-")[1] ?? "7").replace(/^g/, ""));
         return (
           <Link
             key={test.id}
-            href={`/subjects/physics/${grade}/${test.id}`}
-            className="group rounded-2xl border border-border bg-card p-5 hover:border-blue-500/60 hover:shadow-lg transition-all flex flex-col justify-between gap-4"
+            href={`/subjects/physics/${resolvedGrade}/${test.id}`}
+            className="group"
           >
-            <div className="space-y-2">
-              <span className="inline-block text-xs font-medium px-2.5 py-1 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400">
-                {test.topic}
-              </span>
-              <h3 className="text-base font-semibold text-foreground group-hover:text-blue-500 transition-colors">
-                {test.title}
-              </h3>
-              <p className="text-sm text-muted-foreground line-clamp-2">{test.description}</p>
-            </div>
-
-            <div className="flex items-center justify-between pt-3 border-t border-border/70 text-xs text-muted-foreground">
-              <div className="flex items-center gap-3">
-                <span className="inline-flex items-center gap-1">
-                  <ListChecks className="h-3.5 w-3.5" />
-                  {test.questions.length} savol
-                </span>
-                <span className="inline-flex items-center gap-1">
-                  <Clock className="h-3.5 w-3.5" />
-                  {DEFAULT_DURATION_MINUTES} daq
-                </span>
-              </div>
-              <ArrowRight className="h-4 w-4 text-blue-500 transition-transform group-hover:translate-x-1" />
-            </div>
+            <Card className="h-full border-border hover:border-primary/50 hover:shadow-qf transition-all overflow-hidden flex flex-col justify-between">
+              <div className="h-1.5" style={{ backgroundColor: "#2563EB" }} />
+              <CardHeader className="space-y-2 pb-3">
+                <div className="flex items-center justify-between gap-2">
+                  <Badge variant="secondary" className="text-[11px]">
+                    {test.topic}
+                  </Badge>
+                  <PlayCircle className="h-4 w-4 text-blue-600 dark:text-blue-400 shrink-0" />
+                </div>
+                <CardTitle className="flex items-center justify-between text-lg">
+                  <span>{test.title}</span>
+                  <ArrowRight className="h-4 w-4 text-blue-600 dark:text-blue-400 transition-transform group-hover:translate-x-1" />
+                </CardTitle>
+                <p className="text-xs text-muted-foreground line-clamp-2">
+                  {test.description}
+                </p>
+              </CardHeader>
+              <CardContent className="pt-0 flex flex-wrap gap-2">
+                <Badge variant="outline">{test.questions.length} savol</Badge>
+                <Badge variant="outline">15s–30s taymer</Badge>
+              </CardContent>
+            </Card>
           </Link>
         );
       })}

@@ -1,21 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ArrowLeft } from "lucide-react";
 import {
   getBiologyGrade,
   getBiologyStats,
   parseGradeParam,
 } from "@/data/biology";
-import { GRADE_LEVELS, type GradeLevel } from "@/types/biology";
+import { GRADE_LEVELS } from "@/types/biology";
+import { Badge } from "@/components/ui/badge";
 import { TestGrid } from "@/components/biology/TestGrid";
-
-const GRADE_COLORS: Record<GradeLevel, { from: string; to: string; accent: string }> = {
-  7: { from: "#10b981", to: "#0d9488", accent: "#34d399" },
-  8: { from: "#0ea5e9", to: "#2563eb", accent: "#38bdf8" },
-  9: { from: "#8b5cf6", to: "#7c3aed", accent: "#a78bfa" },
-  10: { from: "#f59e0b", to: "#ea580c", accent: "#fbbf24" },
-  11: { from: "#ec4899", to: "#e11d48", accent: "#f472b6" },
-};
 
 interface GradePageProps {
   params: Promise<{ grade: string }>;
@@ -30,9 +24,7 @@ export async function generateMetadata({
 }: GradePageProps): Promise<Metadata> {
   const { grade: gradeParam } = await params;
   const gradeLevel = parseGradeParam(gradeParam);
-  if (!gradeLevel) {
-    return { title: "Sinf topilmadi | Biologiya" };
-  }
+  if (!gradeLevel) return { title: "Sinf topilmadi | Biologiya" };
   const data = getBiologyGrade(gradeLevel);
   return {
     title: `${data.title} — ${data.courseName} | Biologiya`,
@@ -43,96 +35,46 @@ export async function generateMetadata({
 export default async function BiologyGradeTestsPage({ params }: GradePageProps) {
   const { grade: gradeParam } = await params;
   const gradeLevel = parseGradeParam(gradeParam);
-
-  if (!gradeLevel) {
-    notFound();
-  }
+  if (!gradeLevel) notFound();
 
   const gradeData = getBiologyGrade(gradeLevel);
   const stats = getBiologyStats(gradeData);
-  const color = GRADE_COLORS[gradeData.grade] ?? GRADE_COLORS[7];
 
   return (
-    <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
-      <nav aria-label="Breadcrumb" className="mb-6 flex flex-wrap items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
-        <Link href="/" className="transition-colors hover:text-emerald-600">
-          Bosh sahifa
-        </Link>
-        <span>/</span>
-        <Link href="/subjects" className="transition-colors hover:text-emerald-600">
-          Ta’lim fanlari
-        </Link>
-        <span>/</span>
+    <div className="space-y-6 qf-reveal-in">
+      <div className="space-y-3">
         <Link
           href="/subjects/biology"
-          className="transition-colors hover:text-emerald-600"
+          className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground"
         >
-          Biologiya
+          <ArrowLeft className="h-4 w-4" />
+          Biologiya — sinflar
         </Link>
-        <span>/</span>
-        <span className="font-medium text-slate-900 dark:text-white">
-          {gradeData.title}
-        </span>
-      </nav>
 
-      <header className="mb-8 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <div
-          className="h-2 w-full"
-          style={{
-            background: `linear-gradient(to right, ${color.from}, ${color.to})`,
-          }}
-        />
-        <div className="p-6 sm:p-8">
-          <div className="flex flex-wrap items-start justify-between gap-4">
-            <div>
-              <span
-                className="inline-flex rounded-full border px-3 py-1 text-xs font-semibold"
-                style={{
-                  backgroundColor: `${color.accent}1A`,
-                  borderColor: `${color.accent}40`,
-                  color: color.accent,
-                }}
-              >
-                {gradeData.courseName}
-              </span>
-              <h1 className="mt-3 text-3xl font-extrabold text-slate-900 dark:text-white">
-                {gradeData.title} — Biologiya testlari
-              </h1>
-              <p className="mt-1.5 text-sm text-slate-600 sm:text-base dark:text-slate-300">
+        <div className="rounded-2xl border border-border bg-card overflow-hidden shadow-qf-card">
+          <div className="h-2" style={{ backgroundColor: "#10B981" }} />
+          <div className="p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div className="space-y-1.5">
+              <div className="flex flex-wrap items-center gap-2">
+                <h1 className="text-2xl font-bold tracking-tight">
+                  Biologiya — {gradeData.title}
+                </h1>
+                <Badge variant="outline">
+                  {stats.readyTests}/{stats.totalSlots} tayyor • {stats.totalQuestions} savol
+                </Badge>
+              </div>
+              <p className="text-sm text-muted-foreground max-w-2xl">
                 {gradeData.subtitle}
               </p>
+              <div className="flex flex-wrap gap-1.5 pt-2">
+                <Badge variant="secondary" className="font-normal">
+                  {gradeData.courseName}
+                </Badge>
+              </div>
             </div>
-
-            <Link
-              href="/subjects/biology"
-              className="rounded-xl border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
-            >
-              ← Boshqa sinflar
-            </Link>
-          </div>
-
-          <div className="mt-5 flex flex-wrap gap-4 border-t border-slate-100 pt-4 text-xs text-slate-600 sm:text-sm dark:border-slate-800 dark:text-slate-400">
-            <span>
-              Jami bo‘limlar:{" "}
-              <strong className="text-slate-900 dark:text-white">
-                {stats.totalSlots} ta test
-              </strong>
-            </span>
-            <span>
-              Tayyor testlar:{" "}
-              <strong className="text-emerald-600 dark:text-emerald-400">
-                {stats.readyTests} ta ({stats.totalQuestions} savol)
-              </strong>
-            </span>
-            <span>
-              Maqsadli hajm:{" "}
-              <strong className="text-slate-900 dark:text-white">
-                {stats.targetQuestions} ta savol
-              </strong>
-            </span>
           </div>
         </div>
-      </header>
+      </div>
 
       <TestGrid
         grade={gradeData.grade}
@@ -140,6 +82,6 @@ export default async function BiologyGradeTestsPage({ params }: GradePageProps) 
         tests={gradeData.tests}
         basePath="/subjects/biology"
       />
-    </main>
+    </div>
   );
 }
