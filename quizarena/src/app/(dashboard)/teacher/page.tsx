@@ -22,6 +22,7 @@ import { getUserEntitlements } from "@/lib/subscriptions/entitlements";
 import { mergeAdditionalSubjects } from "@/lib/subjects/catalog";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { MobileHomeCard } from "@/components/dashboard/mobile-home-card";
 import type { Profile, Subject } from "@/types/database";
 
 const REMOVED_SUBJECT_SLUGS = new Set([
@@ -155,8 +156,20 @@ export default async function TeacherDashboardPage() {
     { label: t.quizzes.published, value: String(publishedQuizzes), sub: ui.subLive, icon: Eye },
   ];
 
+  const firstName = displayName.split(/\s+/)[0] || displayName;
+
   return (
-    <div className="space-y-5 qf-reveal-in">
+    <>
+      {/* Telefon (mobile) ko'rinishi */}
+      <MobileHomeCard
+        name={firstName}
+        attempts={totalAttempts}
+        averageScore={0}
+        createHref="/teacher/quizzes/new"
+      />
+
+      {/* Kompyuter (desktop) ko'rinishi — o'zgarmagan */}
+      <div className="hidden md:block space-y-5 qf-reveal-in">
       {/* Page Title */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
@@ -354,6 +367,7 @@ export default async function TeacherDashboardPage() {
           </div>
         </div>
       </div>
-    </div>
+      </div>
+    </>
   );
 }

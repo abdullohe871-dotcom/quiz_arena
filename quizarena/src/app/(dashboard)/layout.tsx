@@ -6,6 +6,7 @@ import { DashboardSidebar, MobileSidebarTrigger } from "@/components/dashboard/s
 import { LanguageSwitcher } from "@/components/layout/language-switcher";
 import { ThemeSwitcher } from "@/components/theme/theme-switcher";
 import { BrandLogo } from "@/components/layout/brand-logo";
+import { MobileBottomNav } from "@/components/layout/mobile-bottom-nav";
 import type { Profile, UserRole } from "@/types/database";
 
 function getInitials(name: string): string {
@@ -47,11 +48,13 @@ export default async function DashboardLayout({
     <div className="min-h-screen flex bg-transparent text-foreground">
       <DashboardSidebar role={effectiveRole} />
       <div className="flex-1 flex flex-col min-w-0">
-        <header className="sticky top-0 z-20 h-16 border-b border-border/60 bg-background/95 md:bg-background/90 px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
+        <header className="sticky top-0 z-20 h-16 border-b border-border/60 bg-background/95 md:bg-background/90 backdrop-blur-md px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
           <div className="flex items-center gap-3 min-w-0">
-            <MobileSidebarTrigger role={effectiveRole} />
+            <div className="hidden md:block">
+              <MobileSidebarTrigger role={effectiveRole} />
+            </div>
             <div className="md:hidden">
-              <Link href="/teacher">
+              <Link href={effectiveRole === "student" ? "/student" : "/teacher"}>
                 <BrandLogo size="sm" compact />
               </Link>
             </div>
@@ -61,13 +64,15 @@ export default async function DashboardLayout({
             </span>
           </div>
           <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-            <ThemeSwitcher />
-            <LanguageSwitcher />
+            <div className="hidden sm:flex items-center gap-2">
+              <ThemeSwitcher />
+              <LanguageSwitcher />
+            </div>
             <Link
               href="/settings"
-              className="inline-flex items-center gap-2.5 pl-1.5 pr-2.5 sm:pr-3 py-1 rounded-full border border-border bg-card hover:bg-secondary transition-colors"
+              className="inline-flex items-center gap-2.5 md:pl-1.5 md:pr-3 md:py-1 rounded-full md:border md:border-border md:bg-card md:hover:bg-secondary transition-colors"
             >
-              <span className="h-7 w-7 rounded-full bg-primary/15 text-primary border border-primary/25 flex items-center justify-center text-xs font-bold">
+              <span className="h-8 w-8 md:h-7 md:w-7 rounded-full bg-[#C8FF00] text-[#0B0D12] flex items-center justify-center text-xs font-extrabold">
                 {initials}
               </span>
               <span className="text-sm font-medium text-foreground hidden sm:inline max-w-[160px] truncate">
@@ -76,10 +81,13 @@ export default async function DashboardLayout({
             </Link>
           </div>
         </header>
-        <main className="flex-1 p-4 sm:p-6 lg:p-8 max-w-[1320px] w-full mx-auto">
+
+        <main className="flex-1 p-4 sm:p-6 lg:p-8 pb-24 md:pb-8 max-w-[1320px] w-full mx-auto">
           {children}
         </main>
       </div>
+
+      <MobileBottomNav role={effectiveRole} />
     </div>
   );
 }

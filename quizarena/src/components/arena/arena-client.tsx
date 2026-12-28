@@ -27,6 +27,8 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { LeagueBadge } from "@/components/arena/league-badge";
+import { ArenaQuizRunner } from "@/components/arena/arena-quiz-runner";
+import type { ArenaQuestion, ArenaSubject } from "@/lib/arena/questions";
 import { createClient } from "@/lib/supabase/client";
 import {
   ARENA_ACHIEVEMENTS,
@@ -84,6 +86,8 @@ export function ArenaClient({
   const [duelSubject, setDuelSubject] = useState("Mixed");
   const [searching, setSearching] = useState(false);
   const [searchRange, setSearchRange] = useState(60);
+  const [activeQuestions, setActiveQuestions] = useState<ArenaQuestion[] | null>(null);
+  const [loadingMatch, setLoadingMatch] = useState(false);
 
   // Group creation / join modal state
   const [showCreateGroup, setShowCreateGroup] = useState(false);
@@ -253,6 +257,25 @@ export function ArenaClient({
       prev.map((i) => (i.id === invitationId ? { ...i, status: action } : i))
     );
     showToast(`Invitation ${action}`);
+  };
+
+  const handleStartArenaMatch = async () => {
+    setLoadingMatch(true);
+    try {
+      const res = await fetch(
+        `/api/arena/questions?subject=${encodeURIComponent(duelSubject)}&count=${duelQuestions}`
+      );
+      const json = await res.json();
+      if (!res.ok || !Array.isArray(json.questions) || json.questions.length === 0) {
+        return showToast(json.error || "Savollarni yuklab bo'lmadi", "err");
+      }
+      setSearching(false);
+      setActiveQuestions(json.questions as ArenaQuestion[]);
+    } catch {
+      showToast("Server bilan aloqa xatosi", "err");
+    } finally {
+      setLoadingMatch(false);
+    }
   };
 
   const copyCode = async (code: string) => {
@@ -452,7 +475,18 @@ export function ArenaClient({
       )}
 
       {/* SECTION 2: 1V1 DUEL */}
-      {tab === "duel" && (
+      {tab === "duel" && activeQuestions && (
+        <div className="max-w-3xl mx-auto">
+          <ArenaQuizRunner
+            subject={duelSubject as ArenaSubject}
+            questions={activeQuestions}
+            onExit={() => setActiveQuestions(null)}
+            onPlayAgain={handleStartArenaMatch}
+          />
+        </div>
+      )}
+
+      {tab === "duel" && !activeQuestions && (
         <Card className="max-w-3xl mx-auto">
           <CardHeader>
             <div className="flex flex-wrap items-center justify-between gap-3">
@@ -525,9 +559,14 @@ export function ArenaClient({
                   <span>Timer: <strong className="text-foreground">15s / question</strong></span>
                 </div>
 
-                <Button size="lg" className="w-full" onClick={() => setSearching(true)}>
+                <Button
+                  size="lg"
+                  className="w-full"
+                  disabled={loadingMatch}
+                  onClick={handleStartArenaMatch}
+                >
                   <Radar className="h-4 w-4" />
-                  Find Real Opponent
+                  {loadingMatch ? "Savollar tayyorlanmoqda..." : "O'yinni boshlash (Aralash test)"}
                 </Button>
               </>
             ) : (
