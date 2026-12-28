@@ -4,6 +4,9 @@
 
 @layer base {
   :root {
+    --font-inter: "Inter", system-ui, sans-serif;
+    --font-space-grotesk: "Space Grotesk", "Inter", system-ui, sans-serif;
+
     --qf-purple-primary: #5138EE;
     --qf-purple-deep: #0B0E14;
     --qf-purple-dark: #3B24C7;
