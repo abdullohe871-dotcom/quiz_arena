@@ -28,6 +28,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    google: "ZXqxxrirOr3GE6vuXh6PXZltGjffq_X5lmmdGS_gtAc",
+  },
   openGraph: {
     type: "website",
     siteName: siteConfig.name,
