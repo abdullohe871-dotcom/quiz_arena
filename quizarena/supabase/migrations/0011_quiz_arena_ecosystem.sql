@@ -278,12 +278,15 @@ alter table public.arena_tournament_rounds enable row level security;
 alter table public.arena_invitations enable row level security;
 alter table public.arena_user_achievements enable row level security;
 
+drop policy if exists "arena_profiles_select_own" on public.arena_profiles;
 create policy "arena_profiles_select_own" on public.arena_profiles
   for select using (auth.uid() = user_id);
 
+drop policy if exists "arena_rating_history_select_own" on public.arena_rating_history;
 create policy "arena_rating_history_select_own" on public.arena_rating_history
   for select using (auth.uid() = user_id);
 
+drop policy if exists "arena_groups_select_visible" on public.arena_groups;
 create policy "arena_groups_select_visible" on public.arena_groups
   for select using (
     visibility = 'public'
@@ -294,15 +297,19 @@ create policy "arena_groups_select_visible" on public.arena_groups
     )
   );
 
+drop policy if exists "arena_invitations_select_involved" on public.arena_invitations;
 create policy "arena_invitations_select_involved" on public.arena_invitations
   for select using (sender_id = auth.uid() or recipient_id = auth.uid());
 
+drop policy if exists "arena_user_achievements_select_own" on public.arena_user_achievements;
 create policy "arena_user_achievements_select_own" on public.arena_user_achievements
   for select using (auth.uid() = user_id);
 
+drop policy if exists "arena_queue_own" on public.arena_matchmaking_queue;
 create policy "arena_queue_own" on public.arena_matchmaking_queue
   for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
 
+drop policy if exists "arena_match_players_select_involved" on public.arena_match_players;
 create policy "arena_match_players_select_involved" on public.arena_match_players
   for select using (
     exists (
