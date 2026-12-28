@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
+import { ArrowRight, Clock, Timer } from "lucide-react";
 import {
   OPTION_KEYS,
   type BiologyTest,
@@ -9,6 +10,11 @@ import {
   type TestAttemptResult,
 } from "@/types/biology";
 import { ResultSummary } from "./ResultSummary";
+
+type TimerChoice = 15 | 20 | 25 | 30;
+type Phase = "setup" | "running" | "results";
+
+const TIMER_CHOICES: TimerChoice[] = [15, 20, 25, 30];
 
 interface TestRunnerProps {
   grade: GradeLevel;
@@ -23,6 +29,9 @@ export function TestRunner({
   test,
   basePath = "/subjects/biology",
 }: TestRunnerProps) {
+  const [phase, setPhase] = useState<Phase>("setup");
+  const [timerChoice, setTimerChoice] = useState<TimerChoice>(20);
+  const [timeLeft, setTimeLeft] = useState<number>(20);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [result, setResult] = useState<TestAttemptResult | null>(null);
@@ -33,6 +42,7 @@ export function TestRunner({
   const progressPercent = questions.length
     ? Math.round(((currentIndex + 1) / questions.length) * 100)
     : 0;
+  const timerPercent = Math.round((timeLeft / timerChoice) * 100);
 
   const handleSelectOption = useCallback(
     (questionId: string, optionIndex: number) => {
@@ -91,15 +101,54 @@ export function TestRunner({
     }
 
     setResult(computed);
+    setPhase("results");
     window.scrollTo({ top: 0, behavior: "smooth" });
   }, [answers, grade, questions, test.id, test.title]);
+
+  const startTest = useCallback(() => {
+    setAnswers({});
+    setCurrentIndex(0);
+    setResult(null);
+    setTimeLeft(timerChoice);
+    setPhase("running");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, [timerChoice]);
+
+  const goToQuestion = useCallback(
+    (idx: number) => {
+      if (idx < 0 || idx >= questions.length) return;
+      setCurrentIndex(idx);
+      setTimeLeft(timerChoice);
+    },
+    [questions.length, timerChoice]
+  );
+
+  // Per-question countdown timer (math-test-runner style)
+  useEffect(() => {
+    if (phase !== "running" || questions.length === 0) return;
+
+    if (timeLeft <= 0) {
+      if (currentIndex + 1 < questions.length) {
+        setCurrentIndex((i) => i + 1);
+        setTimeLeft(timerChoice);
+      } else {
+        handleSubmit();
+      }
+      return;
+    }
+
+    const id = window.setTimeout(() => setTimeLeft((t) => t - 1), 1000);
+    return () => window.clearTimeout(id);
+  }, [phase, timeLeft, currentIndex, questions.length, timerChoice, handleSubmit]);
 
   const handleRetry = useCallback(() => {
     setAnswers({});
     setCurrentIndex(0);
     setResult(null);
+    setTimeLeft(timerChoice);
+    setPhase("setup");
     window.scrollTo({ top: 0, behavior: "smooth" });
-  }, []);
+  }, [timerChoice]);
 
   if (questions.length === 0) {
     return (
@@ -120,7 +169,80 @@ export function TestRunner({
     );
   }
 
-  if (result) {
+  // ---------- SETUP PHASE (Timer selector from math-test-runner) ----------
+  if (phase === "setup") {
+    return (
+      <div className="mx-auto max-w-2xl space-y-6">
+        <div className="overflow-hidden rounded-3xl border border-emerald-500/25 bg-white shadow-sm dark:bg-slate-900">
+          <div className="h-2 bg-gradient-to-r from-emerald-500 to-teal-500" />
+          <div className="space-y-6 p-6 sm:p-8">
+            <div className="space-y-2">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="inline-flex items-center rounded-full border border-slate-200 px-2.5 py-0.5 text-xs font-semibold text-slate-700 dark:border-slate-700 dark:text-slate-300">
+                  Biologiya
+                </span>
+                <span className="inline-flex items-center rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+                  {grade}-sinf
+                </span>
+                <span className="inline-flex items-center rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300">
+                  {test.title}
+                </span>
+              </div>
+              <h2 className="text-2xl font-bold text-slate-900 dark:text-white">
+                {test.title} — Taymer va boshlash
+              </h2>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Ushbu testda <strong>{questions.length} ta savol</strong> mavjud. Har bir
+                savol uchun alohida vaqt chegarasini tanlang:
+              </p>
+            </div>
+
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+              {TIMER_CHOICES.map((sec) => (
+                <button
+                  key={sec}
+                  type="button"
+                  onClick={() => {
+                    setTimerChoice(sec);
+                    setTimeLeft(sec);
+                  }}
+                  className={`rounded-2xl border p-4 text-center transition-all ${
+                    timerChoice === sec
+                      ? "scale-[1.02] border-emerald-500 bg-emerald-50 text-emerald-700 shadow-sm dark:bg-emerald-950/50 dark:text-emerald-300"
+                      : "border-slate-200 bg-white text-slate-800 hover:border-emerald-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+                  }`}
+                >
+                  <Timer className="mx-auto mb-1 h-5 w-5" />
+                  <div className="text-xl font-extrabold">{sec}s</div>
+                  <div className="text-[11px] text-slate-500 dark:text-slate-400">
+                    har savolga
+                  </div>
+                </button>
+              ))}
+            </div>
+
+            <div className="space-y-1 rounded-xl bg-slate-50 p-4 text-xs text-slate-600 dark:bg-slate-800/60 dark:text-slate-400">
+              <p>• Taymer 0 ga yetganda, savol javobsiz deb belgilanadi va keyingi savolga o&apos;tiladi.</p>
+              <p>• Savollar xaritasi orqali istalgan savolga o&apos;tishingiz mumkin.</p>
+              <p>• Test tugagach, barcha xatolar izohi bilan ko&apos;rsatiladi va natija saqlanadi.</p>
+            </div>
+
+            <button
+              type="button"
+              onClick={startTest}
+              className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-600 px-6 py-3.5 text-base font-semibold text-white transition-colors hover:bg-emerald-700"
+            >
+              Testni boshlash
+              <ArrowRight className="h-5 w-5" />
+            </button>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  // ---------- RESULTS PHASE ----------
+  if (phase === "results" && result) {
     return (
       <ResultSummary
         result={result}
@@ -132,19 +254,46 @@ export function TestRunner({
     );
   }
 
+  // ---------- RUNNING PHASE ----------
   const selectedForCurrent = answers[currentQuestion.id];
+  const isUrgent = timeLeft <= 5;
 
   return (
     <div className="mx-auto max-w-4xl space-y-6">
-      <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5 dark:border-slate-800 dark:bg-slate-900">
-        <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2 text-sm">
-          <span className="font-semibold text-slate-900 dark:text-white">
-            Savol {currentIndex + 1} / {questions.length}
-          </span>
-          <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
-            Javob berildi: {answeredCount} / {questions.length}
-          </span>
+      <div className="space-y-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5 dark:border-slate-800 dark:bg-slate-900">
+        <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
+          <div className="flex flex-wrap items-center gap-3">
+            <span className="font-semibold text-slate-900 dark:text-white">
+              Savol {currentIndex + 1} / {questions.length}
+            </span>
+            <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
+              Javob berildi: {answeredCount} / {questions.length}
+            </span>
+          </div>
+
+          <div
+            className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-sm font-bold tabular-nums transition-colors ${
+              isUrgent
+                ? "animate-pulse border-rose-500/50 bg-rose-500/10 text-rose-600 dark:text-rose-400"
+                : "border-emerald-500/30 bg-emerald-50 text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300"
+            }`}
+          >
+            <Clock className="h-4 w-4" />
+            {timeLeft}s
+          </div>
         </div>
+
+        {/* Countdown Bar */}
+        <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
+          <div
+            className={`h-full rounded-full transition-all duration-1000 ease-linear ${
+              isUrgent ? "bg-rose-500" : "bg-emerald-500"
+            }`}
+            style={{ width: `${timerPercent}%` }}
+          />
+        </div>
+
+        {/* Overall Progress Bar */}
         <div className="h-2.5 w-full overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
           <div
             className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-teal-500 transition-all duration-300"
@@ -198,7 +347,7 @@ export function TestRunner({
           <button
             type="button"
             disabled={currentIndex === 0}
-            onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
+            onClick={() => goToQuestion(currentIndex - 1)}
             className="rounded-xl border border-slate-300 px-4 py-2.5 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
           >
             ← Oldingi
@@ -208,9 +357,7 @@ export function TestRunner({
             {currentIndex < questions.length - 1 ? (
               <button
                 type="button"
-                onClick={() =>
-                  setCurrentIndex((i) => Math.min(questions.length - 1, i + 1))
-                }
+                onClick={() => goToQuestion(currentIndex + 1)}
                 className="rounded-xl bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-emerald-700"
               >
                 Keyingi →
@@ -244,7 +391,7 @@ export function TestRunner({
               <button
                 key={q.id}
                 type="button"
-                onClick={() => setCurrentIndex(idx)}
+                onClick={() => goToQuestion(idx)}
                 className={`h-9 rounded-lg text-xs font-semibold transition-all ${
                   isActive
                     ? "bg-emerald-600 text-white ring-2 ring-emerald-300 dark:ring-emerald-700"

@@ -7,7 +7,7 @@ export const HISTORY_GRADES_META: Record<GradeLevel, HistoryGradeMeta> = {
     title: "7-sinf",
     courseName: "O'zbekiston tarixi va o'rta asrlar jahon tarixi",
     subtitle: "Ilk o'rta asr davlatlari, Islom tamadduni, Somoniylar, Qoraxoniylar, Xorazmshohlar va Amir Temur davri",
-    totalTests: 2,
+    totalTests: 25,
     questionsPerTest: 20,
     accentGradient: "from-amber-500 to-orange-600",
     badgeClasses:
@@ -26,7 +26,7 @@ export const HISTORY_GRADES_META: Record<GradeLevel, HistoryGradeMeta> = {
     title: "8-sinf",
     courseName: "Temuriylardan xonliklar davrigacha va Yangi tarix boshlanishi",
     subtitle: "Temuriylar renessansi, Shayboniylar, Buxoro, Xiva, Qo'qon xonliklari va Buyuk geografik kashfiyotlar",
-    totalTests: 2,
+    totalTests: 25,
     questionsPerTest: 20,
     accentGradient: "from-orange-500 to-rose-600",
     badgeClasses:
@@ -45,7 +45,7 @@ export const HISTORY_GRADES_META: Record<GradeLevel, HistoryGradeMeta> = {
     title: "9-sinf",
     courseName: "XIX asr — XX asr boshlari: O'zbekiston va Jahon tarixi",
     subtitle: "Turkiston, jadidchilik harakati, sanoat inqilobi va Birinchi jahon urushi arafasi",
-    totalTests: 2,
+    totalTests: 25,
     questionsPerTest: 20,
     accentGradient: "from-rose-500 to-amber-600",
     badgeClasses:
@@ -64,7 +64,7 @@ export const HISTORY_GRADES_META: Record<GradeLevel, HistoryGradeMeta> = {
     title: "10-sinf",
     courseName: "Eng yangi tarix (1918–1945) va O'zbekiston SSR davri",
     subtitle: "Birinchi jahon urushi yakuni, urushlararo davr, Ikkinchi jahon urushi va O'zbekiston hissasi",
-    totalTests: 2,
+    totalTests: 25,
     questionsPerTest: 20,
     accentGradient: "from-yellow-500 to-amber-600",
     badgeClasses:
@@ -83,7 +83,7 @@ export const HISTORY_GRADES_META: Record<GradeLevel, HistoryGradeMeta> = {
     title: "11-sinf",
     courseName: "Zamonaviy jahon tarixi va Mustaqil O'zbekiston",
     subtitle: "Sovuq urush, BMT, xalqaro munosabatlar, O'zbekiston mustaqilligi va Yangi O'zbekiston taraqqiyoti",
-    totalTests: 2,
+    totalTests: 25,
     questionsPerTest: 20,
     accentGradient: "from-amber-600 to-red-600",
     badgeClasses:
