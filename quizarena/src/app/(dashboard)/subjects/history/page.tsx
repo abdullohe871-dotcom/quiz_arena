@@ -47,7 +47,7 @@ export default function TarixPage() {
             O&apos;z sinfingizni tanlang — har bir testda 20 ta savol va 15s–30s taymer
           </p>
         </div>
-        <GradeCardGrid grades={grades as Parameters<typeof GradeCardGrid>[0]["grades"]} />
+        <GradeCardGrid grades={grades} />
       </section>
     </div>
   );
