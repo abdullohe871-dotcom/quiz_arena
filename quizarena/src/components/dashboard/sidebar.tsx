@@ -15,7 +15,6 @@ import {
   LogOut,
   Menu,
   Swords,
-  Trophy,
   X,
 } from "lucide-react";
 import { BrandLogo } from "@/components/layout/brand-logo";
@@ -58,7 +57,6 @@ const SidebarContent = memo(function SidebarContent({
         { href: "/explore", label: t.nav.explore, icon: Compass },
         { href: "/subjects", label: t.subjects.title, icon: BookOpen },
         { href: "/arena", label: "ARENA", icon: Swords },
-        { href: "/arena?tab=leaderboard", label: "LEADERBOARD", icon: Trophy, exact: true },
         ...(PAYMENTS_ENABLED ? [{ href: "/pricing", label: t.nav.pricing, icon: CreditCard }] : []),
       ]
     : [
@@ -66,7 +64,6 @@ const SidebarContent = memo(function SidebarContent({
         { href: "/explore", label: t.nav.explore, icon: Compass },
         { href: "/subjects", label: t.subjects.title, icon: BookOpen },
         { href: "/arena", label: "ARENA", icon: Swords },
-        { href: "/arena?tab=leaderboard", label: "LEADERBOARD", icon: Trophy, exact: true },
         ...(PAYMENTS_ENABLED ? [{ href: "/pricing", label: t.nav.pricing, icon: CreditCard }] : []),
       ];
 
