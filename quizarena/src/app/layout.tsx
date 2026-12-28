@@ -7,9 +7,36 @@ import { ThemeProvider } from "@/components/theme/theme-provider";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: `${siteConfig.name} — Multilingual Educational Quiz Platform`,
+  metadataBase: new URL(siteConfig.url),
+  title: {
+    default: `${siteConfig.name} — Onlayn testlar va 1v1 Arena platformasi`,
+    template: `%s | ${siteConfig.name}`,
+  },
   description:
-    "Interactive quizzes, 6,000+ English vocabulary flashcards, grammar tests, idioms, mathematics, and live competitions for teachers and students.",
+    "QuizArena — matematika, ingliz tili, fizika, biologiya va tarix fanlaridan interaktiv testlar, 6000+ lug'at kartochkalari va jonli 1v1 musobaqalar platformasi.",
+  keywords: [
+    "QuizArena",
+    "onlayn testlar",
+    "tarix testlari",
+    "matematika testlari",
+    "fizika testlari",
+    "biologiya testlari",
+    "ingliz tili testlari",
+    "quiz platform uzbek",
+  ],
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    type: "website",
+    siteName: siteConfig.name,
+    title: `${siteConfig.name} — Onlayn testlar va Arena`,
+    description:
+      "5 ta fandan minglab testlar va do'stlar bilan jonli bellashuvlar.",
+    url: siteConfig.url,
+    locale: "uz_UZ",
+  },
   icons: {
     icon: "/icon.png",
     shortcut: "/icon.png",
