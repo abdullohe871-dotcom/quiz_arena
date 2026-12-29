@@ -1,0 +1,902 @@
+[
+  {
+    "word": "cognitive dissonance",
+    "translation_uz": "kognitiv dissonans",
+    "definition_en": "mental discomfort holding two clashing beliefs",
+    "example_en": "Using 'cognitive dissonance' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«cognitive dissonance» (kognitiv dissonans) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 1
+  },
+  {
+    "word": "anchoring effect",
+    "translation_uz": "langar effekti",
+    "definition_en": "relying heavily on first number seen",
+    "example_en": "Using 'anchoring effect' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«anchoring effect» (langar effekti) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 2
+  },
+  {
+    "word": "availability heuristic",
+    "translation_uz": "mavjudlik qoidasi",
+    "definition_en": "judging likelihood by vivid easy memories",
+    "example_en": "Using 'availability heuristic' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«availability heuristic» (mavjudlik qoidasi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 3
+  },
+  {
+    "word": "loss aversion",
+    "translation_uz": "yo'qotishdan qo'rqish",
+    "definition_en": "pain of losing outweighing equal joy",
+    "example_en": "Using 'loss aversion' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«loss aversion» (yo'qotishdan qo'rqish) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 4
+  },
+  {
+    "word": "status quo bias",
+    "translation_uz": "holatni saqlash moyilligi",
+    "definition_en": "preferring current routines over uncertain change",
+    "example_en": "Using 'status quo bias' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«status quo bias» (holatni saqlash moyilligi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 5
+  },
+  {
+    "word": "sunk cost fallacy",
+    "translation_uz": "qaytmas xarajat xatosi",
+    "definition_en": "continuing losing plans fearing wasted past",
+    "example_en": "Using 'sunk cost fallacy' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«sunk cost fallacy» (qaytmas xarajat xatosi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 6
+  },
+  {
+    "word": "framing effect",
+    "translation_uz": "taqdimot effekti",
+    "definition_en": "wording choices altering how decisions feel",
+    "example_en": "Using 'framing effect' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«framing effect» (taqdimot effekti) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 7
+  },
+  {
+    "word": "halo effect",
+    "translation_uz": "halo effekti",
+    "definition_en": "one strong trait coloring overall impression",
+    "example_en": "Using 'halo effect' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«halo effect» (halo effekti) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 8
+  },
+  {
+    "word": "dunning-kruger",
+    "translation_uz": "haddan tashqari ishonch",
+    "definition_en": "novices overrating skill while experts hesitate",
+    "example_en": "Using 'dunning-kruger' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«dunning-kruger» (haddan tashqari ishonch) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 9
+  },
+  {
+    "word": "bystander effect",
+    "translation_uz": "guvohlar effekti",
+    "definition_en": "crowds lowering odds one person helps",
+    "example_en": "Using 'bystander effect' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«bystander effect» (guvohlar effekti) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 10
+  },
+  {
+    "word": "social desirability",
+    "translation_uz": "ijtimoiy maqbullik",
+    "definition_en": "answering surveys to look good publicly",
+    "example_en": "Using 'social desirability' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«social desirability» (ijtimoiy maqbullik) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 11
+  },
+  {
+    "word": "fundamental attribution",
+    "translation_uz": "asosiy xato izoh",
+    "definition_en": "blaming character instead of tough context",
+    "example_en": "Using 'fundamental attribution' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«fundamental attribution» (asosiy xato izoh) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 12
+  },
+  {
+    "word": "self-serving bias",
+    "translation_uz": "o'z foydasiga talqin",
+    "definition_en": "claiming wins while blaming luck outside",
+    "example_en": "Using 'self-serving bias' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«self-serving bias» (o'z foydasiga talqin) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 13
+  },
+  {
+    "word": "spotlight effect",
+    "translation_uz": "projektor effekti",
+    "definition_en": "assuming everyone notices tiny personal flaws",
+    "example_en": "Using 'spotlight effect' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«spotlight effect» (projektor effekti) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 14
+  },
+  {
+    "word": "recency bias",
+    "translation_uz": "yaqinlik moyilligi",
+    "definition_en": "remembering latest events louder than older",
+    "example_en": "Using 'recency bias' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«recency bias» (yaqinlik moyilligi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 15
+  },
+  {
+    "word": "primacy effect",
+    "translation_uz": "birinchilik effekti",
+    "definition_en": "recalling opening list items most clearly",
+    "example_en": "Using 'primacy effect' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«primacy effect» (birinchilik effekti) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 16
+  },
+  {
+    "word": "groupthink",
+    "translation_uz": "guruhiy fikrlash",
+    "definition_en": "desire for harmony silencing smart dissent",
+    "example_en": "Using 'groupthink' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«groupthink» (guruhiy fikrlash) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 17
+  },
+  {
+    "word": "herd behavior",
+    "translation_uz": "ommaviy ergashish",
+    "definition_en": "copying crowd choices blindly without checking",
+    "example_en": "Using 'herd behavior' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«herd behavior» (ommaviy ergashish) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 18
+  },
+  {
+    "word": "survivorship bias",
+    "translation_uz": "omon qolganlar xatosi",
+    "definition_en": "studying only winners while ignoring failures",
+    "example_en": "Using 'survivorship bias' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«survivorship bias» (omon qolganlar xatosi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 19
+  },
+  {
+    "word": "hindsight bias",
+    "translation_uz": "keyingi aql moyilligi",
+    "definition_en": "believing past surprises were obvious beforehand",
+    "example_en": "Using 'hindsight bias' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«hindsight bias» (keyingi aql moyilligi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 20
+  },
+  {
+    "word": "gambler fallacy",
+    "translation_uz": "qimorboz xatosi",
+    "definition_en": "thinking past losses guarantee next win",
+    "example_en": "Using 'gambler fallacy' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«gambler fallacy» (qimorboz xatosi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 21
+  },
+  {
+    "word": "placebo response",
+    "translation_uz": "platsebo javobi",
+    "definition_en": "real relief sparked by positive expectation",
+    "example_en": "Using 'placebo response' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«placebo response» (platsebo javobi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 22
+  },
+  {
+    "word": "nocebo effect",
+    "translation_uz": "notsebo effekti",
+    "definition_en": "real discomfort triggered by fearful warning",
+    "example_en": "Using 'nocebo effect' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«nocebo effect» (notsebo effekti) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 23
+  },
+  {
+    "word": "operant conditioning",
+    "translation_uz": "operant shartlash",
+    "definition_en": "shaping habits through rewards or penalties",
+    "example_en": "Using 'operant conditioning' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«operant conditioning» (operant shartlash) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 24
+  },
+  {
+    "word": "classical conditioning",
+    "translation_uz": "klassik shartlash",
+    "definition_en": "pairing cues until reflexes fire automatically",
+    "example_en": "Using 'classical conditioning' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«classical conditioning» (klassik shartlash) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 25
+  },
+  {
+    "word": "intermittent reward",
+    "translation_uz": "oraliq rag'bat",
+    "definition_en": "unpredictable prizes driving sticky repeat habits",
+    "example_en": "Using 'intermittent reward' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«intermittent reward» (oraliq rag'bat) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 26
+  },
+  {
+    "word": "intrinsic motivation",
+    "translation_uz": "ichki motivatsiya",
+    "definition_en": "acting for pure curiosity and joy",
+    "example_en": "Using 'intrinsic motivation' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«intrinsic motivation» (ichki motivatsiya) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 27
+  },
+  {
+    "word": "extrinsic reward",
+    "translation_uz": "tashqi rag'bat",
+    "definition_en": "working mainly for pay or trophies",
+    "example_en": "Using 'extrinsic reward' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«extrinsic reward» (tashqi rag'bat) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 28
+  },
+  {
+    "word": "flow state",
+    "translation_uz": "oqim holati",
+    "definition_en": "deep absorption where time disappears pleasantly",
+    "example_en": "Using 'flow state' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«flow state» (oqim holati) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 29
+  },
+  {
+    "word": "decision fatigue",
+    "translation_uz": "qaror charchog'i",
+    "definition_en": "worse choices after endless daily picking",
+    "example_en": "Using 'decision fatigue' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«decision fatigue» (qaror charchog'i) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 30
+  },
+  {
+    "word": "choice overload",
+    "translation_uz": "tanlov ortiqchaligi",
+    "definition_en": "too many options causing anxious paralysis",
+    "example_en": "Using 'choice overload' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«choice overload» (tanlov ortiqchaligi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 31
+  },
+  {
+    "word": "ego depletion",
+    "translation_uz": "iroda kamayishi",
+    "definition_en": "mental tiredness weakening strict self-control",
+    "example_en": "Using 'ego depletion' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«ego depletion» (iroda kamayishi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 32
+  },
+  {
+    "word": "delayed gratification",
+    "translation_uz": "kechiktirilgan qoniqish",
+    "definition_en": "skipping quick treats for bigger futures",
+    "example_en": "Using 'delayed gratification' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«delayed gratification» (kechiktirilgan qoniqish) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 33
+  },
+  {
+    "word": "fixed mindset",
+    "translation_uz": "qotib qolgan tafakkur",
+    "definition_en": "assuming intelligence never changes much",
+    "example_en": "Using 'fixed mindset' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«fixed mindset» (qotib qolgan tafakkur) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 34
+  },
+  {
+    "word": "emotional regulation",
+    "translation_uz": "hissiyotni boshqarish",
+    "definition_en": "calming anger calmly before reacting hastily",
+    "example_en": "Using 'emotional regulation' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«emotional regulation» (hissiyotni boshqarish) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 35
+  },
+  {
+    "word": "cognitive reappraisal",
+    "translation_uz": "qayta baholash",
+    "definition_en": "reframing stressful events as manageable growth",
+    "example_en": "Using 'cognitive reappraisal' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«cognitive reappraisal» (qayta baholash) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 36
+  },
+  {
+    "word": "resilience trait",
+    "translation_uz": "chidamlilik",
+    "definition_en": "bouncing back steadily after tough setbacks",
+    "example_en": "Using 'resilience trait' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«resilience trait» (chidamlilik) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 37
+  },
+  {
+    "word": "learned helplessness",
+    "translation_uz": "o'rganilgan ojizlik",
+    "definition_en": "quitting effort believing nothing ever helps",
+    "example_en": "Using 'learned helplessness' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«learned helplessness» (o'rganilgan ojizlik) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 38
+  },
+  {
+    "word": "imposter syndrome",
+    "translation_uz": "soxta shaxs sindromi",
+    "definition_en": "capable achievers fearing they fool everyone",
+    "example_en": "Using 'imposter syndrome' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«imposter syndrome» (soxta shaxs sindromi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 39
+  },
+  {
+    "word": "attachment style",
+    "translation_uz": "bog'lanish uslubi",
+    "definition_en": "early pattern shaping adult relationship trust",
+    "example_en": "Using 'attachment style' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«attachment style» (bog'lanish uslubi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 40
+  },
+  {
+    "word": "secure attachment",
+    "translation_uz": "xavfsiz bog'lanish",
+    "definition_en": "healthy balance of closeness and independence",
+    "example_en": "Using 'secure attachment' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«secure attachment» (xavfsiz bog'lanish) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 41
+  },
+  {
+    "word": "empathetic concern",
+    "translation_uz": "hamdardlik tuyg'usi",
+    "definition_en": "genuinely caring about another person's pain",
+    "example_en": "Using 'empathetic concern' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«empathetic concern» (hamdardlik tuyg'usi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 42
+  },
+  {
+    "word": "emotional contagion",
+    "translation_uz": "hissiy yuqish",
+    "definition_en": "moods spreading rapidly inside tight rooms",
+    "example_en": "Using 'emotional contagion' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«emotional contagion» (hissiy yuqish) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 43
+  },
+  {
+    "word": "mirror neuron",
+    "translation_uz": "oyna neyron",
+    "definition_en": "brain cells firing when watching actions",
+    "example_en": "Using 'mirror neuron' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«mirror neuron» (oyna neyron) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 44
+  },
+  {
+    "word": "working memory",
+    "translation_uz": "ishchi xotira",
+    "definition_en": "short mental scratchpad holding active facts",
+    "example_en": "Using 'working memory' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«working memory» (ishchi xotira) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 45
+  },
+  {
+    "word": "episodic memory",
+    "translation_uz": "epizodik xotira",
+    "definition_en": "vivid recall of lived personal events",
+    "example_en": "Using 'episodic memory' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«episodic memory» (epizodik xotira) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 46
+  },
+  {
+    "word": "procedural memory",
+    "translation_uz": "amaliy xotira",
+    "definition_en": "muscle skill riding bikes effortlessly years",
+    "example_en": "Using 'procedural memory' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«procedural memory» (amaliy xotira) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 47
+  },
+  {
+    "word": "memory consolidation",
+    "translation_uz": "xotira mustahkamlanishi",
+    "definition_en": "sleep stabilizing fragile fresh daily learning",
+    "example_en": "Using 'memory consolidation' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«memory consolidation» (xotira mustahkamlanishi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 48
+  },
+  {
+    "word": "spaced repetition",
+    "translation_uz": "oraliq takrorlash",
+    "definition_en": "reviewing flashcards at expanding day gaps",
+    "example_en": "Using 'spaced repetition' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«spaced repetition» (oraliq takrorlash) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 49
+  },
+  {
+    "word": "retrieval practice",
+    "translation_uz": "eslab ko'rish mashqi",
+    "definition_en": "self-testing boosting recall over re-reading",
+    "example_en": "Using 'retrieval practice' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«retrieval practice» (eslab ko'rish mashqi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 50
+  },
+  {
+    "word": "interleaved study",
+    "translation_uz": "aralash o'qish",
+    "definition_en": "mixing topics sharpening flexible problem solving",
+    "example_en": "Using 'interleaved study' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«interleaved study» (aralash o'qish) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 51
+  },
+  {
+    "word": "selective attention",
+    "translation_uz": "tanlovchan diqqat",
+    "definition_en": "focusing sharply while tuning out chatter",
+    "example_en": "Using 'selective attention' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«selective attention» (tanlovchan diqqat) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 52
+  },
+  {
+    "word": "task switching",
+    "translation_uz": "vazifa almashish",
+    "definition_en": "losing focus speed jumping between apps",
+    "example_en": "Using 'task switching' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«task switching» (vazifa almashish) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 53
+  },
+  {
+    "word": "cognitive flexibility",
+    "translation_uz": "fikr moslashuvchanligi",
+    "definition_en": "pivoting smoothly when rules change suddenly",
+    "example_en": "Using 'cognitive flexibility' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«cognitive flexibility» (fikr moslashuvchanligi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 54
+  },
+  {
+    "word": "inhibitory control",
+    "translation_uz": "o'zini tiyish",
+    "definition_en": "pausing impulses to stick with plans",
+    "example_en": "Using 'inhibitory control' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«inhibitory control» (o'zini tiyish) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 55
+  },
+  {
+    "word": "temporal discounting",
+    "translation_uz": "vaqt bo'yicha qadrsizlash",
+    "definition_en": "favoring tiny rewards today over later",
+    "example_en": "Using 'temporal discounting' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«temporal discounting» (vaqt bo'yicha qadrsizlash) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 56
+  },
+  {
+    "word": "hyperbolic curve",
+    "translation_uz": "egri chegirma",
+    "definition_en": "sharp preference for immediate comfort now",
+    "example_en": "Using 'hyperbolic curve' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«hyperbolic curve» (egri chegirma) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 57
+  },
+  {
+    "word": "nudge theory",
+    "translation_uz": "turtki nazariyasi",
+    "definition_en": "gentle design helping healthier daily choices",
+    "example_en": "Using 'nudge theory' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«nudge theory» (turtki nazariyasi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 58
+  },
+  {
+    "word": "default option",
+    "translation_uz": "standart tanlov",
+    "definition_en": "pre-selected choice most busy people keep",
+    "example_en": "Using 'default option' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«default option» (standart tanlov) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 59
+  },
+  {
+    "word": "mental model",
+    "translation_uz": "aqliy model",
+    "definition_en": "inner map explaining how systems work",
+    "example_en": "Using 'mental model' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«mental model» (aqliy model) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 60
+  },
+  {
+    "word": "schema structure",
+    "translation_uz": "sxema tuzilma",
+    "definition_en": "organized knowledge guiding fast pattern recognition",
+    "example_en": "Using 'schema structure' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«schema structure» (sxema tuzilma) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 61
+  },
+  {
+    "word": "heuristic shortcut",
+    "translation_uz": "evristik qisqa yo'l",
+    "definition_en": "quick rule speeding complex uncertain judgments",
+    "example_en": "Using 'heuristic shortcut' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«heuristic shortcut» (evristik qisqa yo'l) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 62
+  },
+  {
+    "word": "affect heuristic",
+    "translation_uz": "hissiy baholash",
+    "definition_en": "letting gut mood steer risk estimates",
+    "example_en": "Using 'affect heuristic' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«affect heuristic» (hissiy baholash) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 63
+  },
+  {
+    "word": "base rate neglect",
+    "translation_uz": "baza ehtimolini unutish",
+    "definition_en": "ignoring overall odds for vivid stories",
+    "example_en": "Using 'base rate neglect' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«base rate neglect» (baza ehtimolini unutish) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 64
+  },
+  {
+    "word": "regression to mean",
+    "translation_uz": "o'rtachaga qaytish",
+    "definition_en": "extreme scores drifting toward normal averages",
+    "example_en": "Using 'regression to mean' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«regression to mean» (o'rtachaga qaytish) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 65
+  },
+  {
+    "word": "false consensus",
+    "translation_uz": "soxta rozilik",
+    "definition_en": "assuming most people share our views",
+    "example_en": "Using 'false consensus' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«false consensus» (soxta rozilik) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 66
+  },
+  {
+    "word": "naïve realism",
+    "translation_uz": "sodda realizm",
+    "definition_en": "believing we alone see reality objectively",
+    "example_en": "Using 'naïve realism' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«naïve realism» (sodda realizm) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 67
+  },
+  {
+    "word": "out-group bias",
+    "translation_uz": "begona guruh moyilligi",
+    "definition_en": "favoring insiders unfairly over outsiders",
+    "example_en": "Using 'out-group bias' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«out-group bias» (begona guruh moyilligi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 68
+  },
+  {
+    "word": "stereotype threat",
+    "translation_uz": "stereotip bosimi",
+    "definition_en": "anxiety lowering scores under unfair labels",
+    "example_en": "Using 'stereotype threat' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«stereotype threat» (stereotip bosimi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 69
+  },
+  {
+    "word": "self-fulfilling prophecy",
+    "translation_uz": "o'zi amalga oshadigan bashorat",
+    "definition_en": "expectations quietly shaping the feared outcome",
+    "example_en": "Using 'self-fulfilling prophecy' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«self-fulfilling prophecy» (o'zi amalga oshadigan bashorat) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 70
+  },
+  {
+    "word": "cognitive reserve",
+    "translation_uz": "kognitiv zaxira",
+    "definition_en": "lifelong learning protecting aging brain sharpness",
+    "example_en": "Using 'cognitive reserve' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«cognitive reserve» (kognitiv zaxira) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 71
+  },
+  {
+    "word": "neuroplasticity",
+    "translation_uz": "neyroplastiklik",
+    "definition_en": "brain rewiring pathways after steady practice",
+    "example_en": "Using 'neuroplasticity' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«neuroplasticity» (neyroplastiklik) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 72
+  },
+  {
+    "word": "circadian rhythm",
+    "translation_uz": "sutkalik ritm",
+    "definition_en": "internal clock governing sleep and alertness",
+    "example_en": "Using 'circadian rhythm' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«circadian rhythm» (sutkalik ritm) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 73
+  },
+  {
+    "word": "sleep architecture",
+    "translation_uz": "uyqu tuzilishi",
+    "definition_en": "healthy cycles balancing deep and REM",
+    "example_en": "Using 'sleep architecture' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«sleep architecture» (uyqu tuzilishi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 74
+  },
+  {
+    "word": "rem sleep",
+    "translation_uz": "REM uyqusi",
+    "definition_en": "dreaming stage sharpening memory and creativity",
+    "example_en": "Using 'rem sleep' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«rem sleep» (REM uyqusi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 75
+  },
+  {
+    "word": "cortisol spike",
+    "translation_uz": "kortizol ko'tarilishi",
+    "definition_en": "stress hormone preparing quick bodily reaction",
+    "example_en": "Using 'cortisol spike' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«cortisol spike» (kortizol ko'tarilishi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 76
+  },
+  {
+    "word": "dopamine loop",
+    "translation_uz": "dopamin halqasi",
+    "definition_en": "anticipation signal motivating repeated app checks",
+    "example_en": "Using 'dopamine loop' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«dopamine loop» (dopamin halqasi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 77
+  },
+  {
+    "word": "serotonin balance",
+    "translation_uz": "serotonin muvozanati",
+    "definition_en": "steady brain chemical supporting calm mood",
+    "example_en": "Using 'serotonin balance' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«serotonin balance» (serotonin muvozanati) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 78
+  },
+  {
+    "word": "fight or flight",
+    "translation_uz": "kurash yoki qochish",
+    "definition_en": "ancient survival response to sudden threat",
+    "example_en": "Using 'fight or flight' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«fight or flight» (kurash yoki qochish) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 79
+  },
+  {
+    "word": "mindful awareness",
+    "translation_uz": "ongli diqqat",
+    "definition_en": "noticing present thoughts calmly without judging",
+    "example_en": "Using 'mindful awareness' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«mindful awareness» (ongli diqqat) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 80
+  },
+  {
+    "word": "breathing cadence",
+    "translation_uz": "nafas ritmi",
+    "definition_en": "slow exhales lowering tense heart rates",
+    "example_en": "Using 'breathing cadence' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«breathing cadence» (nafas ritmi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 81
+  },
+  {
+    "word": "behavioral cue",
+    "translation_uz": "xulq ishorasi",
+    "definition_en": "tiny trigger launching an automatic habit",
+    "example_en": "Using 'behavioral cue' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«behavioral cue» (xulq ishorasi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 82
+  },
+  {
+    "word": "habit stacking",
+    "translation_uz": "odatni ulash",
+    "definition_en": "attaching new habits onto old routines",
+    "example_en": "Using 'habit stacking' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«habit stacking» (odatni ulash) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 83
+  },
+  {
+    "word": "friction design",
+    "translation_uz": "to'siq dizayni",
+    "definition_en": "making bad habits slightly harder daily",
+    "example_en": "Using 'friction design' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«friction design» (to'siq dizayni) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 84
+  },
+  {
+    "word": "implementation intent",
+    "translation_uz": "amalga oshirish rejasi",
+    "definition_en": "if-then plan locking exact action moments",
+    "example_en": "Using 'implementation intent' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«implementation intent» (amalga oshirish rejasi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 85
+  },
+  {
+    "word": "social proof cue",
+    "translation_uz": "ijtimoiy ishora",
+    "definition_en": "looking to peers when rules feel unclear",
+    "example_en": "Using 'social proof cue' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«social proof cue» (ijtimoiy ishora) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 86
+  },
+  {
+    "word": "reciprocity norm",
+    "translation_uz": "o'zaro qaytarish",
+    "definition_en": "feeling eager returning received kindnesses promptly",
+    "example_en": "Using 'reciprocity norm' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«reciprocity norm» (o'zaro qaytarish) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 87
+  },
+  {
+    "word": "scarcity cue",
+    "translation_uz": "tanqislik signali",
+    "definition_en": "limited offers raising perceived item value",
+    "example_en": "Using 'scarcity cue' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«scarcity cue» (tanqislik signali) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 88
+  },
+  {
+    "word": "commitment bias",
+    "translation_uz": "majburiyat moyilligi",
+    "definition_en": "sticking firmly with publicly stated stances",
+    "example_en": "Using 'commitment bias' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«commitment bias» (majburiyat moyilligi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 89
+  },
+  {
+    "word": "identity habit",
+    "translation_uz": "shaxsiyat odati",
+    "definition_en": "acting consistently with who you become",
+    "example_en": "Using 'identity habit' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«identity habit» (shaxsiyat odati) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 90
+  },
+  {
+    "word": "narrative identity",
+    "translation_uz": "hikoya shaxsiyati",
+    "definition_en": "life story giving purpose and continuity",
+    "example_en": "Using 'narrative identity' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«narrative identity» (hikoya shaxsiyati) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 91
+  },
+  {
+    "word": "post-traumatic growth",
+    "translation_uz": "qiyinchilikdan o'sish",
+    "definition_en": "deeper gratitude emerging after hard survival",
+    "example_en": "Using 'post-traumatic growth' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«post-traumatic growth» (qiyinchilikdan o'sish) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 92
+  },
+  {
+    "word": "coping strategy",
+    "translation_uz": "yengish strategiyasi",
+    "definition_en": "healthy habit managing prolonged tough stress",
+    "example_en": "Using 'coping strategy' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«coping strategy» (yengish strategiyasi) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 93
+  },
+  {
+    "word": "active rumination",
+    "translation_uz": "tinimsiz o'ylash",
+    "definition_en": "looping past worries without reaching solutions",
+    "example_en": "Using 'active rumination' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«active rumination» (tinimsiz o'ylash) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 94
+  },
+  {
+    "word": "catastrophizing",
+    "translation_uz": "fojialashtirish",
+    "definition_en": "imagining worst outcomes from tiny slips",
+    "example_en": "Using 'catastrophizing' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«catastrophizing» (fojialashtirish) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 95
+  },
+  {
+    "word": "black-and-white thinking",
+    "translation_uz": "oq-qora fikrlash",
+    "definition_en": "seeing complex matters with zero middle",
+    "example_en": "Using 'black-and-white thinking' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«black-and-white thinking» (oq-qora fikrlash) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 96
+  },
+  {
+    "word": "burnout syndrome",
+    "translation_uz": "kasbiy charchoq",
+    "definition_en": "deep emotional exhaustion draining daily drive",
+    "example_en": "Using 'burnout syndrome' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«burnout syndrome» (kasbiy charchoq) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 97
+  },
+  {
+    "word": "compassion fatigue",
+    "translation_uz": "hamdardlik charchog'i",
+    "definition_en": "caring workers numbing from chronic strain",
+    "example_en": "Using 'compassion fatigue' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«compassion fatigue» (hamdardlik charchog'i) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 98
+  },
+  {
+    "word": "psychological resilience",
+    "translation_uz": "ruhiy chidam",
+    "definition_en": "steady inner poise enduring shifting storms",
+    "example_en": "Using 'psychological resilience' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«psychological resilience» (ruhiy chidam) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 99
+  },
+  {
+    "word": "cognitive bias",
+    "translation_uz": "kognitiv moyillik",
+    "definition_en": "systematic shortcut distorting rational everyday judgment",
+    "example_en": "Using 'cognitive bias' accurately brings precision to advanced writing on psychology & cognition.",
+    "example_uz": "«cognitive bias» (kognitiv moyillik) atamasini to'g'ri qo'llash psixologiya va tafakkur haqidagi akademik yozuvga aniqlik beradi.",
+    "cefr_level": "C1",
+    "sort_order": 100
+  }
+]

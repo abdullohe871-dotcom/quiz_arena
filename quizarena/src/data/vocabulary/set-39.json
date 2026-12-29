@@ -1,0 +1,902 @@
+[
+  {
+    "word": "bring up",
+    "translation_uz": "mavzu ko'tarmoq",
+    "definition_en": "mention a topic during conversation",
+    "example_en": "Knowing 'bring up' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«bring up» (mavzu ko'tarmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 1
+  },
+  {
+    "word": "call off",
+    "translation_uz": "bekor qilmoq",
+    "definition_en": "cancel a planned meeting or event",
+    "example_en": "Knowing 'call off' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«call off» (bekor qilmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 2
+  },
+  {
+    "word": "carry out",
+    "translation_uz": "amalga oshirmoq",
+    "definition_en": "complete a task or experiment",
+    "example_en": "Knowing 'carry out' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«carry out» (amalga oshirmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 3
+  },
+  {
+    "word": "catch up on",
+    "translation_uz": "yetkazib olmoq",
+    "definition_en": "learn recent news you missed",
+    "example_en": "Knowing 'catch up on' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«catch up on» (yetkazib olmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 4
+  },
+  {
+    "word": "check out on",
+    "translation_uz": "tekshirib ko'rmoq",
+    "definition_en": "verify details about a topic",
+    "example_en": "Knowing 'check out on' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«check out on» (tekshirib ko'rmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 5
+  },
+  {
+    "word": "clear up",
+    "translation_uz": "oydinlik kiritmoq",
+    "definition_en": "explain a misunderstanding clearly",
+    "example_en": "Knowing 'clear up' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«clear up» (oydinlik kiritmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 6
+  },
+  {
+    "word": "come across",
+    "translation_uz": "tasodifan uchratmoq",
+    "definition_en": "find something by pure chance",
+    "example_en": "Knowing 'come across' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«come across» (tasodifan uchratmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 7
+  },
+  {
+    "word": "come up with",
+    "translation_uz": "o'ylab topmoq",
+    "definition_en": "invent a helpful idea or plan",
+    "example_en": "Knowing 'come up with' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«come up with» (o'ylab topmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 8
+  },
+  {
+    "word": "count on",
+    "translation_uz": "ishonmoq",
+    "definition_en": "rely safely on someone's support",
+    "example_en": "Knowing 'count on' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«count on» (ishonmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 9
+  },
+  {
+    "word": "cut off",
+    "translation_uz": "uzib qo'ymoq",
+    "definition_en": "interrupt someone mid-sentence on phone",
+    "example_en": "Knowing 'cut off' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«cut off» (uzib qo'ymoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 10
+  },
+  {
+    "word": "deal with",
+    "translation_uz": "hal qilmoq",
+    "definition_en": "handle a difficult issue calmly",
+    "example_en": "Knowing 'deal with' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«deal with» (hal qilmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 11
+  },
+  {
+    "word": "drop by",
+    "translation_uz": "kirib o'tmoq",
+    "definition_en": "visit someone briefly without notice",
+    "example_en": "Knowing 'drop by' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«drop by» (kirib o'tmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 12
+  },
+  {
+    "word": "figure out",
+    "translation_uz": "tushunib yetmoq",
+    "definition_en": "solve a puzzle through careful thought",
+    "example_en": "Knowing 'figure out' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«figure out» (tushunib yetmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 13
+  },
+  {
+    "word": "follow up",
+    "translation_uz": "kuzatib bormoq",
+    "definition_en": "check progress after an earlier talk",
+    "example_en": "Knowing 'follow up' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«follow up» (kuzatib bormoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 14
+  },
+  {
+    "word": "get across",
+    "translation_uz": "yetkaza olmoq",
+    "definition_en": "communicate an idea clearly to others",
+    "example_en": "Knowing 'get across' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«get across» (yetkaza olmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 15
+  },
+  {
+    "word": "get back to",
+    "translation_uz": "qayta aloqaga chiqmoq",
+    "definition_en": "reply to someone later with details",
+    "example_en": "Knowing 'get back to' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«get back to» (qayta aloqaga chiqmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 16
+  },
+  {
+    "word": "get through to",
+    "translation_uz": "bog'lanmoq",
+    "definition_en": "reach someone successfully by phone",
+    "example_en": "Knowing 'get through to' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«get through to» (bog'lanmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 17
+  },
+  {
+    "word": "give away",
+    "translation_uz": "sirni oshkor qilmoq",
+    "definition_en": "reveal a secret or donate freely",
+    "example_en": "Knowing 'give away' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«give away» (sirni oshkor qilmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 18
+  },
+  {
+    "word": "go ahead",
+    "translation_uz": "boshlayvermoq",
+    "definition_en": "proceed with permission to start",
+    "example_en": "Knowing 'go ahead' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«go ahead» (boshlayvermoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 19
+  },
+  {
+    "word": "go over",
+    "translation_uz": "ko'rib chiqmoq",
+    "definition_en": "review notes carefully from start",
+    "example_en": "Knowing 'go over' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«go over» (ko'rib chiqmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 20
+  },
+  {
+    "word": "go through",
+    "translation_uz": "boshdan kechirmoq",
+    "definition_en": "experience a hard period or inspect",
+    "example_en": "Knowing 'go through' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«go through» (boshdan kechirmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 21
+  },
+  {
+    "word": "hand out",
+    "translation_uz": "tarqatmoq",
+    "definition_en": "give sheets or leaflets to people",
+    "example_en": "Knowing 'hand out' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«hand out» (tarqatmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 22
+  },
+  {
+    "word": "hear from",
+    "translation_uz": "xabar olmoq",
+    "definition_en": "receive news or email from someone",
+    "example_en": "Knowing 'hear from' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«hear from» (xabar olmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 23
+  },
+  {
+    "word": "hold back",
+    "translation_uz": "ushlab turmoq",
+    "definition_en": "keep feelings or tears hidden inside",
+    "example_en": "Knowing 'hold back' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«hold back» (ushlab turmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 24
+  },
+  {
+    "word": "join in",
+    "translation_uz": "qo'shilmoq",
+    "definition_en": "participate actively in a group game",
+    "example_en": "Knowing 'join in' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«join in» (qo'shilmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 25
+  },
+  {
+    "word": "keep back",
+    "translation_uz": "saqlab qo'ymoq",
+    "definition_en": "withhold extra money or information",
+    "example_en": "Knowing 'keep back' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«keep back» (saqlab qo'ymoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 26
+  },
+  {
+    "word": "lay off",
+    "translation_uz": "ishdan bo'shatmoq",
+    "definition_en": "dismiss staff to reduce company costs",
+    "example_en": "Knowing 'lay off' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«lay off» (ishdan bo'shatmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 27
+  },
+  {
+    "word": "lead to",
+    "translation_uz": "olib kelmoq",
+    "definition_en": "cause a particular result or outcome",
+    "example_en": "Knowing 'lead to' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«lead to» (olib kelmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 28
+  },
+  {
+    "word": "leave behind",
+    "translation_uz": "qoldirib ketmoq",
+    "definition_en": "forget to take something with you",
+    "example_en": "Knowing 'leave behind' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«leave behind» (qoldirib ketmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 29
+  },
+  {
+    "word": "let down",
+    "translation_uz": "umidni puchga chiqarmoq",
+    "definition_en": "disappoint someone who trusted you",
+    "example_en": "Knowing 'let down' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«let down» (umidni puchga chiqarmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 30
+  },
+  {
+    "word": "look into",
+    "translation_uz": "tekshirmoq",
+    "definition_en": "investigate facts behind a complaint",
+    "example_en": "Knowing 'look into' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«look into» (tekshirmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 31
+  },
+  {
+    "word": "look up to",
+    "translation_uz": "hurmat qilmoq",
+    "definition_en": "admire and respect an older role model",
+    "example_en": "Knowing 'look up to' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«look up to» (hurmat qilmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 32
+  },
+  {
+    "word": "look down on",
+    "translation_uz": "mensimaslik",
+    "definition_en": "think less of another person unfairly",
+    "example_en": "Knowing 'look down on' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«look down on» (mensimaslik) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 33
+  },
+  {
+    "word": "make out",
+    "translation_uz": "farqlamoq",
+    "definition_en": "manage to hear or see faintly",
+    "example_en": "Knowing 'make out' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«make out» (farqlamoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 34
+  },
+  {
+    "word": "mix up",
+    "translation_uz": "aralashtirib yubormoq",
+    "definition_en": "confuse two similar names or items",
+    "example_en": "Knowing 'mix up' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«mix up» (aralashtirib yubormoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 35
+  },
+  {
+    "word": "narrow down",
+    "translation_uz": "toraytirmoq",
+    "definition_en": "reduce choices to the very best",
+    "example_en": "Knowing 'narrow down' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«narrow down» (toraytirmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 36
+  },
+  {
+    "word": "open up",
+    "translation_uz": "dilini ochmoq",
+    "definition_en": "share honest private thoughts freely",
+    "example_en": "Knowing 'open up' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«open up» (dilini ochmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 37
+  },
+  {
+    "word": "pass on",
+    "translation_uz": "uzatmoq",
+    "definition_en": "forward a message to another person",
+    "example_en": "Knowing 'pass on' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«pass on» (uzatmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 38
+  },
+  {
+    "word": "pay off",
+    "translation_uz": "o'zini oqlamoq",
+    "definition_en": "bring success after long hard effort",
+    "example_en": "Knowing 'pay off' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«pay off» (o'zini oqlamoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 39
+  },
+  {
+    "word": "phase out",
+    "translation_uz": "asta tugatmoq",
+    "definition_en": "stop using something slowly over time",
+    "example_en": "Knowing 'phase out' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«phase out» (asta tugatmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 40
+  },
+  {
+    "word": "pick on",
+    "translation_uz": "xafa qilmoq",
+    "definition_en": "treat one person unfairly repeatedly",
+    "example_en": "Knowing 'pick on' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«pick on» (xafa qilmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 41
+  },
+  {
+    "word": "play down",
+    "translation_uz": "kamaytirib ko'rsatmoq",
+    "definition_en": "make a problem seem less serious",
+    "example_en": "Knowing 'play down' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«play down» (kamaytirib ko'rsatmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 42
+  },
+  {
+    "word": "pull off",
+    "translation_uz": "uddalamoq",
+    "definition_en": "succeed in doing something very hard",
+    "example_en": "Knowing 'pull off' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«pull off» (uddalamoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 43
+  },
+  {
+    "word": "put across",
+    "translation_uz": "tushuntirib bermoq",
+    "definition_en": "express thoughts clearly in speech",
+    "example_en": "Knowing 'put across' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«put across» (tushuntirib bermoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 44
+  },
+  {
+    "word": "put forward",
+    "translation_uz": "taklif qilmoq",
+    "definition_en": "suggest a plan for team review",
+    "example_en": "Knowing 'put forward' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«put forward» (taklif qilmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 45
+  },
+  {
+    "word": "put off",
+    "translation_uz": "kechiktirmoq",
+    "definition_en": "delay doing a task until later",
+    "example_en": "Knowing 'put off' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«put off» (kechiktirmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 46
+  },
+  {
+    "word": "put up with",
+    "translation_uz": "chidamoq",
+    "definition_en": "tolerate annoying noise or behavior",
+    "example_en": "Knowing 'put up with' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«put up with» (chidamoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 47
+  },
+  {
+    "word": "read through",
+    "translation_uz": "boshidan o'qib chiqmoq",
+    "definition_en": "read an entire text carefully",
+    "example_en": "Knowing 'read through' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«read through» (boshidan o'qib chiqmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 48
+  },
+  {
+    "word": "reach out",
+    "translation_uz": "aloqaga chiqmoq",
+    "definition_en": "contact someone to offer or ask help",
+    "example_en": "Knowing 'reach out' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«reach out» (aloqaga chiqmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 49
+  },
+  {
+    "word": "refer back to",
+    "translation_uz": "qayta murojaat qilmoq",
+    "definition_en": "look again at an earlier page",
+    "example_en": "Knowing 'refer back to' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«refer back to» (qayta murojaat qilmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 50
+  },
+  {
+    "word": "rule out",
+    "translation_uz": "istisno qilmoq",
+    "definition_en": "decide an option is completely impossible",
+    "example_en": "Knowing 'rule out' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«rule out» (istisno qilmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 51
+  },
+  {
+    "word": "run into",
+    "translation_uz": "duch kelmoq",
+    "definition_en": "meet an old friend unexpectedly",
+    "example_en": "Knowing 'run into' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«run into» (duch kelmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 52
+  },
+  {
+    "word": "run through",
+    "translation_uz": "tez ko'zdan kechirmoq",
+    "definition_en": "rehearse or review steps rapidly",
+    "example_en": "Knowing 'run through' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«run through» (tez ko'zdan kechirmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 53
+  },
+  {
+    "word": "see off",
+    "translation_uz": "kuzatib qo'ymoq",
+    "definition_en": "say goodbye at an airport or station",
+    "example_en": "Knowing 'see off' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«see off» (kuzatib qo'ymoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 54
+  },
+  {
+    "word": "sell out",
+    "translation_uz": "sotilib ketmoq",
+    "definition_en": "have zero tickets or stock remaining",
+    "example_en": "Knowing 'sell out' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«sell out» (sotilib ketmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 55
+  },
+  {
+    "word": "send back",
+    "translation_uz": "qaytarib yubormoq",
+    "definition_en": "return a damaged product to sender",
+    "example_en": "Knowing 'send back' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«send back» (qaytarib yubormoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 56
+  },
+  {
+    "word": "set aside",
+    "translation_uz": "chetga olib qo'ymoq",
+    "definition_en": "reserve time or money for a goal",
+    "example_en": "Knowing 'set aside' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«set aside» (chetga olib qo'ymoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 57
+  },
+  {
+    "word": "set back",
+    "translation_uz": "orqaga surmoq",
+    "definition_en": "delay progress or cost unexpected money",
+    "example_en": "Knowing 'set back' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«set back» (orqaga surmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 58
+  },
+  {
+    "word": "settle down",
+    "translation_uz": "tinchlanib yashamoq",
+    "definition_en": "begin living a calm stable life",
+    "example_en": "Knowing 'settle down' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«settle down» (tinchlanib yashamoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 59
+  },
+  {
+    "word": "show off",
+    "translation_uz": "maqtanmoq",
+    "definition_en": "display skills proudly to impress others",
+    "example_en": "Knowing 'show off' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«show off» (maqtanmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 60
+  },
+  {
+    "word": "shut down",
+    "translation_uz": "yopib qo'ymoq",
+    "definition_en": "close a business or power off computers",
+    "example_en": "Knowing 'shut down' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«shut down» (yopib qo'ymoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 61
+  },
+  {
+    "word": "sign off",
+    "translation_uz": "yakunlamoq",
+    "definition_en": "approve work formally before ending",
+    "example_en": "Knowing 'sign off' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«sign off» (yakunlamoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 62
+  },
+  {
+    "word": "speak out",
+    "translation_uz": "ochiq gapirmoq",
+    "definition_en": "express an opinion publicly and bravely",
+    "example_en": "Knowing 'speak out' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«speak out» (ochiq gapirmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 63
+  },
+  {
+    "word": "stand by",
+    "translation_uz": "qo'llab-quvvatlamoq",
+    "definition_en": "stay loyal and ready to help",
+    "example_en": "Knowing 'stand by' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«stand by» (qo'llab-quvvatlamoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 64
+  },
+  {
+    "word": "stand for",
+    "translation_uz": "anglatmoq",
+    "definition_en": "represent a meaning or abbreviation",
+    "example_en": "Knowing 'stand for' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«stand for» (anglatmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 65
+  },
+  {
+    "word": "stand out",
+    "translation_uz": "ajralib turmoq",
+    "definition_en": "be much better or clearer than others",
+    "example_en": "Knowing 'stand out' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«stand out» (ajralib turmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 66
+  },
+  {
+    "word": "step down",
+    "translation_uz": "iste'foga chiqmoq",
+    "definition_en": "resign from an important leadership role",
+    "example_en": "Knowing 'step down' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«step down» (iste'foga chiqmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 67
+  },
+  {
+    "word": "step up",
+    "translation_uz": "mas'uliyat olmoq",
+    "definition_en": "increase effort to meet a challenge",
+    "example_en": "Knowing 'step up' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«step up» (mas'uliyat olmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 68
+  },
+  {
+    "word": "stick to",
+    "translation_uz": "rioya qilmoq",
+    "definition_en": "continue following one plan strictly",
+    "example_en": "Knowing 'stick to' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«stick to» (rioya qilmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 69
+  },
+  {
+    "word": "sum up",
+    "translation_uz": "xulosa qilmoq",
+    "definition_en": "state the main points briefly",
+    "example_en": "Knowing 'sum up' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«sum up» (xulosa qilmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 70
+  },
+  {
+    "word": "take after",
+    "translation_uz": "o'xshamoq",
+    "definition_en": "resemble a parent in looks or habit",
+    "example_en": "Knowing 'take after' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«take after» (o'xshamoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 71
+  },
+  {
+    "word": "take back",
+    "translation_uz": "so'zini qaytarib olmoq",
+    "definition_en": "admit a comment was wrong earlier",
+    "example_en": "Knowing 'take back' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«take back» (so'zini qaytarib olmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 72
+  },
+  {
+    "word": "take over",
+    "translation_uz": "boshqaruvni olmoq",
+    "definition_en": "assume control of a job or project",
+    "example_en": "Knowing 'take over' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«take over» (boshqaruvni olmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 73
+  },
+  {
+    "word": "talk over",
+    "translation_uz": "muhokama qilmoq",
+    "definition_en": "discuss an issue calmly together",
+    "example_en": "Knowing 'talk over' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«talk over» (muhokama qilmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 74
+  },
+  {
+    "word": "tear up",
+    "translation_uz": "yirtib tashlamoq",
+    "definition_en": "rip paper into many tiny pieces",
+    "example_en": "Knowing 'tear up' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«tear up» (yirtib tashlamoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 75
+  },
+  {
+    "word": "think over",
+    "translation_uz": "o'ylab ko'rmoq",
+    "definition_en": "consider a choice carefully before deciding",
+    "example_en": "Knowing 'think over' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«think over» (o'ylab ko'rmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 76
+  },
+  {
+    "word": "think through",
+    "translation_uz": "puxta o'ylamoq",
+    "definition_en": "analyze every detail of a plan",
+    "example_en": "Knowing 'think through' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«think through» (puxta o'ylamoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 77
+  },
+  {
+    "word": "throw out",
+    "translation_uz": "chiqarib tashlamoq",
+    "definition_en": "discard broken items into garbage",
+    "example_en": "Knowing 'throw out' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«throw out» (chiqarib tashlamoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 78
+  },
+  {
+    "word": "touch on",
+    "translation_uz": "qisqa to'xtalmoq",
+    "definition_en": "mention a subject briefly in speech",
+    "example_en": "Knowing 'touch on' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«touch on» (qisqa to'xtalmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 79
+  },
+  {
+    "word": "try out",
+    "translation_uz": "sinab ko'rmoq",
+    "definition_en": "test something new to see quality",
+    "example_en": "Knowing 'try out' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«try out» (sinab ko'rmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 80
+  },
+  {
+    "word": "turn out",
+    "translation_uz": "ma'lum bo'lmoq",
+    "definition_en": "end in a surprising final result",
+    "example_en": "Knowing 'turn out' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«turn out» (ma'lum bo'lmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 81
+  },
+  {
+    "word": "turn over",
+    "translation_uz": "aylantirib qo'ymoq",
+    "definition_en": "flip a page or card upside down",
+    "example_en": "Knowing 'turn over' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«turn over» (aylantirib qo'ymoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 82
+  },
+  {
+    "word": "use up",
+    "translation_uz": "ishlatib tugatmoq",
+    "definition_en": "finish the whole supply of something",
+    "example_en": "Knowing 'use up' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«use up» (ishlatib tugatmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 83
+  },
+  {
+    "word": "weigh up",
+    "translation_uz": "taroziga solmoq",
+    "definition_en": "compare pros and cons thoughtfully",
+    "example_en": "Knowing 'weigh up' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«weigh up» (taroziga solmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 84
+  },
+  {
+    "word": "win over",
+    "translation_uz": "ishonchini qozonmoq",
+    "definition_en": "persuade others to support your view",
+    "example_en": "Knowing 'win over' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«win over» (ishonchini qozonmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 85
+  },
+  {
+    "word": "wind up",
+    "translation_uz": "yakuniga yetkazmoq",
+    "definition_en": "gradually finish a meeting or event",
+    "example_en": "Knowing 'wind up' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«wind up» (yakuniga yetkazmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 86
+  },
+  {
+    "word": "work out well",
+    "translation_uz": "yaxshi natija bermoq",
+    "definition_en": "turn out successfully as planned",
+    "example_en": "Knowing 'work out well' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«work out well» (yaxshi natija bermoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 87
+  },
+  {
+    "word": "wrap up",
+    "translation_uz": "tugatmoq",
+    "definition_en": "bring a talk or project to completion",
+    "example_en": "Knowing 'wrap up' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«wrap up» (tugatmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 88
+  },
+  {
+    "word": "write back",
+    "translation_uz": "javob yozmoq",
+    "definition_en": "reply to a letter or email",
+    "example_en": "Knowing 'write back' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«write back» (javob yozmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 89
+  },
+  {
+    "word": "write up",
+    "translation_uz": "rasmiy yozib chiqmoq",
+    "definition_en": "prepare a neat full written report",
+    "example_en": "Knowing 'write up' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«write up» (rasmiy yozib chiqmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 90
+  },
+  {
+    "word": "back up",
+    "translation_uz": "zaxira nusxa olmoq",
+    "definition_en": "copy files safely or support someone",
+    "example_en": "Knowing 'back up' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«back up» (zaxira nusxa olmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 91
+  },
+  {
+    "word": "blow up",
+    "translation_uz": "portlamoq",
+    "definition_en": "explode or lose temper suddenly",
+    "example_en": "Knowing 'blow up' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«blow up» (portlamoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 92
+  },
+  {
+    "word": "brush up on",
+    "translation_uz": "takrorlab yangilamoq",
+    "definition_en": "refresh rusty skills before using them",
+    "example_en": "Knowing 'brush up on' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«brush up on» (takrorlab yangilamoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 93
+  },
+  {
+    "word": "bump into",
+    "translation_uz": "tasodifan ko'rib qolmoq",
+    "definition_en": "meet a familiar person unexpectedly",
+    "example_en": "Knowing 'bump into' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«bump into» (tasodifan ko'rib qolmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 94
+  },
+  {
+    "word": "chip in",
+    "translation_uz": "hissa qo'shmoq",
+    "definition_en": "contribute money toward a group gift",
+    "example_en": "Knowing 'chip in' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«chip in» (hissa qo'shmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 95
+  },
+  {
+    "word": "dive into",
+    "translation_uz": "chuqur kirishmoq",
+    "definition_en": "begin studying a topic with energy",
+    "example_en": "Knowing 'dive into' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«dive into» (chuqur kirishmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 96
+  },
+  {
+    "word": "ease off",
+    "translation_uz": "sekinlashmoq",
+    "definition_en": "become less intense like heavy rain",
+    "example_en": "Knowing 'ease off' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«ease off» (sekinlashmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 97
+  },
+  {
+    "word": "fade away",
+    "translation_uz": "asta yo'qolmoq",
+    "definition_en": "disappear slowly like distant sound",
+    "example_en": "Knowing 'fade away' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«fade away» (asta yo'qolmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 98
+  },
+  {
+    "word": "iron out",
+    "translation_uz": "bartaraf etmoq",
+    "definition_en": "resolve small final differences neatly",
+    "example_en": "Knowing 'iron out' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«iron out» (bartaraf etmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 99
+  },
+  {
+    "word": "map out",
+    "translation_uz": "reja chizmoq",
+    "definition_en": "plan future steps clearly in detail",
+    "example_en": "Knowing 'map out' helps you express ideas clearly about daily communication phrasal verbs.",
+    "example_uz": "«map out» (reja chizmoq) so'zini bilish muloqot frazali fe'llari haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 100
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "word": "offshore wind",
+    "translation_uz": "dengiz shamol stansiyasi",
+    "definition_en": "turbines anchored out in breezy ocean waters",
+    "example_en": "In discussions about renewable energy & green tech, 'offshore wind' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «offshore wind» (dengiz shamol stansiyasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 1
+  },
+  {
+    "word": "photovoltaic cell",
+    "translation_uz": "fotoelement",
+    "definition_en": "silicon chip turning photons into electric flow",
+    "example_en": "In discussions about renewable energy & green tech, 'photovoltaic cell' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «photovoltaic cell» (fotoelement) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 2
+  },
+  {
+    "word": "rooftop solar",
+    "translation_uz": "tom quyosh paneli",
+    "definition_en": "home panels cutting monthly utility bills",
+    "example_en": "In discussions about renewable energy & green tech, 'rooftop solar' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «rooftop solar» (tom quyosh paneli) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 3
+  },
+  {
+    "word": "geothermal plant",
+    "translation_uz": "geotermal stansiya",
+    "definition_en": "station tapping underground volcanic rock heat",
+    "example_en": "In discussions about renewable energy & green tech, 'geothermal plant' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «geothermal plant» (geotermal stansiya) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 4
+  },
+  {
+    "word": "hydroelectric dam",
+    "translation_uz": "gidroelektr to'g'oni",
+    "definition_en": "river water spinning giant clean turbines",
+    "example_en": "In discussions about renewable energy & green tech, 'hydroelectric dam' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «hydroelectric dam» (gidroelektr to'g'oni) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 5
+  },
+  {
+    "word": "tidal energy",
+    "translation_uz": "suv ko'tarilish energiyasi",
+    "definition_en": "harnessing steady ocean tide currents daily",
+    "example_en": "In discussions about renewable energy & green tech, 'tidal energy' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «tidal energy» (suv ko'tarilish energiyasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 6
+  },
+  {
+    "word": "wave generator",
+    "translation_uz": "to'lqin generatori",
+    "definition_en": "floating device capturing rolling sea motion",
+    "example_en": "In discussions about renewable energy & green tech, 'wave generator' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «wave generator» (to'lqin generatori) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 7
+  },
+  {
+    "word": "biomass fuel",
+    "translation_uz": "biomassa yoqilg'isi",
+    "definition_en": "plant waste burned cleanly for heat",
+    "example_en": "In discussions about renewable energy & green tech, 'biomass fuel' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «biomass fuel» (biomassa yoqilg'isi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 8
+  },
+  {
+    "word": "biogas digester",
+    "translation_uz": "biogaz qurilmasi",
+    "definition_en": "sealed tank turning manure into cooking gas",
+    "example_en": "In discussions about renewable energy & green tech, 'biogas digester' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «biogas digester» (biogaz qurilmasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 9
+  },
+  {
+    "word": "green hydrogen",
+    "translation_uz": "yashil vodorod",
+    "definition_en": "clean fuel split using renewable electricity",
+    "example_en": "In discussions about renewable energy & green tech, 'green hydrogen' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «green hydrogen» (yashil vodorod) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 10
+  },
+  {
+    "word": "fuel cell",
+    "translation_uz": "yonilg'i elementi",
+    "definition_en": "device combining hydrogen and oxygen cleanly",
+    "example_en": "In discussions about renewable energy & green tech, 'fuel cell' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «fuel cell» (yonilg'i elementi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 11
+  },
+  {
+    "word": "battery storage",
+    "translation_uz": "batareya ombori",
+    "definition_en": "giant packs saving extra daytime solar power",
+    "example_en": "In discussions about renewable energy & green tech, 'battery storage' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «battery storage» (batareya ombori) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 12
+  },
+  {
+    "word": "lithium ion",
+    "translation_uz": "litiy-ion batareya",
+    "definition_en": "rechargeable cell powering phones and EVs",
+    "example_en": "In discussions about renewable energy & green tech, 'lithium ion' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «lithium ion» (litiy-ion batareya) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 13
+  },
+  {
+    "word": "smart grid",
+    "translation_uz": "aqlli elektr tarmog'i",
+    "definition_en": "digital network balancing supply and peak demand",
+    "example_en": "In discussions about renewable energy & green tech, 'smart grid' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «smart grid» (aqlli elektr tarmog'i) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 14
+  },
+  {
+    "word": "grid resilience",
+    "translation_uz": "tarmoq barqarorligi",
+    "definition_en": "ability staying powered during fierce storms",
+    "example_en": "In discussions about renewable energy & green tech, 'grid resilience' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «grid resilience» (tarmoq barqarorligi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 15
+  },
+  {
+    "word": "net zero",
+    "translation_uz": "nol emissiya",
+    "definition_en": "balancing emitted carbon with equal removal",
+    "example_en": "In discussions about renewable energy & green tech, 'net zero' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «net zero» (nol emissiya) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 16
+  },
+  {
+    "word": "carbon neutral",
+    "translation_uz": "uglerod neytral",
+    "definition_en": "activities adding zero net warming gases",
+    "example_en": "In discussions about renewable energy & green tech, 'carbon neutral' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «carbon neutral» (uglerod neytral) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 17
+  },
+  {
+    "word": "carbon credit",
+    "translation_uz": "uglerod krediti",
+    "definition_en": "tradable permit funding verified forest protection",
+    "example_en": "In discussions about renewable energy & green tech, 'carbon credit' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «carbon credit» (uglerod krediti) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 18
+  },
+  {
+    "word": "carbon tax",
+    "translation_uz": "uglerod solig'i",
+    "definition_en": "fee discouraging heavy fossil fuel burning",
+    "example_en": "In discussions about renewable energy & green tech, 'carbon tax' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «carbon tax» (uglerod solig'i) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 19
+  },
+  {
+    "word": "cap and trade",
+    "translation_uz": "emissiya kvotasi",
+    "definition_en": "market limiting total allowed industrial smoke",
+    "example_en": "In discussions about renewable energy & green tech, 'cap and trade' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «cap and trade» (emissiya kvotasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 20
+  },
+  {
+    "word": "greenhouse gas",
+    "translation_uz": "issiqxona gazi",
+    "definition_en": "heat-trapping gases warming Earth's thin sky",
+    "example_en": "In discussions about renewable energy & green tech, 'greenhouse gas' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «greenhouse gas» (issiqxona gazi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 21
+  },
+  {
+    "word": "methane leak",
+    "translation_uz": "metan sizib chiqishi",
+    "definition_en": "potent warming gas escaping old pipelines",
+    "example_en": "In discussions about renewable energy & green tech, 'methane leak' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «methane leak» (metan sizib chiqishi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 22
+  },
+  {
+    "word": "coal phase-out",
+    "translation_uz": "ko'mirdan voz kechish",
+    "definition_en": "gradually closing dirty coal power stations",
+    "example_en": "In discussions about renewable energy & green tech, 'coal phase-out' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «coal phase-out» (ko'mirdan voz kechish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 23
+  },
+  {
+    "word": "energy audit",
+    "translation_uz": "energiya auditi",
+    "definition_en": "inspecting homes to find wasted heat",
+    "example_en": "In discussions about renewable energy & green tech, 'energy audit' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «energy audit» (energiya auditi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 24
+  },
+  {
+    "word": "thermal insulation",
+    "translation_uz": "issiqlik izolyatsiyasi",
+    "definition_en": "wall foam keeping rooms warm in winter",
+    "example_en": "In discussions about renewable energy & green tech, 'thermal insulation' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «thermal insulation» (issiqlik izolyatsiyasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 25
+  },
+  {
+    "word": "double glazing",
+    "translation_uz": "ikki qavat oyna",
+    "definition_en": "twin glass panes sealing out cold drafts",
+    "example_en": "In discussions about renewable energy & green tech, 'double glazing' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «double glazing» (ikki qavat oyna) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 26
+  },
+  {
+    "word": "heat pump",
+    "translation_uz": "issiqlik nasosi",
+    "definition_en": "efficient unit moving warmth inside or out",
+    "example_en": "In discussions about renewable energy & green tech, 'heat pump' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «heat pump» (issiqlik nasosi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 27
+  },
+  {
+    "word": "led lighting",
+    "translation_uz": "LED yoritish",
+    "definition_en": "long-life bulbs using tiny electric wattage",
+    "example_en": "In discussions about renewable energy & green tech, 'led lighting' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «led lighting» (LED yoritish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 28
+  },
+  {
+    "word": "motion sensor",
+    "translation_uz": "harakat datchigi",
+    "definition_en": "switch turning hallway lights off when empty",
+    "example_en": "In discussions about renewable energy & green tech, 'motion sensor' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «motion sensor» (harakat datchigi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 29
+  },
+  {
+    "word": "smart thermostat",
+    "translation_uz": "aqlli termostat",
+    "definition_en": "device learning schedules to save heating",
+    "example_en": "In discussions about renewable energy & green tech, 'smart thermostat' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «smart thermostat» (aqlli termostat) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 30
+  },
+  {
+    "word": "passive house",
+    "translation_uz": "passiv uy",
+    "definition_en": "tightly insulated home needing minimal heating",
+    "example_en": "In discussions about renewable energy & green tech, 'passive house' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «passive house» (passiv uy) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 31
+  },
+  {
+    "word": "green roof",
+    "translation_uz": "yashil tom",
+    "definition_en": "planted garden cooling hot city rooftops",
+    "example_en": "In discussions about renewable energy & green tech, 'green roof' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «green roof» (yashil tom) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 32
+  },
+  {
+    "word": "rainwater harvest",
+    "translation_uz": "yomg'ir suvini yig'ish",
+    "definition_en": "collecting roof runoff to water gardens",
+    "example_en": "In discussions about renewable energy & green tech, 'rainwater harvest' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «rainwater harvest» (yomg'ir suvini yig'ish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 33
+  },
+  {
+    "word": "greywater reuse",
+    "translation_uz": "qayta ishlangan suv",
+    "definition_en": "reusing sink water safely for lawns",
+    "example_en": "In discussions about renewable energy & green tech, 'greywater reuse' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «greywater reuse» (qayta ishlangan suv) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 34
+  },
+  {
+    "word": "water desalination",
+    "translation_uz": "suvni chuchuklashtirish",
+    "definition_en": "removing salt making seawater safe to drink",
+    "example_en": "In discussions about renewable energy & green tech, 'water desalination' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «water desalination» (suvni chuchuklashtirish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 35
+  },
+  {
+    "word": "circular economy",
+    "translation_uz": "aylanma iqtisodiyot",
+    "definition_en": "reusing materials instead of landfill dumping",
+    "example_en": "In discussions about renewable energy & green tech, 'circular economy' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «circular economy» (aylanma iqtisodiyot) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 36
+  },
+  {
+    "word": "zero waste",
+    "translation_uz": "chiqindisiz hayot",
+    "definition_en": "designing goods eliminating single-use trash",
+    "example_en": "In discussions about renewable energy & green tech, 'zero waste' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «zero waste» (chiqindisiz hayot) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 37
+  },
+  {
+    "word": "single-use plastic",
+    "translation_uz": "bir martalik plastik",
+    "definition_en": "throwaway bags choking rivers and oceans",
+    "example_en": "In discussions about renewable energy & green tech, 'single-use plastic' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «single-use plastic» (bir martalik plastik) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 38
+  },
+  {
+    "word": "compostable bag",
+    "translation_uz": "chiruvchi paket",
+    "definition_en": "plant-made sack breaking down cleanly outdoors",
+    "example_en": "In discussions about renewable energy & green tech, 'compostable bag' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «compostable bag» (chiruvchi paket) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 39
+  },
+  {
+    "word": "e-waste recycling",
+    "translation_uz": "elektron chiqindi qayta ishlash",
+    "definition_en": "recovering gold and copper from old phones",
+    "example_en": "In discussions about renewable energy & green tech, 'e-waste recycling' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «e-waste recycling» (elektron chiqindi qayta ishlash) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 40
+  },
+  {
+    "word": "upcycling",
+    "translation_uz": "qayta yaratish",
+    "definition_en": "turning old scraps into higher-value crafts",
+    "example_en": "In discussions about renewable energy & green tech, 'upcycling' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «upcycling» (qayta yaratish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 41
+  },
+  {
+    "word": "repair cafe",
+    "translation_uz": "ta'mirlash kafesi",
+    "definition_en": "community spot fixing broken toasters free",
+    "example_en": "In discussions about renewable energy & green tech, 'repair cafe' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «repair cafe» (ta'mirlash kafesi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 42
+  },
+  {
+    "word": "right to repair",
+    "translation_uz": "ta'mirlash huquqi",
+    "definition_en": "laws letting buyers fix their own gadgets",
+    "example_en": "In discussions about renewable energy & green tech, 'right to repair' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «right to repair» (ta'mirlash huquqi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 43
+  },
+  {
+    "word": "electric vehicle",
+    "translation_uz": "elektr avtomobil",
+    "definition_en": "quiet car driven purely by rechargeable batteries",
+    "example_en": "In discussions about renewable energy & green tech, 'electric vehicle' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «electric vehicle» (elektr avtomobil) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 44
+  },
+  {
+    "word": "fast charger",
+    "translation_uz": "tez quvvatlagich",
+    "definition_en": "highway station refilling EVs in minutes",
+    "example_en": "In discussions about renewable energy & green tech, 'fast charger' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «fast charger» (tez quvvatlagich) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 45
+  },
+  {
+    "word": "range anxiety",
+    "translation_uz": "masofa xavotiri",
+    "definition_en": "worry running out of battery mid-trip",
+    "example_en": "In discussions about renewable energy & green tech, 'range anxiety' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «range anxiety» (masofa xavotiri) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 46
+  },
+  {
+    "word": "regenerative brake",
+    "translation_uz": "qayta tiklovchi tormoz",
+    "definition_en": "slowing wheels to refill EV batteries",
+    "example_en": "In discussions about renewable energy & green tech, 'regenerative brake' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «regenerative brake» (qayta tiklovchi tormoz) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 47
+  },
+  {
+    "word": "bike share",
+    "translation_uz": "velosiped ijarasi",
+    "definition_en": "city racks renting bikes for short hops",
+    "example_en": "In discussions about renewable energy & green tech, 'bike share' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «bike share» (velosiped ijarasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 48
+  },
+  {
+    "word": "carpool lane",
+    "translation_uz": "hamrohlik yo'lagi",
+    "definition_en": "highway lane reserved for shared cars",
+    "example_en": "In discussions about renewable energy & green tech, 'carpool lane' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «carpool lane» (hamrohlik yo'lagi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 49
+  },
+  {
+    "word": "public transit",
+    "translation_uz": "jamoat transporti",
+    "definition_en": "clean electric buses and metro trains",
+    "example_en": "In discussions about renewable energy & green tech, 'public transit' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «public transit» (jamoat transporti) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 50
+  },
+  {
+    "word": "urban forest",
+    "translation_uz": "shahar o'rmoni",
+    "definition_en": "planted parks cooling hot concrete streets",
+    "example_en": "In discussions about renewable energy & green tech, 'urban forest' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «urban forest» (shahar o'rmoni) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 51
+  },
+  {
+    "word": "agroforestry",
+    "translation_uz": "agroo'rmonchilik",
+    "definition_en": "growing shade trees beside farm crops",
+    "example_en": "In discussions about renewable energy & green tech, 'agroforestry' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «agroforestry» (agroo'rmonchilik) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 52
+  },
+  {
+    "word": "soil health",
+    "translation_uz": "tuproq salomatligi",
+    "definition_en": "rich organic matter holding carbon and water",
+    "example_en": "In discussions about renewable energy & green tech, 'soil health' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «soil health» (tuproq salomatligi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 53
+  },
+  {
+    "word": "cover crop",
+    "translation_uz": "himoya ekini",
+    "definition_en": "winter plants keeping bare soil from eroding",
+    "example_en": "In discussions about renewable energy & green tech, 'cover crop' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «cover crop» (himoya ekini) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 54
+  },
+  {
+    "word": "no-till farming",
+    "translation_uz": "haydamasdan ekish",
+    "definition_en": "minimal plowing protecting underground life",
+    "example_en": "In discussions about renewable energy & green tech, 'no-till farming' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «no-till farming» (haydamasdan ekish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 55
+  },
+  {
+    "word": "vertical farm",
+    "translation_uz": "vertikal ferma",
+    "definition_en": "stacked indoor LED shelves growing fresh greens",
+    "example_en": "In discussions about renewable energy & green tech, 'vertical farm' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «vertical farm» (vertikal ferma) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 56
+  },
+  {
+    "word": "hydroponics",
+    "translation_uz": "gidroponika",
+    "definition_en": "growing herbs cleanly in nutrient water",
+    "example_en": "In discussions about renewable energy & green tech, 'hydroponics' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «hydroponics» (gidroponika) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 57
+  },
+  {
+    "word": "sustainable fashion",
+    "translation_uz": "barqaror moda",
+    "definition_en": "durable clothes sewn ethically from recycled cloth",
+    "example_en": "In discussions about renewable energy & green tech, 'sustainable fashion' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «sustainable fashion» (barqaror moda) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 58
+  },
+  {
+    "word": "fast fashion",
+    "translation_uz": "tez moda",
+    "definition_en": "cheap trendy garments discarded after months",
+    "example_en": "In discussions about renewable energy & green tech, 'fast fashion' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «fast fashion» (tez moda) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 59
+  },
+  {
+    "word": "ethical sourcing",
+    "translation_uz": "axloqiy ta'minot",
+    "definition_en": "buying raw goods protecting fair worker pay",
+    "example_en": "In discussions about renewable energy & green tech, 'ethical sourcing' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «ethical sourcing» (axloqiy ta'minot) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 60
+  },
+  {
+    "word": "fair trade",
+    "translation_uz": "adolatli savdo",
+    "definition_en": "label guaranteeing farmers receive decent prices",
+    "example_en": "In discussions about renewable energy & green tech, 'fair trade' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «fair trade» (adolatli savdo) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 61
+  },
+  {
+    "word": "eco-label",
+    "translation_uz": "eko yorliq",
+    "definition_en": "verified seal proving lower environmental harm",
+    "example_en": "In discussions about renewable energy & green tech, 'eco-label' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «eco-label» (eko yorliq) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 62
+  },
+  {
+    "word": "greenwashing",
+    "translation_uz": "soxta yashil reklama",
+    "definition_en": "misleading claims exaggerating eco-friendliness",
+    "example_en": "In discussions about renewable energy & green tech, 'greenwashing' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «greenwashing» (soxta yashil reklama) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 63
+  },
+  {
+    "word": "life cycle audit",
+    "translation_uz": "hayot sikli tahlili",
+    "definition_en": "tracking total impact from factory to landfill",
+    "example_en": "In discussions about renewable energy & green tech, 'life cycle audit' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «life cycle audit» (hayot sikli tahlili) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 64
+  },
+  {
+    "word": "cradle to cradle",
+    "translation_uz": "to'liq aylanish",
+    "definition_en": "designing products endlessly reusable forever",
+    "example_en": "In discussions about renewable energy & green tech, 'cradle to cradle' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «cradle to cradle» (to'liq aylanish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 65
+  },
+  {
+    "word": "energy density",
+    "translation_uz": "energiya zichligi",
+    "definition_en": "power packed per kilogram of battery",
+    "example_en": "In discussions about renewable energy & green tech, 'energy density' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «energy density» (energiya zichligi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 66
+  },
+  {
+    "word": "peak demand",
+    "translation_uz": "eng yuqori talab",
+    "definition_en": "busiest evening hour straining local power grids",
+    "example_en": "In discussions about renewable energy & green tech, 'peak demand' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «peak demand» (eng yuqori talab) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 67
+  },
+  {
+    "word": "base load",
+    "translation_uz": "bazaviy yuklama",
+    "definition_en": "steady minimum electricity needed around the clock",
+    "example_en": "In discussions about renewable energy & green tech, 'base load' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «base load» (bazaviy yuklama) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 68
+  },
+  {
+    "word": "power inverter",
+    "translation_uz": "invertor",
+    "definition_en": "box turning DC solar power into AC",
+    "example_en": "In discussions about renewable energy & green tech, 'power inverter' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «power inverter» (invertor) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 69
+  },
+  {
+    "word": "microgrid",
+    "translation_uz": "mikro tarmoq",
+    "definition_en": "local neighborhood grid running independently safely",
+    "example_en": "In discussions about renewable energy & green tech, 'microgrid' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «microgrid» (mikro tarmoq) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 70
+  },
+  {
+    "word": "climate pledge",
+    "translation_uz": "iqlim va'dasi",
+    "definition_en": "official national promise cutting warming gases",
+    "example_en": "In discussions about renewable energy & green tech, 'climate pledge' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «climate pledge» (iqlim va'dasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 71
+  },
+  {
+    "word": "paris accord",
+    "translation_uz": "Parij kelishuvi",
+    "definition_en": "global treaty capping dangerous temperature rise",
+    "example_en": "In discussions about renewable energy & green tech, 'paris accord' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «paris accord» (Parij kelishuvi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 72
+  },
+  {
+    "word": "climate adaptation",
+    "translation_uz": "iqlimga moslashish",
+    "definition_en": "building seawalls and heat shelters for storms",
+    "example_en": "In discussions about renewable energy & green tech, 'climate adaptation' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «climate adaptation» (iqlimga moslashish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 73
+  },
+  {
+    "word": "mitigation step",
+    "translation_uz": "yumshatish chorasi",
+    "definition_en": "cutting emissions directly to slow warming",
+    "example_en": "In discussions about renewable energy & green tech, 'mitigation step' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «mitigation step» (yumshatish chorasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 74
+  },
+  {
+    "word": "green bond",
+    "translation_uz": "yashil obligatsiya",
+    "definition_en": "loan funding clean wind and rail builds",
+    "example_en": "In discussions about renewable energy & green tech, 'green bond' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «green bond» (yashil obligatsiya) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 75
+  },
+  {
+    "word": "clean tech",
+    "translation_uz": "toza texnologiya",
+    "definition_en": "inventions reducing pollution and resource waste",
+    "example_en": "In discussions about renewable energy & green tech, 'clean tech' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «clean tech» (toza texnologiya) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 76
+  },
+  {
+    "word": "carbon capture",
+    "translation_uz": "uglerodni tutib qolish",
+    "definition_en": "filtering CO2 straight out of factory air",
+    "example_en": "In discussions about renewable energy & green tech, 'carbon capture' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «carbon capture» (uglerodni tutib qolish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 77
+  },
+  {
+    "word": "direct air capture",
+    "translation_uz": "havodan tozalash",
+    "definition_en": "machines pulling warming gas from sky",
+    "example_en": "In discussions about renewable energy & green tech, 'direct air capture' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «direct air capture» (havodan tozalash) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 78
+  },
+  {
+    "word": "permafrost thaw",
+    "translation_uz": "abadiy muz erishi",
+    "definition_en": "warming arctic ground releasing trapped methane",
+    "example_en": "In discussions about renewable energy & green tech, 'permafrost thaw' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «permafrost thaw» (abadiy muz erishi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 79
+  },
+  {
+    "word": "coral bleaching",
+    "translation_uz": "marjon oqarishi",
+    "definition_en": "overheated oceans turning bright reefs pale",
+    "example_en": "In discussions about renewable energy & green tech, 'coral bleaching' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «coral bleaching» (marjon oqarishi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 80
+  },
+  {
+    "word": "ocean acidification",
+    "translation_uz": "okean kislotalanishi",
+    "definition_en": "absorbed carbon weakening sea shells slowly",
+    "example_en": "In discussions about renewable energy & green tech, 'ocean acidification' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «ocean acidification» (okean kislotalanishi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 81
+  },
+  {
+    "word": "species extinction",
+    "translation_uz": "turlar yo'qolishi",
+    "definition_en": "permanent loss of rare plants or animals",
+    "example_en": "In discussions about renewable energy & green tech, 'species extinction' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «species extinction» (turlar yo'qolishi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 82
+  },
+  {
+    "word": "habitat corridor",
+    "translation_uz": "tabiat yo'lagi",
+    "definition_en": "green belt letting wildlife migrate safely",
+    "example_en": "In discussions about renewable energy & green tech, 'habitat corridor' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «habitat corridor» (tabiat yo'lagi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 83
+  },
+  {
+    "word": "rewilding",
+    "translation_uz": "tabiatga qaytarish",
+    "definition_en": "restoring damaged plains to natural wild balance",
+    "example_en": "In discussions about renewable energy & green tech, 'rewilding' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «rewilding» (tabiatga qaytarish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 84
+  },
+  {
+    "word": "clean water act",
+    "translation_uz": "toza suv qonuni",
+    "definition_en": "strict rules protecting rivers from toxic waste",
+    "example_en": "In discussions about renewable energy & green tech, 'clean water act' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «clean water act» (toza suv qonuni) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 85
+  },
+  {
+    "word": "air quality index",
+    "translation_uz": "havo sifati indeksi",
+    "definition_en": "daily score rating safe outdoor breathing",
+    "example_en": "In discussions about renewable energy & green tech, 'air quality index' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «air quality index» (havo sifati indeksi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 86
+  },
+  {
+    "word": "particulate matter",
+    "translation_uz": "mayda zarrachalar",
+    "definition_en": "tiny smoke dust harming lungs deeply",
+    "example_en": "In discussions about renewable energy & green tech, 'particulate matter' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «particulate matter» (mayda zarrachalar) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 87
+  },
+  {
+    "word": "ozone layer",
+    "translation_uz": "ozon qatlami",
+    "definition_en": "high gas shield blocking harsh UV rays",
+    "example_en": "In discussions about renewable energy & green tech, 'ozone layer' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «ozone layer» (ozon qatlami) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 88
+  },
+  {
+    "word": "clean cooking",
+    "translation_uz": "toza oshxona",
+    "definition_en": "smokeless electric stoves improving family health",
+    "example_en": "In discussions about renewable energy & green tech, 'clean cooking' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «clean cooking» (toza oshxona) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 89
+  },
+  {
+    "word": "energy poverty",
+    "translation_uz": "energiya tanqisligi",
+    "definition_en": "homes lacking reliable safe electric light",
+    "example_en": "In discussions about renewable energy & green tech, 'energy poverty' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «energy poverty» (energiya tanqisligi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 90
+  },
+  {
+    "word": "just transition",
+    "translation_uz": "adolatli o'tish",
+    "definition_en": "retraining fossil workers for green jobs",
+    "example_en": "In discussions about renewable energy & green tech, 'just transition' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «just transition» (adolatli o'tish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 91
+  },
+  {
+    "word": "sustainability lead",
+    "translation_uz": "barqarorlik rahbari",
+    "definition_en": "manager aligning company goals with nature",
+    "example_en": "In discussions about renewable energy & green tech, 'sustainability lead' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «sustainability lead» (barqarorlik rahbari) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 92
+  },
+  {
+    "word": "impact report",
+    "translation_uz": "ta'sir hisoboti",
+    "definition_en": "yearly publication disclosing real green progress",
+    "example_en": "In discussions about renewable energy & green tech, 'impact report' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «impact report» (ta'sir hisoboti) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 93
+  },
+  {
+    "word": "water footprint",
+    "translation_uz": "suv izi",
+    "definition_en": "total freshwater spent growing one product",
+    "example_en": "In discussions about renewable energy & green tech, 'water footprint' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «water footprint» (suv izi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 94
+  },
+  {
+    "word": "conscious consumer",
+    "translation_uz": "ongli iste'molchi",
+    "definition_en": "shopper buying durable eco-friendly goods thoughtfully",
+    "example_en": "In discussions about renewable energy & green tech, 'conscious consumer' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «conscious consumer» (ongli iste'molchi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 95
+  },
+  {
+    "word": "grid battery",
+    "translation_uz": "tarmoq batareyasi",
+    "definition_en": "utility-scale bank storing wind energy overnight",
+    "example_en": "In discussions about renewable energy & green tech, 'grid battery' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «grid battery» (tarmoq batareyasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 96
+  },
+  {
+    "word": "solar tile",
+    "translation_uz": "quyosh cherepitsasi",
+    "definition_en": "roof shingle quietly producing clean home power",
+    "example_en": "In discussions about renewable energy & green tech, 'solar tile' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «solar tile» (quyosh cherepitsasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 97
+  },
+  {
+    "word": "eco design",
+    "translation_uz": "eko dizayn",
+    "definition_en": "crafting durable goods needing minimal energy",
+    "example_en": "In discussions about renewable energy & green tech, 'eco design' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «eco design» (eko dizayn) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 98
+  },
+  {
+    "word": "green lease",
+    "translation_uz": "yashil ijara",
+    "definition_en": "office agreement rewarding low electricity bills",
+    "example_en": "In discussions about renewable energy & green tech, 'green lease' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «green lease» (yashil ijara) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 99
+  },
+  {
+    "word": "soil carbon",
+    "translation_uz": "tuproq uglerodi",
+    "definition_en": "organic matter stored safely underground",
+    "example_en": "In discussions about renewable energy & green tech, 'soil carbon' is a useful and accurate expression.",
+    "example_uz": "Qayta tiklanuvchi energiya bo'yicha suhbatlarda «soil carbon» (tuproq uglerodi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 100
+  }
+]

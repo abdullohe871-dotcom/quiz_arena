@@ -1,0 +1,902 @@
+[
+  {
+    "word": "air traffic control",
+    "translation_uz": "havo harakati nazorati",
+    "definition_en": "towers guiding planes safely through skies",
+    "example_en": "In discussions about aviation & global logistics, 'air traffic control' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «air traffic control» (havo harakati nazorati) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 1
+  },
+  {
+    "word": "flight deck",
+    "translation_uz": "uchuvchilar kabinasi",
+    "definition_en": "front cockpit housing aircraft controls",
+    "example_en": "In discussions about aviation & global logistics, 'flight deck' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «flight deck» (uchuvchilar kabinasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 2
+  },
+  {
+    "word": "copilot",
+    "translation_uz": "ikkinchi uchuvchi",
+    "definition_en": "senior pilot assisting captain on flights",
+    "example_en": "In discussions about aviation & global logistics, 'copilot' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «copilot» (ikkinchi uchuvchi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 3
+  },
+  {
+    "word": "autopilot mode",
+    "translation_uz": "avtopilot rejimi",
+    "definition_en": "computer steering aircraft along set routes",
+    "example_en": "In discussions about aviation & global logistics, 'autopilot mode' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «autopilot mode» (avtopilot rejimi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 4
+  },
+  {
+    "word": "cruising altitude",
+    "translation_uz": "kreyser balandligi",
+    "definition_en": "steady high height reached mid-flight",
+    "example_en": "In discussions about aviation & global logistics, 'cruising altitude' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «cruising altitude» (kreyser balandligi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 5
+  },
+  {
+    "word": "turbulence zone",
+    "translation_uz": "turbulentlik zonasi",
+    "definition_en": "bumpy air currents shaking aircraft cabins",
+    "example_en": "In discussions about aviation & global logistics, 'turbulence zone' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «turbulence zone» (turbulentlik zonasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 6
+  },
+  {
+    "word": "landing gear",
+    "translation_uz": "qo'nish g'ildiraklari",
+    "definition_en": "retractable wheels folded beneath plane bellies",
+    "example_en": "In discussions about aviation & global logistics, 'landing gear' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «landing gear» (qo'nish g'ildiraklari) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 7
+  },
+  {
+    "word": "runway strip",
+    "translation_uz": "uchish-qo'nish yo'lagi",
+    "definition_en": "long paved strip where planes accelerate",
+    "example_en": "In discussions about aviation & global logistics, 'runway strip' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «runway strip» (uchish-qo'nish yo'lagi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 8
+  },
+  {
+    "word": "taxiing lane",
+    "translation_uz": "harakat yo'lagi",
+    "definition_en": "surface path connecting gates to runways",
+    "example_en": "In discussions about aviation & global logistics, 'taxiing lane' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «taxiing lane» (harakat yo'lagi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 9
+  },
+  {
+    "word": "control tower",
+    "translation_uz": "boshqaruv minorasi",
+    "definition_en": "tall glass tower overlooking airport runways",
+    "example_en": "In discussions about aviation & global logistics, 'control tower' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «control tower» (boshqaruv minorasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 10
+  },
+  {
+    "word": "black box",
+    "translation_uz": "qora quti",
+    "definition_en": "crash-proof recorder logging flight audio data",
+    "example_en": "In discussions about aviation & global logistics, 'black box' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «black box» (qora quti) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 11
+  },
+  {
+    "word": "jet engine",
+    "translation_uz": "reaktiv dvigatel",
+    "definition_en": "powerful turbine pushing airplanes forward fast",
+    "example_en": "In discussions about aviation & global logistics, 'jet engine' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «jet engine» (reaktiv dvigatel) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 12
+  },
+  {
+    "word": "wing flap",
+    "translation_uz": "qanot qismi",
+    "definition_en": "movable wing edge boosting slow lift",
+    "example_en": "In discussions about aviation & global logistics, 'wing flap' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «wing flap» (qanot qismi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 13
+  },
+  {
+    "word": "tail fin",
+    "translation_uz": "dum qismi",
+    "definition_en": "vertical back blade stabilizing flight direction",
+    "example_en": "In discussions about aviation & global logistics, 'tail fin' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «tail fin» (dum qismi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 14
+  },
+  {
+    "word": "cabin pressure",
+    "translation_uz": "kabina bosimi",
+    "definition_en": "balanced air enabling normal high-altitude breathing",
+    "example_en": "In discussions about aviation & global logistics, 'cabin pressure' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «cabin pressure» (kabina bosimi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 15
+  },
+  {
+    "word": "oxygen mask",
+    "translation_uz": "kislorod niqobi",
+    "definition_en": "emergency breathing mask dropping above seats",
+    "example_en": "In discussions about aviation & global logistics, 'oxygen mask' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «oxygen mask» (kislorod niqobi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 16
+  },
+  {
+    "word": "crosswind landing",
+    "translation_uz": "yon shamolda qo'nish",
+    "definition_en": "skilled angled landing during side gusts",
+    "example_en": "In discussions about aviation & global logistics, 'crosswind landing' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «crosswind landing» (yon shamolda qo'nish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 17
+  },
+  {
+    "word": "headwind",
+    "translation_uz": "qarshi shamol",
+    "definition_en": "wind blowing directly opposite flight path",
+    "example_en": "In discussions about aviation & global logistics, 'headwind' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «headwind» (qarshi shamol) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 18
+  },
+  {
+    "word": "tailwind",
+    "translation_uz": "orqa shamol",
+    "definition_en": "helpful wind pushing planes ahead faster",
+    "example_en": "In discussions about aviation & global logistics, 'tailwind' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «tailwind» (orqa shamol) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 19
+  },
+  {
+    "word": "layover stop",
+    "translation_uz": "kutish to'xtashi",
+    "definition_en": "short break between two connected flights",
+    "example_en": "In discussions about aviation & global logistics, 'layover stop' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «layover stop» (kutish to'xtashi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 20
+  },
+  {
+    "word": "flight manifest",
+    "translation_uz": "yo'lovchilar ro'yxati",
+    "definition_en": "official record listing passengers and crew",
+    "example_en": "In discussions about aviation & global logistics, 'flight manifest' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «flight manifest» (yo'lovchilar ro'yxati) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 21
+  },
+  {
+    "word": "cargo hold",
+    "translation_uz": "yuk bo'limi",
+    "definition_en": "locked belly chamber carrying shipped freight",
+    "example_en": "In discussions about aviation & global logistics, 'cargo hold' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «cargo hold» (yuk bo'limi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 22
+  },
+  {
+    "word": "air freight",
+    "translation_uz": "havo yuk tashish",
+    "definition_en": "urgent high-value goods flown across oceans",
+    "example_en": "In discussions about aviation & global logistics, 'air freight' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «air freight» (havo yuk tashish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 23
+  },
+  {
+    "word": "sea freight",
+    "translation_uz": "dengiz yuk tashish",
+    "definition_en": "massive containers carried slowly by ship",
+    "example_en": "In discussions about aviation & global logistics, 'sea freight' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «sea freight» (dengiz yuk tashish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 24
+  },
+  {
+    "word": "rail freight",
+    "translation_uz": "temiryo'l yuk tashish",
+    "definition_en": "bulk raw materials moved along tracks",
+    "example_en": "In discussions about aviation & global logistics, 'rail freight' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «rail freight» (temiryo'l yuk tashish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 25
+  },
+  {
+    "word": "container ship",
+    "translation_uz": "konteyner kemasi",
+    "definition_en": "giant vessel stacking thousands of steel boxes",
+    "example_en": "In discussions about aviation & global logistics, 'container ship' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «container ship» (konteyner kemasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 26
+  },
+  {
+    "word": "cargo crane",
+    "translation_uz": "yuk krani",
+    "definition_en": "towering hoist lifting containers off ships",
+    "example_en": "In discussions about aviation & global logistics, 'cargo crane' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «cargo crane» (yuk krani) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 27
+  },
+  {
+    "word": "dry dock",
+    "translation_uz": "quruq dok",
+    "definition_en": "drained basin repairing giant ship hulls",
+    "example_en": "In discussions about aviation & global logistics, 'dry dock' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «dry dock» (quruq dok) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 28
+  },
+  {
+    "word": "shipping manifest",
+    "translation_uz": "yuk hujjati",
+    "definition_en": "itemized list declaring cargo inside vessels",
+    "example_en": "In discussions about aviation & global logistics, 'shipping manifest' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «shipping manifest» (yuk hujjati) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 29
+  },
+  {
+    "word": "bill of lading",
+    "translation_uz": "konossament",
+    "definition_en": "legal receipt proving freight ownership transfer",
+    "example_en": "In discussions about aviation & global logistics, 'bill of lading' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «bill of lading» (konossament) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 30
+  },
+  {
+    "word": "customs clearance",
+    "translation_uz": "bojxona rasmiylashtiruvi",
+    "definition_en": "official approval releasing imports past borders",
+    "example_en": "In discussions about aviation & global logistics, 'customs clearance' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «customs clearance» (bojxona rasmiylashtiruvi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 31
+  },
+  {
+    "word": "import tariff",
+    "translation_uz": "import boji",
+    "definition_en": "government tax levied on foreign goods",
+    "example_en": "In discussions about aviation & global logistics, 'import tariff' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «import tariff» (import boji) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 32
+  },
+  {
+    "word": "export license",
+    "translation_uz": "eksport ruxsatnomasi",
+    "definition_en": "official permit clearing strategic goods abroad",
+    "example_en": "In discussions about aviation & global logistics, 'export license' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «export license» (eksport ruxsatnomasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 33
+  },
+  {
+    "word": "bonded warehouse",
+    "translation_uz": "bojxona ombori",
+    "definition_en": "secure storage holding goods before taxes",
+    "example_en": "In discussions about aviation & global logistics, 'bonded warehouse' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «bonded warehouse» (bojxona ombori) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 34
+  },
+  {
+    "word": "free trade zone",
+    "translation_uz": "erkin savdo zonasi",
+    "definition_en": "special port area lowering customs duties",
+    "example_en": "In discussions about aviation & global logistics, 'free trade zone' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «free trade zone» (erkin savdo zonasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 35
+  },
+  {
+    "word": "supply chain",
+    "translation_uz": "ta'minot zanjiri",
+    "definition_en": "network moving raw goods into homes",
+    "example_en": "In discussions about aviation & global logistics, 'supply chain' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «supply chain» (ta'minot zanjiri) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 36
+  },
+  {
+    "word": "lead time",
+    "translation_uz": "yetkazish muddati",
+    "definition_en": "days passed from ordering to delivery",
+    "example_en": "In discussions about aviation & global logistics, 'lead time' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «lead time» (yetkazish muddati) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 37
+  },
+  {
+    "word": "safety stock",
+    "translation_uz": "zaxira miqdori",
+    "definition_en": "extra inventory preventing sudden empty shelves",
+    "example_en": "In discussions about aviation & global logistics, 'safety stock' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «safety stock» (zaxira miqdori) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 38
+  },
+  {
+    "word": "just in time",
+    "translation_uz": "o'z vaqtida yetkazish",
+    "definition_en": "ordering parts right before assembly needs",
+    "example_en": "In discussions about aviation & global logistics, 'just in time' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «just in time» (o'z vaqtida yetkazish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 39
+  },
+  {
+    "word": "last mile",
+    "translation_uz": "oxirgi bosqich",
+    "definition_en": "final local stretch reaching buyer doorsteps",
+    "example_en": "In discussions about aviation & global logistics, 'last mile' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «last mile» (oxirgi bosqich) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 40
+  },
+  {
+    "word": "cold chain",
+    "translation_uz": "sovuq zanjir",
+    "definition_en": "refrigerated transport keeping vaccines safe",
+    "example_en": "In discussions about aviation & global logistics, 'cold chain' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «cold chain» (sovuq zanjir) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 41
+  },
+  {
+    "word": "pallet jack",
+    "translation_uz": "poddon aravachasi",
+    "definition_en": "wheeled lift moving heavy stacked crates",
+    "example_en": "In discussions about aviation & global logistics, 'pallet jack' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «pallet jack» (poddon aravachasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 42
+  },
+  {
+    "word": "forklift truck",
+    "translation_uz": "avtoyuklagich",
+    "definition_en": "compact truck lifting tall warehouse pallets",
+    "example_en": "In discussions about aviation & global logistics, 'forklift truck' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «forklift truck» (avtoyuklagich) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 43
+  },
+  {
+    "word": "barcode scan",
+    "translation_uz": "shtrix-kod skaneri",
+    "definition_en": "laser tool updating live stock counts",
+    "example_en": "In discussions about aviation & global logistics, 'barcode scan' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «barcode scan» (shtrix-kod skaneri) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 44
+  },
+  {
+    "word": "inventory audit",
+    "translation_uz": "ombor inventarizatsiyasi",
+    "definition_en": "counting boxes to match computer records",
+    "example_en": "In discussions about aviation & global logistics, 'inventory audit' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «inventory audit» (ombor inventarizatsiyasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 45
+  },
+  {
+    "word": "stock keeping unit",
+    "translation_uz": "mahsulot kodi",
+    "definition_en": "unique ID tracking one exact variant",
+    "example_en": "In discussions about aviation & global logistics, 'stock keeping unit' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «stock keeping unit» (mahsulot kodi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 46
+  },
+  {
+    "word": "fulfillment center",
+    "translation_uz": "buyurtma markazi",
+    "definition_en": "huge hub picking and packing orders",
+    "example_en": "In discussions about aviation & global logistics, 'fulfillment center' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «fulfillment center» (buyurtma markazi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 47
+  },
+  {
+    "word": "sorting hub",
+    "translation_uz": "saralash markazi",
+    "definition_en": "regional station routing parcels toward towns",
+    "example_en": "In discussions about aviation & global logistics, 'sorting hub' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «sorting hub» (saralash markazi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 48
+  },
+  {
+    "word": "cross docking",
+    "translation_uz": "tezkor o'tkazish",
+    "definition_en": "moving freight straight from truck to truck",
+    "example_en": "In discussions about aviation & global logistics, 'cross docking' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «cross docking» (tezkor o'tkazish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 49
+  },
+  {
+    "word": "fleet tracking",
+    "translation_uz": "transport kuzatuvi",
+    "definition_en": "GPS map monitoring live delivery trucks",
+    "example_en": "In discussions about aviation & global logistics, 'fleet tracking' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «fleet tracking» (transport kuzatuvi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 50
+  },
+  {
+    "word": "route optimization",
+    "translation_uz": "yo'nalishni optimallash",
+    "definition_en": "computing shortest fuel-saving delivery paths",
+    "example_en": "In discussions about aviation & global logistics, 'route optimization' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «route optimization» (yo'nalishni optimallash) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 51
+  },
+  {
+    "word": "fuel surcharge",
+    "translation_uz": "yoqilg'i ustamasi",
+    "definition_en": "extra fee offsetting high diesel prices",
+    "example_en": "In discussions about aviation & global logistics, 'fuel surcharge' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «fuel surcharge» (yoqilg'i ustamasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 52
+  },
+  {
+    "word": "freight forwarder",
+    "translation_uz": "ekspeditor",
+    "definition_en": "specialist arranging complex international shipping legs",
+    "example_en": "In discussions about aviation & global logistics, 'freight forwarder' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «freight forwarder» (ekspeditor) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 53
+  },
+  {
+    "word": "intermodal transit",
+    "translation_uz": "aralash tashish",
+    "definition_en": "moving one container via ship, rail, truck",
+    "example_en": "In discussions about aviation & global logistics, 'intermodal transit' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «intermodal transit» (aralash tashish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 54
+  },
+  {
+    "word": "demurrage fee",
+    "translation_uz": "turib qolish jarimasi",
+    "definition_en": "penalty charged for delayed container pickups",
+    "example_en": "In discussions about aviation & global logistics, 'demurrage fee' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «demurrage fee» (turib qolish jarimasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 55
+  },
+  {
+    "word": "incoterms",
+    "translation_uz": "xalqaro savdo shartlari",
+    "definition_en": "global rules assigning shipping risk fairly",
+    "example_en": "In discussions about aviation & global logistics, 'incoterms' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «incoterms» (xalqaro savdo shartlari) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 56
+  },
+  {
+    "word": "port congestion",
+    "translation_uz": "port tirbandligi",
+    "definition_en": "ships waiting outside crowded busy harbors",
+    "example_en": "In discussions about aviation & global logistics, 'port congestion' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «port congestion» (port tirbandligi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 57
+  },
+  {
+    "word": "anchor drop",
+    "translation_uz": "langar tashlash",
+    "definition_en": "heavy iron hook steadying waiting ships",
+    "example_en": "In discussions about aviation & global logistics, 'anchor drop' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «anchor drop» (langar tashlash) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 58
+  },
+  {
+    "word": "bow wave",
+    "translation_uz": "tumshuq to'lqini",
+    "definition_en": "curved water pushed ahead by vessels",
+    "example_en": "In discussions about aviation & global logistics, 'bow wave' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «bow wave» (tumshuq to'lqini) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 59
+  },
+  {
+    "word": "starboard side",
+    "translation_uz": "o'ng bort",
+    "definition_en": "right side facing toward ship bow",
+    "example_en": "In discussions about aviation & global logistics, 'starboard side' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «starboard side» (o'ng bort) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 60
+  },
+  {
+    "word": "port side",
+    "translation_uz": "chap bort",
+    "definition_en": "left side facing toward ship bow",
+    "example_en": "In discussions about aviation & global logistics, 'port side' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «port side» (chap bort) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 61
+  },
+  {
+    "word": "hull plate",
+    "translation_uz": "kema korpusi",
+    "definition_en": "thick welded steel framing outer ships",
+    "example_en": "In discussions about aviation & global logistics, 'hull plate' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «hull plate» (kema korpusi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 62
+  },
+  {
+    "word": "lifeboat drill",
+    "translation_uz": "qutqaruv mashqi",
+    "definition_en": "mandatory safety practice aboard sea liners",
+    "example_en": "In discussions about aviation & global logistics, 'lifeboat drill' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «lifeboat drill» (qutqaruv mashqi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 63
+  },
+  {
+    "word": "beacon light",
+    "translation_uz": "mayoq chirog'i",
+    "definition_en": "tall flashing tower warning rocky coasts",
+    "example_en": "In discussions about aviation & global logistics, 'beacon light' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «beacon light» (mayoq chirog'i) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 64
+  },
+  {
+    "word": "sonar ping",
+    "translation_uz": "sonar signali",
+    "definition_en": "sound waves mapping deep hidden seabeds",
+    "example_en": "In discussions about aviation & global logistics, 'sonar ping' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «sonar ping» (sonar signali) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 65
+  },
+  {
+    "word": "radar sweep",
+    "translation_uz": "radar ko'rigi",
+    "definition_en": "spinning beam tracking nearby moving aircraft",
+    "example_en": "In discussions about aviation & global logistics, 'radar sweep' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «radar sweep» (radar ko'rigi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 66
+  },
+  {
+    "word": "weather briefing",
+    "translation_uz": "ob-havo ma'lumoti",
+    "definition_en": "pre-flight summary checking storms along route",
+    "example_en": "In discussions about aviation & global logistics, 'weather briefing' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «weather briefing» (ob-havo ma'lumoti) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 67
+  },
+  {
+    "word": "flight plan",
+    "translation_uz": "parvoz rejasi",
+    "definition_en": "approved path filed before engines start",
+    "example_en": "In discussions about aviation & global logistics, 'flight plan' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «flight plan» (parvoz rejasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 68
+  },
+  {
+    "word": "boarding gate",
+    "translation_uz": "chiqish yo'lagi",
+    "definition_en": "terminal door linking lounge to airplane",
+    "example_en": "In discussions about aviation & global logistics, 'boarding gate' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «boarding gate» (chiqish yo'lagi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 69
+  },
+  {
+    "word": "baggage carousel",
+    "translation_uz": "bagaj lentasi",
+    "definition_en": "moving loop presenting arrived guest suitcases",
+    "example_en": "In discussions about aviation & global logistics, 'baggage carousel' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «baggage carousel» (bagaj lentasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 70
+  },
+  {
+    "word": "lost luggage",
+    "translation_uz": "yo'qolgan bagaj",
+    "definition_en": "suitcase misplaced during transfer stopovers",
+    "example_en": "In discussions about aviation & global logistics, 'lost luggage' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «lost luggage» (yo'qolgan bagaj) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 71
+  },
+  {
+    "word": "airport lounge",
+    "translation_uz": "dam olish zali",
+    "definition_en": "quiet waiting room offering snacks and Wi-Fi",
+    "example_en": "In discussions about aviation & global logistics, 'airport lounge' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «airport lounge» (dam olish zali) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 72
+  },
+  {
+    "word": "fast track",
+    "translation_uz": "tezkor o'tish",
+    "definition_en": "priority lane skipping long security lines",
+    "example_en": "In discussions about aviation & global logistics, 'fast track' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «fast track» (tezkor o'tish) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 73
+  },
+  {
+    "word": "duty-free allowance",
+    "translation_uz": "bojsiz me'yor",
+    "definition_en": "legal limit of tax-free goods carried",
+    "example_en": "In discussions about aviation & global logistics, 'duty-free allowance' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «duty-free allowance» (bojsiz me'yor) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 74
+  },
+  {
+    "word": "customs declaration",
+    "translation_uz": "bojxona deklaratsiyasi",
+    "definition_en": "signed form listing valuable carried items",
+    "example_en": "In discussions about aviation & global logistics, 'customs declaration' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «customs declaration» (bojxona deklaratsiyasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 75
+  },
+  {
+    "word": "transit visa",
+    "translation_uz": "tranzit viza",
+    "definition_en": "short permit allowing airport layover stays",
+    "example_en": "In discussions about aviation & global logistics, 'transit visa' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «transit visa» (tranzit viza) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 76
+  },
+  {
+    "word": "aviation fuel",
+    "translation_uz": "aviatsiya yoqilg'isi",
+    "definition_en": "refined kerosene powering commercial jet turbines",
+    "example_en": "In discussions about aviation & global logistics, 'aviation fuel' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «aviation fuel» (aviatsiya yoqilg'isi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 77
+  },
+  {
+    "word": "de-icing spray",
+    "translation_uz": "muzdan tozalash",
+    "definition_en": "warm fluid clearing snow off wings",
+    "example_en": "In discussions about aviation & global logistics, 'de-icing spray' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «de-icing spray» (muzdan tozalash) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 78
+  },
+  {
+    "word": "emergency slide",
+    "translation_uz": "favqulodda slayd",
+    "definition_en": "inflatable ramp evacuating passengers quickly",
+    "example_en": "In discussions about aviation & global logistics, 'emergency slide' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «emergency slide» (favqulodda slayd) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 79
+  },
+  {
+    "word": "flight simulator",
+    "translation_uz": "parvoz simulyatori",
+    "definition_en": "training cockpit mimicking realistic storm landings",
+    "example_en": "In discussions about aviation & global logistics, 'flight simulator' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «flight simulator» (parvoz simulyatori) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 80
+  },
+  {
+    "word": "maritime law",
+    "translation_uz": "dengiz huquqi",
+    "definition_en": "global treaties governing safe open seas",
+    "example_en": "In discussions about aviation & global logistics, 'maritime law' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «maritime law» (dengiz huquqi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 81
+  },
+  {
+    "word": "shipping container",
+    "translation_uz": "dengiz konteyneri",
+    "definition_en": "standard steel box fitting trucks globally",
+    "example_en": "In discussions about aviation & global logistics, 'shipping container' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «shipping container» (dengiz konteyneri) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 82
+  },
+  {
+    "word": "bulk carrier",
+    "translation_uz": "quyma yuk kemasi",
+    "definition_en": "vessel hauling grain, coal, or iron ore",
+    "example_en": "In discussions about aviation & global logistics, 'bulk carrier' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «bulk carrier» (quyma yuk kemasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 83
+  },
+  {
+    "word": "oil tanker",
+    "translation_uz": "neft tankeri",
+    "definition_en": "wide ship carrying liquid fuel safely",
+    "example_en": "In discussions about aviation & global logistics, 'oil tanker' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «oil tanker» (neft tankeri) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 84
+  },
+  {
+    "word": "tugboat",
+    "translation_uz": "buksir kema",
+    "definition_en": "compact strong boat guiding liners into docks",
+    "example_en": "In discussions about aviation & global logistics, 'tugboat' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «tugboat» (buksir kema) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 85
+  },
+  {
+    "word": "channel buoy",
+    "translation_uz": "suv belgisi",
+    "definition_en": "floating marker guiding narrow ship lanes",
+    "example_en": "In discussions about aviation & global logistics, 'channel buoy' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «channel buoy» (suv belgisi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 86
+  },
+  {
+    "word": "harbor pilot",
+    "translation_uz": "port lotsmani",
+    "definition_en": "local captain steering ships through shoals",
+    "example_en": "In discussions about aviation & global logistics, 'harbor pilot' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «harbor pilot» (port lotsmani) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 87
+  },
+  {
+    "word": "dock worker",
+    "translation_uz": "dok ishchisi",
+    "definition_en": "crew securing mooring ropes and cranes",
+    "example_en": "In discussions about aviation & global logistics, 'dock worker' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «dock worker» (dok ishchisi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 88
+  },
+  {
+    "word": "weight limit",
+    "translation_uz": "vazn chegarasi",
+    "definition_en": "maximum safe load permitted on axles",
+    "example_en": "In discussions about aviation & global logistics, 'weight limit' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «weight limit» (vazn chegarasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 89
+  },
+  {
+    "word": "dimension check",
+    "translation_uz": "o'lcham tekshiruvi",
+    "definition_en": "measuring length and height before loading",
+    "example_en": "In discussions about aviation & global logistics, 'dimension check' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «dimension check» (o'lcham tekshiruvi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 90
+  },
+  {
+    "word": "fragile cargo",
+    "translation_uz": "mo'rt yuk",
+    "definition_en": "delicate glass requiring cushioned wooden crates",
+    "example_en": "In discussions about aviation & global logistics, 'fragile cargo' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «fragile cargo» (mo'rt yuk) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 91
+  },
+  {
+    "word": "hazmat label",
+    "translation_uz": "xavfli yuk belgisi",
+    "definition_en": "warning sticker flagging flammable liquid drums",
+    "example_en": "In discussions about aviation & global logistics, 'hazmat label' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «hazmat label» (xavfli yuk belgisi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 92
+  },
+  {
+    "word": "insured shipment",
+    "translation_uz": "sug'urtalangan yuk",
+    "definition_en": "freight protected financially against sea damage",
+    "example_en": "In discussions about aviation & global logistics, 'insured shipment' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «insured shipment» (sug'urtalangan yuk) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 93
+  },
+  {
+    "word": "delivery receipt",
+    "translation_uz": "qabul kvitansiyasi",
+    "definition_en": "signed slip confirming goods arrived intact",
+    "example_en": "In discussions about aviation & global logistics, 'delivery receipt' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «delivery receipt» (qabul kvitansiyasi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 94
+  },
+  {
+    "word": "proof of delivery",
+    "translation_uz": "yetkazish dalili",
+    "definition_en": "photo or signature closing shipping orders",
+    "example_en": "In discussions about aviation & global logistics, 'proof of delivery' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «proof of delivery» (yetkazish dalili) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 95
+  },
+  {
+    "word": "reverse logistics",
+    "translation_uz": "qayta logistika",
+    "definition_en": "routing returned goods back to hubs",
+    "example_en": "In discussions about aviation & global logistics, 'reverse logistics' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «reverse logistics» (qayta logistika) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 96
+  },
+  {
+    "word": "hub and spoke",
+    "translation_uz": "markaz va shoxlar",
+    "definition_en": "network routing parcels through central hubs",
+    "example_en": "In discussions about aviation & global logistics, 'hub and spoke' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «hub and spoke» (markaz va shoxlar) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 97
+  },
+  {
+    "word": "carrier delay",
+    "translation_uz": "tashuvchi kechikishi",
+    "definition_en": "late arrival caused by storms or customs",
+    "example_en": "In discussions about aviation & global logistics, 'carrier delay' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «carrier delay» (tashuvchi kechikishi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 98
+  },
+  {
+    "word": "on-time rate",
+    "translation_uz": "o'z vaqtida yetkazish foizi",
+    "definition_en": "percentage arriving within promised delivery window",
+    "example_en": "In discussions about aviation & global logistics, 'on-time rate' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «on-time rate» (o'z vaqtida yetkazish foizi) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 99
+  },
+  {
+    "word": "customs broker",
+    "translation_uz": "bojxona brokeri",
+    "definition_en": "licensed agent clearing complex border shipments",
+    "example_en": "In discussions about aviation & global logistics, 'customs broker' is a useful and accurate expression.",
+    "example_uz": "Aviatsiya va global logistika bo'yicha suhbatlarda «customs broker» (bojxona brokeri) foydali va aniq atama hisoblanadi.",
+    "cefr_level": "B2",
+    "sort_order": 100
+  }
+]

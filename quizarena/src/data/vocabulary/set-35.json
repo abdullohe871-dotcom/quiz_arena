@@ -1,0 +1,902 @@
+[
+  {
+    "word": "alpaca",
+    "translation_uz": "alpaka",
+    "definition_en": "a soft woolly animal from South America",
+    "example_en": "We often use 'alpaca' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «alpaca» (alpaka) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 1
+  },
+  {
+    "word": "antelope",
+    "translation_uz": "ohular",
+    "definition_en": "a fast graceful horned animal of grasslands",
+    "example_en": "We often use 'antelope' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «antelope» (ohular) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 2
+  },
+  {
+    "word": "badger",
+    "translation_uz": "bo'rsiq",
+    "definition_en": "a small strong mammal with black-white stripes",
+    "example_en": "We often use 'badger' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «badger» (bo'rsiq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 3
+  },
+  {
+    "word": "bat",
+    "translation_uz": "ko'rshapalak",
+    "definition_en": "a small flying mammal active at night",
+    "example_en": "We often use 'bat' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «bat» (ko'rshapalak) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 4
+  },
+  {
+    "word": "beaver",
+    "translation_uz": "qunduz",
+    "definition_en": "a furry animal building wooden river dams",
+    "example_en": "We often use 'beaver' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «beaver» (qunduz) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 5
+  },
+  {
+    "word": "beetle",
+    "translation_uz": "qo'ng'iz",
+    "definition_en": "an insect with hard shiny outer wings",
+    "example_en": "We often use 'beetle' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «beetle» (qo'ng'iz) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 6
+  },
+  {
+    "word": "bison",
+    "translation_uz": "bizon",
+    "definition_en": "a huge wild hairy ox from North America",
+    "example_en": "We often use 'bison' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «bison» (bizon) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 7
+  },
+  {
+    "word": "buffalo",
+    "translation_uz": "buyvol",
+    "definition_en": "a strong heavy wild ox living in herds",
+    "example_en": "We often use 'buffalo' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «buffalo» (buyvol) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 8
+  },
+  {
+    "word": "butterfly",
+    "translation_uz": "kapalak",
+    "definition_en": "a delicate insect with bright colored wings",
+    "example_en": "We often use 'butterfly' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «butterfly» (kapalak) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 9
+  },
+  {
+    "word": "camel",
+    "translation_uz": "tuya",
+    "definition_en": "a tall desert animal with humps on its back",
+    "example_en": "We often use 'camel' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «camel» (tuya) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 10
+  },
+  {
+    "word": "canary",
+    "translation_uz": "kanareyka",
+    "definition_en": "a tiny yellow bird known for sweet singing",
+    "example_en": "We often use 'canary' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «canary» (kanareyka) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 11
+  },
+  {
+    "word": "cheetah",
+    "translation_uz": "gepard",
+    "definition_en": "the fastest spotted wild cat on land",
+    "example_en": "We often use 'cheetah' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «cheetah» (gepard) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 12
+  },
+  {
+    "word": "chimpanzee",
+    "translation_uz": "shimpanze",
+    "definition_en": "a smart ape closely related to humans",
+    "example_en": "We often use 'chimpanzee' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «chimpanzee» (shimpanze) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 13
+  },
+  {
+    "word": "cobra",
+    "translation_uz": "kobra",
+    "definition_en": "a dangerous snake that spreads its neck",
+    "example_en": "We often use 'cobra' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «cobra» (kobra) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 14
+  },
+  {
+    "word": "cockroach",
+    "translation_uz": "tarakan",
+    "definition_en": "a tough brown insect living in warm places",
+    "example_en": "We often use 'cockroach' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «cockroach» (tarakan) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 15
+  },
+  {
+    "word": "coral",
+    "translation_uz": "marjon",
+    "definition_en": "tiny sea creatures forming colorful reefs",
+    "example_en": "We often use 'coral' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «coral» (marjon) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 16
+  },
+  {
+    "word": "cougar",
+    "translation_uz": "puma",
+    "definition_en": "a large wild mountain cat of the Americas",
+    "example_en": "We often use 'cougar' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «cougar» (puma) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 17
+  },
+  {
+    "word": "crab",
+    "translation_uz": "qisqichbaqa",
+    "definition_en": "a sea creature walking sideways with claws",
+    "example_en": "We often use 'crab' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «crab» (qisqichbaqa) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 18
+  },
+  {
+    "word": "crane bird",
+    "translation_uz": "turna",
+    "definition_en": "a tall graceful wading bird with long legs",
+    "example_en": "We often use 'crane bird' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «crane bird» (turna) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 19
+  },
+  {
+    "word": "crocodile",
+    "translation_uz": "timsoh",
+    "definition_en": "a large river reptile with strong sharp jaws",
+    "example_en": "We often use 'crocodile' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «crocodile» (timsoh) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 20
+  },
+  {
+    "word": "crow",
+    "translation_uz": "qarg'a",
+    "definition_en": "a clever shiny black bird with loud calls",
+    "example_en": "We often use 'crow' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «crow» (qarg'a) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 21
+  },
+  {
+    "word": "deer",
+    "translation_uz": "kiyik",
+    "definition_en": "a gentle forest animal with branched antlers",
+    "example_en": "We often use 'deer' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «deer» (kiyik) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 22
+  },
+  {
+    "word": "dolphin",
+    "translation_uz": "delfin",
+    "definition_en": "an intelligent friendly sea mammal",
+    "example_en": "We often use 'dolphin' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «dolphin» (delfin) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 23
+  },
+  {
+    "word": "donkey",
+    "translation_uz": "eshak",
+    "definition_en": "a sturdy gray animal carrying heavy loads",
+    "example_en": "We often use 'donkey' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «donkey» (eshak) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 24
+  },
+  {
+    "word": "dragonfly",
+    "translation_uz": "ninachi",
+    "definition_en": "a slender insect flying fast over ponds",
+    "example_en": "We often use 'dragonfly' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «dragonfly» (ninachi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 25
+  },
+  {
+    "word": "duckling",
+    "translation_uz": "o'rdakcha",
+    "definition_en": "a very young small duck swimming in ponds",
+    "example_en": "We often use 'duckling' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «duckling» (o'rdakcha) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 26
+  },
+  {
+    "word": "eagle",
+    "translation_uz": "burgut",
+    "definition_en": "a powerful large bird with keen eyesight",
+    "example_en": "We often use 'eagle' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «eagle» (burgut) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 27
+  },
+  {
+    "word": "hedgehog",
+    "translation_uz": "tipratikan",
+    "definition_en": "a tiny mammal covered in sharp protective spines",
+    "example_en": "We often use 'hedgehog' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «hedgehog» (tipratikan) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 28
+  },
+  {
+    "word": "elk",
+    "translation_uz": "los",
+    "definition_en": "a giant deer living in cold northern woods",
+    "example_en": "We often use 'elk' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «elk» (los) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 29
+  },
+  {
+    "word": "falcon",
+    "translation_uz": "lochin",
+    "definition_en": "a swift hunting bird trained to fly fast",
+    "example_en": "We often use 'falcon' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «falcon» (lochin) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 30
+  },
+  {
+    "word": "flamingo",
+    "translation_uz": "flamingo",
+    "definition_en": "a tall pink bird standing on one leg",
+    "example_en": "We often use 'flamingo' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «flamingo» (flamingo) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 31
+  },
+  {
+    "word": "fox",
+    "translation_uz": "tulki",
+    "definition_en": "a clever wild dog with a bushy tail",
+    "example_en": "We often use 'fox' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «fox» (tulki) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 32
+  },
+  {
+    "word": "frog",
+    "translation_uz": "qurbaqa",
+    "definition_en": "a small green jumping animal near water",
+    "example_en": "We often use 'frog' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «frog» (qurbaqa) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 33
+  },
+  {
+    "word": "gazelle",
+    "translation_uz": "jayron",
+    "definition_en": "a slender fast deer living in dry plains",
+    "example_en": "We often use 'gazelle' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «gazelle» (jayron) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 34
+  },
+  {
+    "word": "giraffe",
+    "translation_uz": "jirafa",
+    "definition_en": "the tallest animal with a very long neck",
+    "example_en": "We often use 'giraffe' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «giraffe» (jirafa) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 35
+  },
+  {
+    "word": "goat",
+    "translation_uz": "echki",
+    "definition_en": "a sure-footed farm animal giving milk",
+    "example_en": "We often use 'goat' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «goat» (echki) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 36
+  },
+  {
+    "word": "goldfish",
+    "translation_uz": "oltin baliq",
+    "definition_en": "a tiny bright orange pet fish in bowls",
+    "example_en": "We often use 'goldfish' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «goldfish» (oltin baliq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 37
+  },
+  {
+    "word": "goose",
+    "translation_uz": "g'oz",
+    "definition_en": "a large white water bird with a long neck",
+    "example_en": "We often use 'goose' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «goose» (g'oz) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 38
+  },
+  {
+    "word": "gorilla",
+    "translation_uz": "gorilla",
+    "definition_en": "the largest powerful ape of African forests",
+    "example_en": "We often use 'gorilla' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «gorilla» (gorilla) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 39
+  },
+  {
+    "word": "grasshopper",
+    "translation_uz": "chigirtka",
+    "definition_en": "a green insect leaping high through grass",
+    "example_en": "We often use 'grasshopper' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «grasshopper» (chigirtka) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 40
+  },
+  {
+    "word": "hamster",
+    "translation_uz": "xomyak",
+    "definition_en": "a tiny furry pet storing seeds in cheeks",
+    "example_en": "We often use 'hamster' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «hamster» (xomyak) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 41
+  },
+  {
+    "word": "hawk",
+    "translation_uz": "qarchig'ay",
+    "definition_en": "a sharp-eyed bird swooping down for prey",
+    "example_en": "We often use 'hawk' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «hawk» (qarchig'ay) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 42
+  },
+  {
+    "word": "heron",
+    "translation_uz": "qoqilg'a",
+    "definition_en": "a long-legged bird catching fish in rivers",
+    "example_en": "We often use 'heron' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «heron» (qoqilg'a) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 43
+  },
+  {
+    "word": "hippo",
+    "translation_uz": "begemot",
+    "definition_en": "a huge heavy river mammal with wide jaws",
+    "example_en": "We often use 'hippo' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «hippo» (begemot) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 44
+  },
+  {
+    "word": "honeybee",
+    "translation_uz": "asalari",
+    "definition_en": "a busy yellow insect making sweet honey",
+    "example_en": "We often use 'honeybee' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «honeybee» (asalari) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 45
+  },
+  {
+    "word": "hyena",
+    "translation_uz": "giyena",
+    "definition_en": "a strong wild animal known for laughing cries",
+    "example_en": "We often use 'hyena' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «hyena» (giyena) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 46
+  },
+  {
+    "word": "iguana",
+    "translation_uz": "iguana",
+    "definition_en": "a large green lizard living in warm trees",
+    "example_en": "We often use 'iguana' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «iguana» (iguana) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 47
+  },
+  {
+    "word": "jaguar",
+    "translation_uz": "yaguar",
+    "definition_en": "a strong spotted wild cat of rainforests",
+    "example_en": "We often use 'jaguar' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «jaguar» (yaguar) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 48
+  },
+  {
+    "word": "jellyfish",
+    "translation_uz": "meduza",
+    "definition_en": "a soft see-through sea animal with tentacles",
+    "example_en": "We often use 'jellyfish' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «jellyfish» (meduza) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 49
+  },
+  {
+    "word": "kangaroo",
+    "translation_uz": "kenguru",
+    "definition_en": "a jumping Australian animal carrying a pouch",
+    "example_en": "We often use 'kangaroo' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «kangaroo» (kenguru) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 50
+  },
+  {
+    "word": "kitten",
+    "translation_uz": "mushukcha",
+    "definition_en": "a very young small playful baby cat",
+    "example_en": "We often use 'kitten' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «kitten» (mushukcha) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 51
+  },
+  {
+    "word": "koala",
+    "translation_uz": "koala",
+    "definition_en": "a gentle gray tree animal eating eucalyptus",
+    "example_en": "We often use 'koala' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «koala» (koala) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 52
+  },
+  {
+    "word": "ladybug",
+    "translation_uz": "xonqizi",
+    "definition_en": "a tiny red beetle spotted with black dots",
+    "example_en": "We often use 'ladybug' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «ladybug» (xonqizi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 53
+  },
+  {
+    "word": "leopard",
+    "translation_uz": "qoplon",
+    "definition_en": "a sleek spotted wild cat climbing trees",
+    "example_en": "We often use 'leopard' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «leopard» (qoplon) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 54
+  },
+  {
+    "word": "lizard",
+    "translation_uz": "kaltakesak",
+    "definition_en": "a small scaly reptile basking in sunlight",
+    "example_en": "We often use 'lizard' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «lizard» (kaltakesak) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 55
+  },
+  {
+    "word": "llama",
+    "translation_uz": "lama",
+    "definition_en": "a tall South American pack animal with wool",
+    "example_en": "We often use 'llama' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «llama» (lama) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 56
+  },
+  {
+    "word": "lobster",
+    "translation_uz": "omar",
+    "definition_en": "a large sea crustacean with heavy front claws",
+    "example_en": "We often use 'lobster' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «lobster» (omar) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 57
+  },
+  {
+    "word": "magpie",
+    "translation_uz": "hakkacha",
+    "definition_en": "a smart black-and-white bird loving shiny items",
+    "example_en": "We often use 'magpie' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «magpie» (hakkacha) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 58
+  },
+  {
+    "word": "mole",
+    "translation_uz": "krot",
+    "definition_en": "a small blind animal digging underground tunnels",
+    "example_en": "We often use 'mole' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «mole» (krot) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 59
+  },
+  {
+    "word": "mosquito",
+    "translation_uz": "chivin",
+    "definition_en": "a tiny flying insect that bites warm skin",
+    "example_en": "We often use 'mosquito' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «mosquito» (chivin) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 60
+  },
+  {
+    "word": "moth",
+    "translation_uz": "kapalakcha",
+    "definition_en": "a quiet furry insect drawn toward bright lamps",
+    "example_en": "We often use 'moth' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «moth» (kapalakcha) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 61
+  },
+  {
+    "word": "octopus",
+    "translation_uz": "sakkizoyoq",
+    "definition_en": "a clever sea animal with eight long arms",
+    "example_en": "We often use 'octopus' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «octopus» (sakkizoyoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 62
+  },
+  {
+    "word": "ostrich",
+    "translation_uz": "tuyaqush",
+    "definition_en": "the largest flightless bird running very fast",
+    "example_en": "We often use 'ostrich' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «ostrich» (tuyaqush) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 63
+  },
+  {
+    "word": "otter",
+    "translation_uz": "qunduzcha",
+    "definition_en": "a playful sleek mammal swimming in rivers",
+    "example_en": "We often use 'otter' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «otter» (qunduzcha) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 64
+  },
+  {
+    "word": "owl",
+    "translation_uz": "boyqush",
+    "definition_en": "a quiet night bird with large round eyes",
+    "example_en": "We often use 'owl' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «owl» (boyqush) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 65
+  },
+  {
+    "word": "panda",
+    "translation_uz": "panda",
+    "definition_en": "a gentle black-and-white bear eating bamboo",
+    "example_en": "We often use 'panda' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «panda» (panda) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 66
+  },
+  {
+    "word": "panther",
+    "translation_uz": "pantera",
+    "definition_en": "a sleek dark big cat moving silently",
+    "example_en": "We often use 'panther' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «panther» (pantera) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 67
+  },
+  {
+    "word": "parrot",
+    "translation_uz": "to'ti",
+    "definition_en": "a bright tropical bird able to mimic speech",
+    "example_en": "We often use 'parrot' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «parrot» (to'ti) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 68
+  },
+  {
+    "word": "peacock",
+    "translation_uz": "tovus",
+    "definition_en": "a colorful bird spreading wide patterned tail feathers",
+    "example_en": "We often use 'peacock' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «peacock» (tovus) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 69
+  },
+  {
+    "word": "pelican",
+    "translation_uz": "saqoqush",
+    "definition_en": "a large water bird with a wide beak pouch",
+    "example_en": "We often use 'pelican' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «pelican» (saqoqush) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 70
+  },
+  {
+    "word": "penguin",
+    "translation_uz": "pingvin",
+    "definition_en": "a black-and-white sea bird that swims smoothly",
+    "example_en": "We often use 'penguin' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «penguin» (pingvin) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 71
+  },
+  {
+    "word": "pigeon",
+    "translation_uz": "kabutar",
+    "definition_en": "a common soft gray bird living in cities",
+    "example_en": "We often use 'pigeon' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «pigeon» (kabutar) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 72
+  },
+  {
+    "word": "porcupine",
+    "translation_uz": "jayra",
+    "definition_en": "a slow forest animal covered in long quills",
+    "example_en": "We often use 'porcupine' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «porcupine» (jayra) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 73
+  },
+  {
+    "word": "puppy",
+    "translation_uz": "kuchukcha",
+    "definition_en": "a very young small lively baby dog",
+    "example_en": "We often use 'puppy' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «puppy» (kuchukcha) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 74
+  },
+  {
+    "word": "raccoon",
+    "translation_uz": "yenot",
+    "definition_en": "a clever gray mammal with a ringed tail",
+    "example_en": "We often use 'raccoon' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «raccoon» (yenot) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 75
+  },
+  {
+    "word": "raven",
+    "translation_uz": "qora qarg'a",
+    "definition_en": "a large intelligent glossy black bird",
+    "example_en": "We often use 'raven' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «raven» (qora qarg'a) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 76
+  },
+  {
+    "word": "reindeer",
+    "translation_uz": "shimol bug'usi",
+    "definition_en": "a strong northern deer pulling winter sleds",
+    "example_en": "We often use 'reindeer' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «reindeer» (shimol bug'usi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 77
+  },
+  {
+    "word": "rhino",
+    "translation_uz": "karkidon",
+    "definition_en": "a huge thick-skinned animal with nose horns",
+    "example_en": "We often use 'rhino' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «rhino» (karkidon) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 78
+  },
+  {
+    "word": "rooster",
+    "translation_uz": "xo'roz",
+    "definition_en": "a male farm bird crowing at sunrise",
+    "example_en": "We often use 'rooster' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «rooster» (xo'roz) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 79
+  },
+  {
+    "word": "salmon",
+    "translation_uz": "losos",
+    "definition_en": "a pink fish swimming upstream to lay eggs",
+    "example_en": "We often use 'salmon' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «salmon» (losos) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 80
+  },
+  {
+    "word": "scorpion",
+    "translation_uz": "chayon",
+    "definition_en": "a desert creature with a curved stinging tail",
+    "example_en": "We often use 'scorpion' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «scorpion» (chayon) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 81
+  },
+  {
+    "word": "seahorse",
+    "translation_uz": "dengiz otni",
+    "definition_en": "a tiny curled fish drifting upright in seaweed",
+    "example_en": "We often use 'seahorse' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «seahorse» (dengiz otni) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 82
+  },
+  {
+    "word": "seal",
+    "translation_uz": "tyulen",
+    "definition_en": "a smooth flipper mammal resting on icy shores",
+    "example_en": "We often use 'seal' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «seal» (tyulen) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 83
+  },
+  {
+    "word": "shark",
+    "translation_uz": "akula",
+    "definition_en": "a fast powerful ocean fish with sharp teeth",
+    "example_en": "We often use 'shark' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «shark» (akula) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 84
+  },
+  {
+    "word": "shrimp",
+    "translation_uz": "qisqich",
+    "definition_en": "a tiny curved sea creature eaten cooked",
+    "example_en": "We often use 'shrimp' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «shrimp» (qisqich) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 85
+  },
+  {
+    "word": "snail",
+    "translation_uz": "shilliqqurt",
+    "definition_en": "a slow garden creature carrying a spiral shell",
+    "example_en": "We often use 'snail' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «snail» (shilliqqurt) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 86
+  },
+  {
+    "word": "sparrow",
+    "translation_uz": "chumchuq",
+    "definition_en": "a tiny brown friendly bird common in yards",
+    "example_en": "We often use 'sparrow' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «sparrow» (chumchuq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 87
+  },
+  {
+    "word": "spider",
+    "translation_uz": "o'rgimchak",
+    "definition_en": "an eight-legged creature spinning fine silk webs",
+    "example_en": "We often use 'spider' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «spider» (o'rgimchak) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 88
+  },
+  {
+    "word": "squirrel",
+    "translation_uz": "olmaxon",
+    "definition_en": "a nimble tree mammal with a fluffy tail",
+    "example_en": "We often use 'squirrel' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «squirrel» (olmaxon) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 89
+  },
+  {
+    "word": "starfish",
+    "translation_uz": "dengiz yulduzi",
+    "definition_en": "a five-armed sea animal resting on rocks",
+    "example_en": "We often use 'starfish' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «starfish» (dengiz yulduzi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 90
+  },
+  {
+    "word": "stork",
+    "translation_uz": "laylak",
+    "definition_en": "a tall white bird nesting on high roofs",
+    "example_en": "We often use 'stork' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «stork» (laylak) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 91
+  },
+  {
+    "word": "swan",
+    "translation_uz": "oqqush",
+    "definition_en": "a large pure white bird gliding on lakes",
+    "example_en": "We often use 'swan' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «swan» (oqqush) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 92
+  },
+  {
+    "word": "tiger",
+    "translation_uz": "yo'lbars",
+    "definition_en": "a huge striped wild cat living in jungles",
+    "example_en": "We often use 'tiger' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «tiger» (yo'lbars) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 93
+  },
+  {
+    "word": "tortoise",
+    "translation_uz": "toshbaqa",
+    "definition_en": "a slow land reptile wearing a hard shell",
+    "example_en": "We often use 'tortoise' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «tortoise» (toshbaqa) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 94
+  },
+  {
+    "word": "turkey",
+    "translation_uz": "kurka",
+    "definition_en": "a large plump farm bird with fanned feathers",
+    "example_en": "We often use 'turkey' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «turkey» (kurka) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 95
+  },
+  {
+    "word": "turtle",
+    "translation_uz": "dengiz toshbaqasi",
+    "definition_en": "a swimming reptile with a tough flat shell",
+    "example_en": "We often use 'turtle' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «turtle» (dengiz toshbaqasi) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 96
+  },
+  {
+    "word": "vulture",
+    "translation_uz": "kalxat",
+    "definition_en": "a large soaring bird cleaning wild plains",
+    "example_en": "We often use 'vulture' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «vulture» (kalxat) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 97
+  },
+  {
+    "word": "walrus",
+    "translation_uz": "morj",
+    "definition_en": "a huge arctic mammal with two long tusks",
+    "example_en": "We often use 'walrus' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «walrus» (morj) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 98
+  },
+  {
+    "word": "whale",
+    "translation_uz": "kit",
+    "definition_en": "the largest gentle mammal swimming in oceans",
+    "example_en": "We often use 'whale' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «whale» (kit) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 99
+  },
+  {
+    "word": "wolf",
+    "translation_uz": "bo'ri",
+    "definition_en": "a strong wild dog hunting in forest packs",
+    "example_en": "We often use 'wolf' when talking about animals, habitats & wildlife.",
+    "example_uz": "Hayvonlar va yovvoyi tabiat haqida gapirganda «wolf» (bo'ri) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 100
+  }
+]
