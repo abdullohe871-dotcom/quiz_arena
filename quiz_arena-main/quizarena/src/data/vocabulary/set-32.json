@@ -1,0 +1,902 @@
+[
+  {
+    "word": "wake up",
+    "translation_uz": "uyg'onmoq",
+    "definition_en": "stop sleeping and open your eyes",
+    "example_en": "We often use 'wake up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «wake up» (uyg'onmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 1
+  },
+  {
+    "word": "turn on",
+    "translation_uz": "yoqmoq",
+    "definition_en": "switch on a light or machine",
+    "example_en": "We often use 'turn on' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «turn on» (yoqmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 2
+  },
+  {
+    "word": "turn off",
+    "translation_uz": "o'chirmoq",
+    "definition_en": "switch off a light or device",
+    "example_en": "We often use 'turn off' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «turn off» (o'chirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 3
+  },
+  {
+    "word": "turn up",
+    "translation_uz": "balandlatmoq",
+    "definition_en": "make sound or heat stronger",
+    "example_en": "We often use 'turn up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «turn up» (balandlatmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 4
+  },
+  {
+    "word": "turn down",
+    "translation_uz": "pasaytirmoq",
+    "definition_en": "lower volume or refuse an offer",
+    "example_en": "We often use 'turn down' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «turn down» (pasaytirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 5
+  },
+  {
+    "word": "put on",
+    "translation_uz": "kiymoq",
+    "definition_en": "place clothes or shoes on your body",
+    "example_en": "We often use 'put on' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «put on» (kiymoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 6
+  },
+  {
+    "word": "take off",
+    "translation_uz": "yechmoq",
+    "definition_en": "remove clothes or leave the ground",
+    "example_en": "We often use 'take off' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «take off» (yechmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 7
+  },
+  {
+    "word": "sit down",
+    "translation_uz": "o'tirmoq",
+    "definition_en": "move into a sitting position",
+    "example_en": "We often use 'sit down' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «sit down» (o'tirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 8
+  },
+  {
+    "word": "stand up",
+    "translation_uz": "tik turmoq",
+    "definition_en": "rise onto your feet",
+    "example_en": "We often use 'stand up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «stand up» (tik turmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 9
+  },
+  {
+    "word": "come in",
+    "translation_uz": "kirmoq",
+    "definition_en": "enter a room or building",
+    "example_en": "We often use 'come in' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «come in» (kirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 10
+  },
+  {
+    "word": "go out",
+    "translation_uz": "tashqariga chiqmoq",
+    "definition_en": "leave home to meet friends",
+    "example_en": "We often use 'go out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «go out» (tashqariga chiqmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 11
+  },
+  {
+    "word": "go back",
+    "translation_uz": "qaytmoq",
+    "definition_en": "return to a previous place",
+    "example_en": "We often use 'go back' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «go back» (qaytmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 12
+  },
+  {
+    "word": "come back",
+    "translation_uz": "qaytib kelmoq",
+    "definition_en": "return to where you started",
+    "example_en": "We often use 'come back' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «come back» (qaytib kelmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 13
+  },
+  {
+    "word": "pick up",
+    "translation_uz": "ko'tarib olmoq",
+    "definition_en": "lift something or collect someone",
+    "example_en": "We often use 'pick up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «pick up» (ko'tarib olmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 14
+  },
+  {
+    "word": "put down",
+    "translation_uz": "qo'ymoq",
+    "definition_en": "place something on a flat surface",
+    "example_en": "We often use 'put down' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «put down» (qo'ymoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 15
+  },
+  {
+    "word": "put away",
+    "translation_uz": "yig'ishtirmoq",
+    "definition_en": "store items back in their right place",
+    "example_en": "We often use 'put away' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «put away» (yig'ishtirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 16
+  },
+  {
+    "word": "throw away",
+    "translation_uz": "tashlab yubormoq",
+    "definition_en": "put unwanted things into the trash",
+    "example_en": "We often use 'throw away' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «throw away» (tashlab yubormoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 17
+  },
+  {
+    "word": "clean up",
+    "translation_uz": "tozalamoq",
+    "definition_en": "make a messy room tidy again",
+    "example_en": "We often use 'clean up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «clean up» (tozalamoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 18
+  },
+  {
+    "word": "wash up",
+    "translation_uz": "idish yuvmoq",
+    "definition_en": "clean dirty plates after a meal",
+    "example_en": "We often use 'wash up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «wash up» (idish yuvmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 19
+  },
+  {
+    "word": "tidy up",
+    "translation_uz": "tartibga keltirmoq",
+    "definition_en": "arrange items neatly around a room",
+    "example_en": "We often use 'tidy up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «tidy up» (tartibga keltirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 20
+  },
+  {
+    "word": "look for",
+    "translation_uz": "qidirmoq",
+    "definition_en": "try to find something lost",
+    "example_en": "We often use 'look for' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «look for» (qidirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 21
+  },
+  {
+    "word": "look after",
+    "translation_uz": "g'amxo'rlik qilmoq",
+    "definition_en": "take care of a child or pet",
+    "example_en": "We often use 'look after' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «look after» (g'amxo'rlik qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 22
+  },
+  {
+    "word": "look up",
+    "translation_uz": "lug'atdan topmoq",
+    "definition_en": "search for information or a word",
+    "example_en": "We often use 'look up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «look up» (lug'atdan topmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 23
+  },
+  {
+    "word": "look forward to",
+    "translation_uz": "intizorlik bilan kutmoq",
+    "definition_en": "feel excited about a future event",
+    "example_en": "We often use 'look forward to' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «look forward to» (intizorlik bilan kutmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 24
+  },
+  {
+    "word": "find out",
+    "translation_uz": "bilib olmoq",
+    "definition_en": "discover a fact or piece of news",
+    "example_en": "We often use 'find out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «find out» (bilib olmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 25
+  },
+  {
+    "word": "write down",
+    "translation_uz": "yozib olmoq",
+    "definition_en": "record notes on paper",
+    "example_en": "We often use 'write down' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «write down» (yozib olmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 26
+  },
+  {
+    "word": "fill in",
+    "translation_uz": "to'ldirmoq",
+    "definition_en": "write details inside a blank form",
+    "example_en": "We often use 'fill in' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «fill in» (to'ldirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 27
+  },
+  {
+    "word": "fill out",
+    "translation_uz": "anketa to'ldirmoq",
+    "definition_en": "complete all sections of a form",
+    "example_en": "We often use 'fill out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «fill out» (anketa to'ldirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 28
+  },
+  {
+    "word": "hand in",
+    "translation_uz": "topshirmoq",
+    "definition_en": "give homework or a report to a teacher",
+    "example_en": "We often use 'hand in' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «hand in» (topshirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 29
+  },
+  {
+    "word": "give back",
+    "translation_uz": "qaytarib bermoq",
+    "definition_en": "return something you borrowed",
+    "example_en": "We often use 'give back' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «give back» (qaytarib bermoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 30
+  },
+  {
+    "word": "give up",
+    "translation_uz": "taslim bo'lmoq",
+    "definition_en": "stop trying or quit a bad habit",
+    "example_en": "We often use 'give up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «give up» (taslim bo'lmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 31
+  },
+  {
+    "word": "grow up",
+    "translation_uz": "ulg'aymoq",
+    "definition_en": "change slowly from child to adult",
+    "example_en": "We often use 'grow up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «grow up» (ulg'aymoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 32
+  },
+  {
+    "word": "hang out",
+    "translation_uz": "vaqt o'tkazmoq",
+    "definition_en": "spend relaxed time with friends",
+    "example_en": "We often use 'hang out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «hang out» (vaqt o'tkazmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 33
+  },
+  {
+    "word": "hang up",
+    "translation_uz": "go'shakni qo'ymoq",
+    "definition_en": "end a telephone call",
+    "example_en": "We often use 'hang up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «hang up» (go'shakni qo'ymoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 34
+  },
+  {
+    "word": "hurry up",
+    "translation_uz": "shoshilmoq",
+    "definition_en": "move or act much faster",
+    "example_en": "We often use 'hurry up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «hurry up» (shoshilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 35
+  },
+  {
+    "word": "calm down",
+    "translation_uz": "tinchlanmoq",
+    "definition_en": "stop feeling angry or worried",
+    "example_en": "We often use 'calm down' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «calm down» (tinchlanmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 36
+  },
+  {
+    "word": "cheer up",
+    "translation_uz": "kayfiyatni ko'tarmoq",
+    "definition_en": "become happier after feeling sad",
+    "example_en": "We often use 'cheer up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «cheer up» (kayfiyatni ko'tarmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 37
+  },
+  {
+    "word": "slow down",
+    "translation_uz": "sekinlashmoq",
+    "definition_en": "reduce your walking or driving speed",
+    "example_en": "We often use 'slow down' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «slow down» (sekinlashmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 38
+  },
+  {
+    "word": "speed up",
+    "translation_uz": "tezlashmoq",
+    "definition_en": "move or work at a faster pace",
+    "example_en": "We often use 'speed up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «speed up» (tezlashmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 39
+  },
+  {
+    "word": "check in",
+    "translation_uz": "ro'yxatdan o'tmoq",
+    "definition_en": "register upon arriving at a hotel",
+    "example_en": "We often use 'check in' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «check in» (ro'yxatdan o'tmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 40
+  },
+  {
+    "word": "check out",
+    "translation_uz": "chiqib ketmoq",
+    "definition_en": "pay the bill and leave a hotel",
+    "example_en": "We often use 'check out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «check out» (chiqib ketmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 41
+  },
+  {
+    "word": "get on",
+    "translation_uz": "chiqmoq",
+    "definition_en": "board a bus, train, or bicycle",
+    "example_en": "We often use 'get on' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «get on» (chiqmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 42
+  },
+  {
+    "word": "get off",
+    "translation_uz": "tushmoq",
+    "definition_en": "leave a bus, train, or plane",
+    "example_en": "We often use 'get off' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «get off» (tushmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 43
+  },
+  {
+    "word": "get in",
+    "translation_uz": "ichiga o'tirmoq",
+    "definition_en": "enter a small car or taxi",
+    "example_en": "We often use 'get in' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «get in» (ichiga o'tirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 44
+  },
+  {
+    "word": "get out",
+    "translation_uz": "tushib chiqmoq",
+    "definition_en": "exit a small car or room",
+    "example_en": "We often use 'get out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «get out» (tushib chiqmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 45
+  },
+  {
+    "word": "run out of",
+    "translation_uz": "tugab qolmoq",
+    "definition_en": "have no more of something left",
+    "example_en": "We often use 'run out of' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «run out of» (tugab qolmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 46
+  },
+  {
+    "word": "try on",
+    "translation_uz": "kiyib ko'rmoq",
+    "definition_en": "wear clothes briefly to check size",
+    "example_en": "We often use 'try on' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «try on» (kiyib ko'rmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 47
+  },
+  {
+    "word": "pay back",
+    "translation_uz": "qarzni qaytarmoq",
+    "definition_en": "return money owed to someone",
+    "example_en": "We often use 'pay back' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «pay back» (qarzni qaytarmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 48
+  },
+  {
+    "word": "save up",
+    "translation_uz": "pul yig'moq",
+    "definition_en": "keep money aside for a big purchase",
+    "example_en": "We often use 'save up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «save up» (pul yig'moq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 49
+  },
+  {
+    "word": "eat out",
+    "translation_uz": "tashqarida ovqatlanmoq",
+    "definition_en": "have a meal at a restaurant",
+    "example_en": "We often use 'eat out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «eat out» (tashqarida ovqatlanmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 50
+  },
+  {
+    "word": "work out",
+    "translation_uz": "mashq qilmoq",
+    "definition_en": "exercise regularly at a gym",
+    "example_en": "We often use 'work out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «work out» (mashq qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 51
+  },
+  {
+    "word": "warm up",
+    "translation_uz": "qizib olmoq",
+    "definition_en": "do light stretches before sport",
+    "example_en": "We often use 'warm up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «warm up» (qizib olmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 52
+  },
+  {
+    "word": "lie down",
+    "translation_uz": "yotmoq",
+    "definition_en": "rest flat on a bed or sofa",
+    "example_en": "We often use 'lie down' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «lie down» (yotmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 53
+  },
+  {
+    "word": "move in",
+    "translation_uz": "ko'chib kirmoq",
+    "definition_en": "bring furniture into a new home",
+    "example_en": "We often use 'move in' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «move in» (ko'chib kirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 54
+  },
+  {
+    "word": "move out",
+    "translation_uz": "ko'chib chiqmoq",
+    "definition_en": "leave a home to live elsewhere",
+    "example_en": "We often use 'move out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «move out» (ko'chib chiqmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 55
+  },
+  {
+    "word": "stay in",
+    "translation_uz": "uyda qolmoq",
+    "definition_en": "spend the evening at home",
+    "example_en": "We often use 'stay in' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «stay in» (uyda qolmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 56
+  },
+  {
+    "word": "stay up",
+    "translation_uz": "kech uxlamoq",
+    "definition_en": "go to bed later than usual",
+    "example_en": "We often use 'stay up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «stay up» (kech uxlamoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 57
+  },
+  {
+    "word": "drop off",
+    "translation_uz": "tashlab ketmoq",
+    "definition_en": "leave a person or parcel somewhere",
+    "example_en": "We often use 'drop off' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «drop off» (tashlab ketmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 58
+  },
+  {
+    "word": "log in",
+    "translation_uz": "tizimga kirmoq",
+    "definition_en": "enter a password to open an account",
+    "example_en": "We often use 'log in' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «log in» (tizimga kirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 59
+  },
+  {
+    "word": "log out",
+    "translation_uz": "tizimdan chiqmoq",
+    "definition_en": "close your account session safely",
+    "example_en": "We often use 'log out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «log out» (tizimdan chiqmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 60
+  },
+  {
+    "word": "sign up",
+    "translation_uz": "ro'yxatdan o'tmoq",
+    "definition_en": "join a website, class, or club",
+    "example_en": "We often use 'sign up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «sign up» (ro'yxatdan o'tmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 61
+  },
+  {
+    "word": "set up",
+    "translation_uz": "sozlamoq",
+    "definition_en": "prepare a device or meeting for use",
+    "example_en": "We often use 'set up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «set up» (sozlamoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 62
+  },
+  {
+    "word": "plug in",
+    "translation_uz": "rozetkaga ulamoq",
+    "definition_en": "connect a power cord to electricity",
+    "example_en": "We often use 'plug in' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «plug in» (rozetkaga ulamoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 63
+  },
+  {
+    "word": "unplug",
+    "translation_uz": "rozetkadan uzmoq",
+    "definition_en": "pull a power plug out of a wall",
+    "example_en": "We often use 'unplug' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «unplug» (rozetkadan uzmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 64
+  },
+  {
+    "word": "call back",
+    "translation_uz": "qayta qo'ng'iroq qilmoq",
+    "definition_en": "phone someone again later",
+    "example_en": "We often use 'call back' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «call back» (qayta qo'ng'iroq qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 65
+  },
+  {
+    "word": "ring up",
+    "translation_uz": "telefon qilmoq",
+    "definition_en": "make a telephone call to someone",
+    "example_en": "We often use 'ring up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «ring up» (telefon qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 66
+  },
+  {
+    "word": "speak up",
+    "translation_uz": "balandroq gapirmoq",
+    "definition_en": "talk more loudly so others hear",
+    "example_en": "We often use 'speak up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «speak up» (balandroq gapirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 67
+  },
+  {
+    "word": "hold on",
+    "translation_uz": "kutib turmoq",
+    "definition_en": "wait for a short moment",
+    "example_en": "We often use 'hold on' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «hold on» (kutib turmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 68
+  },
+  {
+    "word": "wait up",
+    "translation_uz": "kutib o'tirmoq",
+    "definition_en": "stay awake until someone gets home",
+    "example_en": "We often use 'wait up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «wait up» (kutib o'tirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 69
+  },
+  {
+    "word": "break down",
+    "translation_uz": "buzilib qolmoq",
+    "definition_en": "stop working suddenly like a car",
+    "example_en": "We often use 'break down' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «break down» (buzilib qolmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 70
+  },
+  {
+    "word": "carry on",
+    "translation_uz": "davom ettirmoq",
+    "definition_en": "keep doing what you started",
+    "example_en": "We often use 'carry on' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «carry on» (davom ettirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 71
+  },
+  {
+    "word": "close down",
+    "translation_uz": "yopilmoq",
+    "definition_en": "stop operating permanently as a shop",
+    "example_en": "We often use 'close down' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «close down» (yopilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 72
+  },
+  {
+    "word": "cross out",
+    "translation_uz": "chizib tashlamoq",
+    "definition_en": "draw a line through wrong words",
+    "example_en": "We often use 'cross out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «cross out» (chizib tashlamoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 73
+  },
+  {
+    "word": "cut down",
+    "translation_uz": "kamaytirmoq",
+    "definition_en": "use or eat less of something",
+    "example_en": "We often use 'cut down' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «cut down» (kamaytirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 74
+  },
+  {
+    "word": "cut out",
+    "translation_uz": "qirqib olmoq",
+    "definition_en": "remove a shape with scissors",
+    "example_en": "We often use 'cut out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «cut out» (qirqib olmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 75
+  },
+  {
+    "word": "end up",
+    "translation_uz": "oxirida bo'lib qolmoq",
+    "definition_en": "finally arrive in a situation",
+    "example_en": "We often use 'end up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «end up» (oxirida bo'lib qolmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 76
+  },
+  {
+    "word": "fall down",
+    "translation_uz": "yiqilib tushmoq",
+    "definition_en": "drop suddenly to the ground",
+    "example_en": "We often use 'fall down' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «fall down» (yiqilib tushmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 77
+  },
+  {
+    "word": "get along",
+    "translation_uz": "chiqishmoq",
+    "definition_en": "have a warm friendly relationship",
+    "example_en": "We often use 'get along' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «get along» (chiqishmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 78
+  },
+  {
+    "word": "get together",
+    "translation_uz": "yig'ilmoq",
+    "definition_en": "meet up with friends or family",
+    "example_en": "We often use 'get together' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «get together» (yig'ilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 79
+  },
+  {
+    "word": "go away",
+    "translation_uz": "ketib qolmoq",
+    "definition_en": "leave a place for a few days",
+    "example_en": "We often use 'go away' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «go away» (ketib qolmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 80
+  },
+  {
+    "word": "go on",
+    "translation_uz": "sodir bo'lmoq",
+    "definition_en": "happen or continue happening",
+    "example_en": "We often use 'go on' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «go on» (sodir bo'lmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 81
+  },
+  {
+    "word": "keep on",
+    "translation_uz": "davom etmoq",
+    "definition_en": "do something repeatedly without stopping",
+    "example_en": "We often use 'keep on' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «keep on» (davom etmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 82
+  },
+  {
+    "word": "keep up",
+    "translation_uz": "yetib olmoq",
+    "definition_en": "move or learn at the same speed",
+    "example_en": "We often use 'keep up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «keep up» (yetib olmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 83
+  },
+  {
+    "word": "leave out",
+    "translation_uz": "tushirib qoldirmoq",
+    "definition_en": "omit something from a list",
+    "example_en": "We often use 'leave out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «leave out» (tushirib qoldirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 84
+  },
+  {
+    "word": "let in",
+    "translation_uz": "ichkariga kiritmoq",
+    "definition_en": "allow someone to enter a door",
+    "example_en": "We often use 'let in' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «let in» (ichkariga kiritmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 85
+  },
+  {
+    "word": "line up",
+    "translation_uz": "navbatga turmoq",
+    "definition_en": "stand neatly in a straight row",
+    "example_en": "We often use 'line up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «line up» (navbatga turmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 86
+  },
+  {
+    "word": "lock up",
+    "translation_uz": "qulflab qo'ymoq",
+    "definition_en": "secure all doors with a key",
+    "example_en": "We often use 'lock up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «lock up» (qulflab qo'ymoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 87
+  },
+  {
+    "word": "look out",
+    "translation_uz": "ehtiyot bo'lmoq",
+    "definition_en": "watch carefully for sudden danger",
+    "example_en": "We often use 'look out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «look out» (ehtiyot bo'lmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 88
+  },
+  {
+    "word": "make up",
+    "translation_uz": "yarashmoq",
+    "definition_en": "become friends again after arguing",
+    "example_en": "We often use 'make up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «make up» (yarashmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 89
+  },
+  {
+    "word": "pass out",
+    "translation_uz": "hushdan ketmoq",
+    "definition_en": "faint briefly from heat or shock",
+    "example_en": "We often use 'pass out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «pass out» (hushdan ketmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 90
+  },
+  {
+    "word": "point out",
+    "translation_uz": "ko'rsatib o'tmoq",
+    "definition_en": "draw someone's attention to a fact",
+    "example_en": "We often use 'point out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «point out» (ko'rsatib o'tmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 91
+  },
+  {
+    "word": "put out",
+    "translation_uz": "o'chirmoq",
+    "definition_en": "stop a small fire from burning",
+    "example_en": "We often use 'put out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «put out» (o'chirmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 92
+  },
+  {
+    "word": "show up",
+    "translation_uz": "kelib qolmoq",
+    "definition_en": "arrive at a meeting or party",
+    "example_en": "We often use 'show up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «show up» (kelib qolmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 93
+  },
+  {
+    "word": "sleep in",
+    "translation_uz": "uzoq uxlamoq",
+    "definition_en": "stay asleep past your normal alarm",
+    "example_en": "We often use 'sleep in' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «sleep in» (uzoq uxlamoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 94
+  },
+  {
+    "word": "sort out",
+    "translation_uz": "hal qilmoq",
+    "definition_en": "organize papers or fix a problem",
+    "example_en": "We often use 'sort out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «sort out» (hal qilmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 95
+  },
+  {
+    "word": "switch off",
+    "translation_uz": "uzib qo'ymoq",
+    "definition_en": "turn a machine completely off",
+    "example_en": "We often use 'switch off' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «switch off» (uzib qo'ymoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 96
+  },
+  {
+    "word": "take out",
+    "translation_uz": "olib chiqmoq",
+    "definition_en": "bring trash outside or buy takeaway",
+    "example_en": "We often use 'take out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «take out» (olib chiqmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 97
+  },
+  {
+    "word": "take up",
+    "translation_uz": "boshlamoq",
+    "definition_en": "start learning a new sport or hobby",
+    "example_en": "We often use 'take up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «take up» (boshlamoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 98
+  },
+  {
+    "word": "watch out",
+    "translation_uz": "ogoh bo'lmoq",
+    "definition_en": "be alert to avoid an accident",
+    "example_en": "We often use 'watch out' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «watch out» (ogoh bo'lmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 99
+  },
+  {
+    "word": "zip up",
+    "translation_uz": "molniyani yopmoq",
+    "definition_en": "close a jacket using its zipper",
+    "example_en": "We often use 'zip up' when talking about everyday phrasal verbs.",
+    "example_uz": "Kundalik frazali fe'llar haqida gapirganda «zip up» (molniyani yopmoq) iborasi ko'p ishlatiladi.",
+    "cefr_level": "A2",
+    "sort_order": 100
+  }
+]

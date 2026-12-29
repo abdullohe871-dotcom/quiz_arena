@@ -1,0 +1,902 @@
+[
+  {
+    "word": "stir-fry",
+    "translation_uz": "tez qovurish",
+    "definition_en": "cooking sliced food fast in hot oil",
+    "example_en": "Knowing 'stir-fry' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«stir-fry» (tez qovurish) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 1
+  },
+  {
+    "word": "deep-fry",
+    "translation_uz": "mo'l yog'da qovurish",
+    "definition_en": "submerging food completely inside hot oil",
+    "example_en": "Knowing 'deep-fry' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«deep-fry» (mo'l yog'da qovurish) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 2
+  },
+  {
+    "word": "shallow-fry",
+    "translation_uz": "oz yog'da qovurish",
+    "definition_en": "frying food lightly in a thin layer",
+    "example_en": "Knowing 'shallow-fry' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«shallow-fry» (oz yog'da qovurish) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 3
+  },
+  {
+    "word": "steam cook",
+    "translation_uz": "bug'da pishirish",
+    "definition_en": "heating vegetables gently over boiling water",
+    "example_en": "Knowing 'steam cook' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«steam cook» (bug'da pishirish) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 4
+  },
+  {
+    "word": "slow-cook",
+    "translation_uz": "past olovda dimlash",
+    "definition_en": "simmering stew gently for several hours",
+    "example_en": "Knowing 'slow-cook' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«slow-cook» (past olovda dimlash) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 5
+  },
+  {
+    "word": "pressure-cook",
+    "translation_uz": "bosim ostida pishirish",
+    "definition_en": "using sealed steam to tenderize meat fast",
+    "example_en": "Knowing 'pressure-cook' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«pressure-cook» (bosim ostida pishirish) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 6
+  },
+  {
+    "word": "pan-sear",
+    "translation_uz": "yuzaki qizartirish",
+    "definition_en": "browning meat outside quickly on high heat",
+    "example_en": "Knowing 'pan-sear' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«pan-sear» (yuzaki qizartirish) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 7
+  },
+  {
+    "word": "char-grill",
+    "translation_uz": "ko'mirda pishirish",
+    "definition_en": "cooking directly over glowing hot coals",
+    "example_en": "Knowing 'char-grill' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«char-grill» (ko'mirda pishirish) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 8
+  },
+  {
+    "word": "poach",
+    "translation_uz": "suvsiz qaynatish",
+    "definition_en": "simmering eggs gently in calm hot water",
+    "example_en": "Knowing 'poach' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«poach» (suvsiz qaynatish) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 9
+  },
+  {
+    "word": "blanch",
+    "translation_uz": "qaynoq suvga botirish",
+    "definition_en": "briefly boiling greens then chilling in ice",
+    "example_en": "Knowing 'blanch' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«blanch» (qaynoq suvga botirish) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 10
+  },
+  {
+    "word": "caramelize",
+    "translation_uz": "karamellashtirish",
+    "definition_en": "cooking onions slowly until golden and sweet",
+    "example_en": "Knowing 'caramelize' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«caramelize» (karamellashtirish) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 11
+  },
+  {
+    "word": "marinate",
+    "translation_uz": "marinadlash",
+    "definition_en": "soaking meat in spices before cooking",
+    "example_en": "Knowing 'marinate' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«marinate» (marinadlash) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 12
+  },
+  {
+    "word": "season well",
+    "translation_uz": "ziravorlash",
+    "definition_en": "adding salt, pepper, and herbs to taste",
+    "example_en": "Knowing 'season well' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«season well» (ziravorlash) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 13
+  },
+  {
+    "word": "chop finely",
+    "translation_uz": "mayda to'g'ramoq",
+    "definition_en": "cutting herbs into tiny neat pieces",
+    "example_en": "Knowing 'chop finely' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«chop finely» (mayda to'g'ramoq) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 14
+  },
+  {
+    "word": "dice cubes",
+    "translation_uz": "kubik qilib to'g'ramoq",
+    "definition_en": "cutting carrots into small even squares",
+    "example_en": "Knowing 'dice cubes' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«dice cubes» (kubik qilib to'g'ramoq) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 15
+  },
+  {
+    "word": "slice thinly",
+    "translation_uz": "yupqa kesmoq",
+    "definition_en": "cutting bread or tomatoes in flat strips",
+    "example_en": "Knowing 'slice thinly' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«slice thinly» (yupqa kesmoq) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 16
+  },
+  {
+    "word": "mince meat",
+    "translation_uz": "qiyma qilmoq",
+    "definition_en": "grinding meat into very tiny grains",
+    "example_en": "Knowing 'mince meat' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«mince meat» (qiyma qilmoq) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 17
+  },
+  {
+    "word": "grate cheese",
+    "translation_uz": "pishloq qirmoq",
+    "definition_en": "shredding cheese fine over hot pasta",
+    "example_en": "Knowing 'grate cheese' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«grate cheese» (pishloq qirmoq) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 18
+  },
+  {
+    "word": "whisk briskly",
+    "translation_uz": "tez ko'pirtirmoq",
+    "definition_en": "beating eggs quickly to trap air",
+    "example_en": "Knowing 'whisk briskly' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«whisk briskly» (tez ko'pirtirmoq) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 19
+  },
+  {
+    "word": "knead dough",
+    "translation_uz": "xamir qormoq",
+    "definition_en": "pressing flour dough firmly with hands",
+    "example_en": "Knowing 'knead dough' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«knead dough» (xamir qormoq) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 20
+  },
+  {
+    "word": "roll out",
+    "translation_uz": "xamir yoymoq",
+    "definition_en": "flattening dough smooth with a wooden pin",
+    "example_en": "Knowing 'roll out' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«roll out» (xamir yoymoq) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 21
+  },
+  {
+    "word": "drain water",
+    "translation_uz": "suvini to'kmoq",
+    "definition_en": "pouring liquid off boiled pasta cleanly",
+    "example_en": "Knowing 'drain water' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«drain water» (suvini to'kmoq) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 22
+  },
+  {
+    "word": "preheat oven",
+    "translation_uz": "pechni qizdirmoq",
+    "definition_en": "warming an oven before placing trays",
+    "example_en": "Knowing 'preheat oven' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«preheat oven» (pechni qizdirmoq) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 23
+  },
+  {
+    "word": "garnish dish",
+    "translation_uz": "taomni bezamoq",
+    "definition_en": "adding fresh herbs on top before serving",
+    "example_en": "Knowing 'garnish dish' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«garnish dish» (taomni bezamoq) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 24
+  },
+  {
+    "word": "taste test",
+    "translation_uz": "tatib ko'rmoq",
+    "definition_en": "checking seasoning before plates go out",
+    "example_en": "Knowing 'taste test' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«taste test» (tatib ko'rmoq) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 25
+  },
+  {
+    "word": "appetizer",
+    "translation_uz": "gazak",
+    "definition_en": "a light starter served before main course",
+    "example_en": "Knowing 'appetizer' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«appetizer» (gazak) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 26
+  },
+  {
+    "word": "main course",
+    "translation_uz": "asosiy taom",
+    "definition_en": "the primary filling dish of a meal",
+    "example_en": "Knowing 'main course' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«main course» (asosiy taom) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 27
+  },
+  {
+    "word": "side dish",
+    "translation_uz": "qo'shimcha taom",
+    "definition_en": "smaller plate served beside meat or fish",
+    "example_en": "Knowing 'side dish' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«side dish» (qo'shimcha taom) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 28
+  },
+  {
+    "word": "house special",
+    "translation_uz": "oshpaz maxsus taomi",
+    "definition_en": "the restaurant's most famous signature meal",
+    "example_en": "Knowing 'house special' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«house special» (oshpaz maxsus taomi) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 29
+  },
+  {
+    "word": "daily special",
+    "translation_uz": "kunlik taom",
+    "definition_en": "a fresh dish offered only that day",
+    "example_en": "Knowing 'daily special' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«daily special» (kunlik taom) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 30
+  },
+  {
+    "word": "chef recommendation",
+    "translation_uz": "oshpaz tavsiyasi",
+    "definition_en": "favorite menu item praised by the chef",
+    "example_en": "Knowing 'chef recommendation' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«chef recommendation» (oshpaz tavsiyasi) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 31
+  },
+  {
+    "word": "kids menu",
+    "translation_uz": "bolalar menyusi",
+    "definition_en": "smaller milder dishes priced for children",
+    "example_en": "Knowing 'kids menu' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«kids menu» (bolalar menyusi) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 32
+  },
+  {
+    "word": "vegan option",
+    "translation_uz": "vegan taom",
+    "definition_en": "dish made strictly with zero animal items",
+    "example_en": "Knowing 'vegan option' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«vegan option» (vegan taom) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 33
+  },
+  {
+    "word": "gluten-free",
+    "translation_uz": "glyutensiz",
+    "definition_en": "food prepared without wheat or barley",
+    "example_en": "Knowing 'gluten-free' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«gluten-free» (glyutensiz) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 34
+  },
+  {
+    "word": "dairy-free",
+    "translation_uz": "sutsiz",
+    "definition_en": "meal containing no milk, butter, or cheese",
+    "example_en": "Knowing 'dairy-free' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«dairy-free» (sutsiz) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 35
+  },
+  {
+    "word": "nut allergy",
+    "translation_uz": "yong'oq allergiyasi",
+    "definition_en": "bad reaction triggered by eating any nuts",
+    "example_en": "Knowing 'nut allergy' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«nut allergy» (yong'oq allergiyasi) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 36
+  },
+  {
+    "word": "spice level",
+    "translation_uz": "achchiqlik darajasi",
+    "definition_en": "rating showing mild, medium, or very hot",
+    "example_en": "Knowing 'spice level' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«spice level» (achchiqlik darajasi) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 37
+  },
+  {
+    "word": "medium rare",
+    "translation_uz": "o'rtacha pishgan",
+    "definition_en": "steak warm and tender pink inside",
+    "example_en": "Knowing 'medium rare' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«medium rare» (o'rtacha pishgan) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 38
+  },
+  {
+    "word": "well done",
+    "translation_uz": "to'liq pishgan",
+    "definition_en": "steak cooked brown all the way through",
+    "example_en": "Knowing 'well done' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«well done» (to'liq pishgan) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 39
+  },
+  {
+    "word": "crispy crust",
+    "translation_uz": "qarsildoq qobiq",
+    "definition_en": "golden crunchy outer layer on bread",
+    "example_en": "Knowing 'crispy crust' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«crispy crust» (qarsildoq qobiq) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 40
+  },
+  {
+    "word": "tender meat",
+    "translation_uz": "yumshoq go'sht",
+    "definition_en": "juicy soft meat easy to chew",
+    "example_en": "Knowing 'tender meat' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«tender meat» (yumshoq go'sht) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 41
+  },
+  {
+    "word": "savory flavor",
+    "translation_uz": "mazali sho'r ta'm",
+    "definition_en": "rich salty taste rather than sweet",
+    "example_en": "Knowing 'savory flavor' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«savory flavor» (mazali sho'r ta'm) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 42
+  },
+  {
+    "word": "bitter taste",
+    "translation_uz": "achchiq ta'm",
+    "definition_en": "sharp strong flavor like dark cocoa",
+    "example_en": "Knowing 'bitter taste' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«bitter taste» (achchiq ta'm) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 43
+  },
+  {
+    "word": "sour note",
+    "translation_uz": "nordon ta'm",
+    "definition_en": "tangy sharp taste like fresh lemon",
+    "example_en": "Knowing 'sour note' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«sour note» (nordon ta'm) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 44
+  },
+  {
+    "word": "tangy sauce",
+    "translation_uz": "o'tkir sous",
+    "definition_en": "bright lively dressing with vinegar zest",
+    "example_en": "Knowing 'tangy sauce' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«tangy sauce» (o'tkir sous) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 45
+  },
+  {
+    "word": "creamy soup",
+    "translation_uz": "qaymoqli sho'rva",
+    "definition_en": "smooth velvety soup blended with cream",
+    "example_en": "Knowing 'creamy soup' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«creamy soup» (qaymoqli sho'rva) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 46
+  },
+  {
+    "word": "smoky aroma",
+    "translation_uz": "tutunli hid",
+    "definition_en": "rich campfire scent from grilled food",
+    "example_en": "Knowing 'smoky aroma' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«smoky aroma» (tutunli hid) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 47
+  },
+  {
+    "word": "fresh herbs",
+    "translation_uz": "yangi ko'katlar",
+    "definition_en": "fragrant picked leaves of basil or dill",
+    "example_en": "Knowing 'fresh herbs' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«fresh herbs» (yangi ko'katlar) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 48
+  },
+  {
+    "word": "table booking",
+    "translation_uz": "stol band qilish",
+    "definition_en": "reserving seats before visiting a restaurant",
+    "example_en": "Knowing 'table booking' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«table booking» (stol band qilish) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 49
+  },
+  {
+    "word": "walk-in guest",
+    "translation_uz": "oldindan yozilmagan mehmon",
+    "definition_en": "diner arriving without a prior booking",
+    "example_en": "Knowing 'walk-in guest' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«walk-in guest» (oldindan yozilmagan mehmon) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 50
+  },
+  {
+    "word": "booth seat",
+    "translation_uz": "alohida kabina",
+    "definition_en": "cushioned bench table with privacy walls",
+    "example_en": "Knowing 'booth seat' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«booth seat» (alohida kabina) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 51
+  },
+  {
+    "word": "patio dining",
+    "translation_uz": "ochiq ayvon",
+    "definition_en": "eating outside under umbrellas on warm nights",
+    "example_en": "Knowing 'patio dining' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«patio dining» (ochiq ayvon) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 52
+  },
+  {
+    "word": "waitlist",
+    "translation_uz": "kutish ro'yxati",
+    "definition_en": "queue list when all tables are full",
+    "example_en": "Knowing 'waitlist' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«waitlist» (kutish ro'yxati) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 53
+  },
+  {
+    "word": "wine list",
+    "translation_uz": "ichimliklar ro'yxati",
+    "definition_en": "printed menu describing bottled drinks",
+    "example_en": "Knowing 'wine list' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«wine list» (ichimliklar ro'yxati) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 54
+  },
+  {
+    "word": "tap water",
+    "translation_uz": "oddiy suv",
+    "definition_en": "free drinking water served in pitchers",
+    "example_en": "Knowing 'tap water' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«tap water» (oddiy suv) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 55
+  },
+  {
+    "word": "sparkling water",
+    "translation_uz": "gazli suv",
+    "definition_en": "refreshing cold water full of bubbles",
+    "example_en": "Knowing 'sparkling water' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«sparkling water» (gazli suv) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 56
+  },
+  {
+    "word": "still water",
+    "translation_uz": "gazsiz suv",
+    "definition_en": "smooth plain water with zero bubbles",
+    "example_en": "Knowing 'still water' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«still water» (gazsiz suv) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 57
+  },
+  {
+    "word": "iced coffee",
+    "translation_uz": "muzli kofe",
+    "definition_en": "chilled espresso poured over ice cubes",
+    "example_en": "Knowing 'iced coffee' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«iced coffee» (muzli kofe) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 58
+  },
+  {
+    "word": "herbal tea",
+    "translation_uz": "giyohli choy",
+    "definition_en": "soothing hot drink brewed from dried mint",
+    "example_en": "Knowing 'herbal tea' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«herbal tea» (giyohli choy) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 59
+  },
+  {
+    "word": "extra shot",
+    "translation_uz": "qo'shimcha kofe",
+    "definition_en": "one additional dose of strong espresso",
+    "example_en": "Knowing 'extra shot' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«extra shot» (qo'shimcha kofe) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 60
+  },
+  {
+    "word": "takeaway box",
+    "translation_uz": "olib ketish qutisi",
+    "definition_en": "carton packing leftovers to take home",
+    "example_en": "Knowing 'takeaway box' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«takeaway box» (olib ketish qutisi) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 61
+  },
+  {
+    "word": "split the bill",
+    "translation_uz": "hisobni bo'lish",
+    "definition_en": "dividing restaurant cost equally among friends",
+    "example_en": "Knowing 'split the bill' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«split the bill» (hisobni bo'lish) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 62
+  },
+  {
+    "word": "separate checks",
+    "translation_uz": "alohida hisob",
+    "definition_en": "individual bills printed for each guest",
+    "example_en": "Knowing 'separate checks' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«separate checks» (alohida hisob) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 63
+  },
+  {
+    "word": "service charge",
+    "translation_uz": "xizmat haqi foizi",
+    "definition_en": "percentage added automatically to the bill",
+    "example_en": "Knowing 'service charge' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«service charge» (xizmat haqi foizi) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 64
+  },
+  {
+    "word": "leave a tip",
+    "translation_uz": "choychaqa qoldirmoq",
+    "definition_en": "give extra cash thanking polite servers",
+    "example_en": "Knowing 'leave a tip' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«leave a tip» (choychaqa qoldirmoq) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 65
+  },
+  {
+    "word": "check please",
+    "translation_uz": "hisobni bering",
+    "definition_en": "polite phrase asking waiter for the bill",
+    "example_en": "Knowing 'check please' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«check please» (hisobni bering) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 66
+  },
+  {
+    "word": "freshly baked",
+    "translation_uz": "yangi pishirilgan",
+    "definition_en": "warm bread straight out of the oven",
+    "example_en": "Knowing 'freshly baked' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«freshly baked» (yangi pishirilgan) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 67
+  },
+  {
+    "word": "home-cooked",
+    "translation_uz": "uy taomi",
+    "definition_en": "comforting meal made from scratch at home",
+    "example_en": "Knowing 'home-cooked' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«home-cooked» (uy taomi) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 68
+  },
+  {
+    "word": "leftovers",
+    "translation_uz": "ortib qolgan ovqat",
+    "definition_en": "extra food saved neatly for tomorrow",
+    "example_en": "Knowing 'leftovers' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«leftovers» (ortib qolgan ovqat) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 69
+  },
+  {
+    "word": "portion size",
+    "translation_uz": "porsiya hajmi",
+    "definition_en": "the amount of food served per plate",
+    "example_en": "Knowing 'portion size' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«portion size» (porsiya hajmi) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 70
+  },
+  {
+    "word": "generous serving",
+    "translation_uz": "mo'l porsiya",
+    "definition_en": "a very large filling plate of food",
+    "example_en": "Knowing 'generous serving' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«generous serving» (mo'l porsiya) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 71
+  },
+  {
+    "word": "light bite",
+    "translation_uz": "yengil tamaddi",
+    "definition_en": "a small snack between major meals",
+    "example_en": "Knowing 'light bite' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«light bite» (yengil tamaddi) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 72
+  },
+  {
+    "word": "three-course meal",
+    "translation_uz": "uch bosqichli taom",
+    "definition_en": "starter, main dish, and sweet dessert",
+    "example_en": "Knowing 'three-course meal' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«three-course meal» (uch bosqichli taom) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 73
+  },
+  {
+    "word": "buffet spread",
+    "translation_uz": "shved stoli",
+    "definition_en": "self-service counter offering many dishes",
+    "example_en": "Knowing 'buffet spread' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«buffet spread» (shved stoli) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 74
+  },
+  {
+    "word": "all-you-can-eat",
+    "translation_uz": "cheksiz taom",
+    "definition_en": "fixed price letting guests refill freely",
+    "example_en": "Knowing 'all-you-can-eat' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«all-you-can-eat» (cheksiz taom) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 75
+  },
+  {
+    "word": "brunch spot",
+    "translation_uz": "brunch kafesi",
+    "definition_en": "place serving late morning breakfast food",
+    "example_en": "Knowing 'brunch spot' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«brunch spot» (brunch kafesi) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 76
+  },
+  {
+    "word": "pastry chef",
+    "translation_uz": "qandolatchi oshpaz",
+    "definition_en": "baker creating cakes, tarts, and croissants",
+    "example_en": "Knowing 'pastry chef' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«pastry chef» (qandolatchi oshpaz) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 77
+  },
+  {
+    "word": "sous chef",
+    "translation_uz": "katta yordamchi oshpaz",
+    "definition_en": "second-in-command running daily kitchen prep",
+    "example_en": "Knowing 'sous chef' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«sous chef» (katta yordamchi oshpaz) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 78
+  },
+  {
+    "word": "head waiter",
+    "translation_uz": "bosh ofitsiant",
+    "definition_en": "senior server managing dining room flow",
+    "example_en": "Knowing 'head waiter' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«head waiter» (bosh ofitsiant) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 79
+  },
+  {
+    "word": "open kitchen",
+    "translation_uz": "ochiq oshxona",
+    "definition_en": "kitchen visible right behind dining tables",
+    "example_en": "Knowing 'open kitchen' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«open kitchen» (ochiq oshxona) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 80
+  },
+  {
+    "word": "food critic",
+    "translation_uz": "taom tanqidchisi",
+    "definition_en": "writer reviewing restaurants for magazines",
+    "example_en": "Knowing 'food critic' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«food critic» (taom tanqidchisi) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 81
+  },
+  {
+    "word": "signature dish",
+    "translation_uz": "asosiy mualliflik taomi",
+    "definition_en": "famous dish defining a chef's restaurant",
+    "example_en": "Knowing 'signature dish' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«signature dish» (asosiy mualliflik taomi) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 82
+  },
+  {
+    "word": "seasonal menu",
+    "translation_uz": "mavsumiy menyu",
+    "definition_en": "dishes changing with fresh summer harvests",
+    "example_en": "Knowing 'seasonal menu' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«seasonal menu» (mavsumiy menyu) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 83
+  },
+  {
+    "word": "local produce",
+    "translation_uz": "mahalliy mahsulotlar",
+    "definition_en": "fruits and greens grown on nearby farms",
+    "example_en": "Knowing 'local produce' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«local produce» (mahalliy mahsulotlar) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 84
+  },
+  {
+    "word": "organic farm",
+    "translation_uz": "organik ferma",
+    "definition_en": "farm growing crops without chemical sprays",
+    "example_en": "Knowing 'organic farm' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«organic farm» (organik ferma) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 85
+  },
+  {
+    "word": "free-range eggs",
+    "translation_uz": "tabiiy tuxumlar",
+    "definition_en": "eggs laid by hens roaming open fields",
+    "example_en": "Knowing 'free-range eggs' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«free-range eggs» (tabiiy tuxumlar) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 86
+  },
+  {
+    "word": "whole grain",
+    "translation_uz": "butun don",
+    "definition_en": "healthy brown flour keeping outer fiber",
+    "example_en": "Knowing 'whole grain' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«whole grain» (butun don) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 87
+  },
+  {
+    "word": "low calorie",
+    "translation_uz": "kam kaloriyali",
+    "definition_en": "light meal suitable for weight balance",
+    "example_en": "Knowing 'low calorie' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«low calorie» (kam kaloriyali) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 88
+  },
+  {
+    "word": "high protein",
+    "translation_uz": "oqsilga boy",
+    "definition_en": "food helping build and repair muscles",
+    "example_en": "Knowing 'high protein' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«high protein» (oqsilga boy) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 89
+  },
+  {
+    "word": "sugar-free",
+    "translation_uz": "shakarsiz",
+    "definition_en": "sweetened naturally without refined white sugar",
+    "example_en": "Knowing 'sugar-free' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«sugar-free» (shakarsiz) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 90
+  },
+  {
+    "word": "balanced diet",
+    "translation_uz": "muvozanatli ovqatlanish",
+    "definition_en": "eating veggies, grains, protein, and fruit",
+    "example_en": "Knowing 'balanced diet' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«balanced diet» (muvozanatli ovqatlanish) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 91
+  },
+  {
+    "word": "food poisoning",
+    "translation_uz": "ovqatdan zaharlanish",
+    "definition_en": "illness caused by spoiled unclean meals",
+    "example_en": "Knowing 'food poisoning' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«food poisoning» (ovqatdan zaharlanish) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 92
+  },
+  {
+    "word": "expiration date",
+    "translation_uz": "yaroqlilik muddati",
+    "definition_en": "last safe day stamped on food packs",
+    "example_en": "Knowing 'expiration date' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«expiration date» (yaroqlilik muddati) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 93
+  },
+  {
+    "word": "best before",
+    "translation_uz": "tavsiya etilgan muddat",
+    "definition_en": "date showing peak freshness and flavor",
+    "example_en": "Knowing 'best before' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«best before» (tavsiya etilgan muddat) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 94
+  },
+  {
+    "word": "pantry shelf",
+    "translation_uz": "oziq-ovqat javoni",
+    "definition_en": "cool cupboard holding rice, oil, and jars",
+    "example_en": "Knowing 'pantry shelf' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«pantry shelf» (oziq-ovqat javoni) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 95
+  },
+  {
+    "word": "shopping list",
+    "translation_uz": "xarid ro'yxati",
+    "definition_en": "written note of groceries to buy",
+    "example_en": "Knowing 'shopping list' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«shopping list» (xarid ro'yxati) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 96
+  },
+  {
+    "word": "recipe book",
+    "translation_uz": "retseptlar kitobi",
+    "definition_en": "collection of step-by-step cooking guides",
+    "example_en": "Knowing 'recipe book' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«recipe book» (retseptlar kitobi) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 97
+  },
+  {
+    "word": "pinch of salt",
+    "translation_uz": "bir chimdim tuz",
+    "definition_en": "tiny amount of salt held between fingers",
+    "example_en": "Knowing 'pinch of salt' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«pinch of salt» (bir chimdim tuz) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 98
+  },
+  {
+    "word": "splash of milk",
+    "translation_uz": "ozgina sut",
+    "definition_en": "small quick pour added to tea or sauce",
+    "example_en": "Knowing 'splash of milk' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«splash of milk» (ozgina sut) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 99
+  },
+  {
+    "word": "serving size",
+    "translation_uz": "bir kishilik miqdor",
+    "definition_en": "standard portion shown on nutrition labels",
+    "example_en": "Knowing 'serving size' helps you express ideas clearly about cooking & restaurant english.",
+    "example_uz": "«serving size» (bir kishilik miqdor) so'zini bilish pishirish usullari va restoran tili haqida aniq gapirishga yordam beradi.",
+    "cefr_level": "B1",
+    "sort_order": 100
+  }
+]
