@@ -14,6 +14,7 @@ import {
   Lock,
   Plus,
   Radar,
+  Share2,
   ShieldCheck,
   Sparkles,
   Swords,
@@ -28,6 +29,8 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Input } from "@/components/ui/input";
 import { LeagueBadge } from "@/components/arena/league-badge";
 import { ArenaQuizRunner } from "@/components/arena/arena-quiz-runner";
+import { ArenaLiveMatch } from "@/components/arena/arena-live-match";
+import { useArenaRoom } from "@/lib/arena/use-arena-room";
 import type { ArenaQuestion, ArenaSubject } from "@/lib/arena/questions";
 import { createClient } from "@/lib/supabase/client";
 import {
@@ -88,6 +91,19 @@ export function ArenaClient({
   const [searchRange, setSearchRange] = useState(60);
   const [activeQuestions, setActiveQuestions] = useState<ArenaQuestion[] | null>(null);
   const [loadingMatch, setLoadingMatch] = useState(false);
+
+  // Jonli 1v1 xona (Supabase Realtime)
+  const [liveRoomCode, setLiveRoomCode] = useState<string | null>(null);
+  const [joinRoomInput, setJoinRoomInput] = useState("");
+  const [isLiveHost, setIsLiveHost] = useState(false);
+  const [startingLive, setStartingLive] = useState(false);
+
+  const liveRoom = useArenaRoom({
+    roomCode: liveRoomCode,
+    userId: profile.user_id,
+    userName: profile.username || "O'yinchi",
+    isHost: isLiveHost,
+  });
 
   // Group creation / join modal state
   const [showCreateGroup, setShowCreateGroup] = useState(false);
@@ -214,7 +230,7 @@ export function ArenaClient({
     if (!inviteUsername.trim()) return showToast("Enter a username", "err");
     setBusy(true);
     try {
-      const res = await fetch("/api/arena/invitations", {
+      const res = await fetch("/api/arena/groups/invitations", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ username: inviteUsername.trim(), questionCount: inviteQCount }),
@@ -246,7 +262,7 @@ export function ArenaClient({
     invitationId: string,
     action: "accepted" | "declined" | "cancelled"
   ) => {
-    const res = await fetch("/api/arena/invitations", {
+    const res = await fetch("/api/arena/groups/invitations", {
       method: "PATCH",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ invitationId, action }),
@@ -276,6 +292,64 @@ export function ArenaClient({
     } finally {
       setLoadingMatch(false);
     }
+  };
+
+  const generateRoomCode = () => {
+    const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+    let code = "";
+    for (let i = 0; i < 6; i++) {
+      code += chars[Math.floor(Math.random() * chars.length)];
+    }
+    return code;
+  };
+
+  const handleCreateLiveRoom = () => {
+    const code = generateRoomCode();
+    setIsLiveHost(true);
+    setLiveRoomCode(code);
+    showToast(`Xona yaratildi: ${code}`);
+  };
+
+  const handleJoinLiveRoom = () => {
+    const clean = joinRoomInput.trim().toUpperCase();
+    if (clean.length < 4) return showToast("Xona kodini to'liq kiriting", "err");
+    setIsLiveHost(false);
+    setLiveRoomCode(clean);
+    setJoinRoomInput("");
+  };
+
+  const handleStartLiveMatch = async () => {
+    if (!liveRoomCode) return;
+    setStartingLive(true);
+    try {
+      const res = await fetch(
+        `/api/arena/questions?subject=${encodeURIComponent(duelSubject)}&count=${duelQuestions}`
+      );
+      const json = await res.json();
+      if (!res.ok || !Array.isArray(json.questions) || json.questions.length === 0) {
+        return showToast(json.error || "Savollarni yuklab bo'lmadi", "err");
+      }
+      await liveRoom.startMatch(json.questions as ArenaQuestion[], duelSubject);
+    } catch {
+      showToast("Server bilan aloqa xatosi", "err");
+    } finally {
+      setStartingLive(false);
+    }
+  };
+
+  const handleExitLiveRoom = () => {
+    setLiveRoomCode(null);
+    setIsLiveHost(false);
+  };
+
+  const shareLiveRoomInvite = (code: string) => {
+    const text = `QuizArena'da men bilan jonli 1v1 bellash! Arena'ga kirib, ushbu kodni kirit: ${code}`;
+    const url = typeof window !== "undefined" ? `${window.location.origin}/arena` : "";
+    window.open(
+      `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`,
+      "_blank",
+      "noopener,noreferrer"
+    );
   };
 
   const copyCode = async (code: string) => {
@@ -486,7 +560,105 @@ export function ArenaClient({
         </div>
       )}
 
-      {tab === "duel" && !activeQuestions && (
+      {tab === "duel" && liveRoomCode && liveRoom.phase !== "lobby" && liveRoom.questions.length > 0 && (
+        <ArenaLiveMatch
+          roomCode={liveRoomCode}
+          subject={liveRoom.matchSubject}
+          questions={liveRoom.questions}
+          currentUserId={profile.user_id}
+          players={liveRoom.players}
+          onProgress={liveRoom.sendProgress}
+          onExit={handleExitLiveRoom}
+        />
+      )}
+
+      {tab === "duel" && liveRoomCode && liveRoom.phase === "lobby" && (
+        <Card className="max-w-2xl mx-auto">
+          <CardHeader>
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <CardTitle className="flex items-center gap-2 text-xl">
+                  <Users className="h-5 w-5 text-primary" />
+                  Jonli 1v1 xona: <span className="text-primary tracking-wider">{liveRoomCode}</span>
+                </CardTitle>
+                <CardDescription>
+                  {liveRoom.connected
+                    ? "Realtime ulangan. Do'stingiz shu kod bilan kirganda darhol ko'rinadi."
+                    : "Xonaga ulanilmoqda..."}
+                </CardDescription>
+              </div>
+              <Button variant="ghost" size="sm" onClick={handleExitLiveRoom}>
+                <X className="h-4 w-4" />
+                Chiqish
+              </Button>
+            </div>
+          </CardHeader>
+          <CardContent className="space-y-5">
+            {liveRoom.error && (
+              <div className="rounded-xl border border-destructive/40 bg-destructive/10 p-3 text-xs text-destructive">
+                {liveRoom.error}
+              </div>
+            )}
+
+            <div className="flex flex-wrap gap-2">
+              <Button variant="outline" size="sm" onClick={() => copyCode(liveRoomCode)}>
+                <Copy className="h-4 w-4" />
+                Kodni nusxalash
+              </Button>
+              <Button variant="outline" size="sm" onClick={() => shareLiveRoomInvite(liveRoomCode)}>
+                <Share2 className="h-4 w-4" />
+                Telegram&apos;da chaqirish
+              </Button>
+            </div>
+
+            <div className="space-y-2">
+              <div className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                Xonadagi o&apos;yinchilar ({liveRoom.players.length})
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                {liveRoom.players.map((p) => (
+                  <div
+                    key={p.id}
+                    className="flex items-center justify-between rounded-xl border border-primary/30 bg-primary/5 px-4 py-3"
+                  >
+                    <span className="font-semibold text-sm">
+                      {p.name} {p.id === profile.user_id ? "(Siz)" : ""}
+                    </span>
+                    <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-primary/15 text-primary">
+                      {p.isHost ? "Host" : "Tayyor"}
+                    </span>
+                  </div>
+                ))}
+                {liveRoom.players.length < 2 && (
+                  <div className="flex items-center justify-center rounded-xl border border-dashed border-border px-4 py-3 text-xs text-muted-foreground animate-pulse">
+                    Raqib kutilmoqda...
+                  </div>
+                )}
+              </div>
+            </div>
+
+            {isLiveHost ? (
+              <Button
+                size="lg"
+                className="w-full"
+                disabled={startingLive || !liveRoom.connected}
+                onClick={handleStartLiveMatch}
+              >
+                <Swords className="h-4 w-4" />
+                {startingLive
+                  ? "Savollar yuklanmoqda..."
+                  : `O'yinni boshlash (${duelQuestions} savol • ${duelSubject})`}
+              </Button>
+            ) : (
+              <div className="rounded-xl border border-border bg-secondary/40 p-4 text-center text-sm text-muted-foreground">
+                Host o&apos;yinni boshlashini kuting...
+              </div>
+            )}
+          </CardContent>
+        </Card>
+      )}
+
+      {tab === "duel" && !activeQuestions && !liveRoomCode && (
         <Card className="max-w-3xl mx-auto">
           <CardHeader>
             <div className="flex flex-wrap items-center justify-between gap-3">
@@ -566,8 +738,38 @@ export function ArenaClient({
                   onClick={handleStartArenaMatch}
                 >
                   <Radar className="h-4 w-4" />
-                  {loadingMatch ? "Savollar tayyorlanmoqda..." : "O'yinni boshlash (Aralash test)"}
+                  {loadingMatch ? "Savollar tayyorlanmoqda..." : "O'yinni boshlash (Yakka mashq)"}
                 </Button>
+
+                <div className="rounded-xl border border-primary/30 bg-primary/5 p-4 space-y-3">
+                  <div>
+                    <h4 className="text-sm font-extrabold flex items-center gap-2">
+                      <Users className="h-4 w-4 text-primary" />
+                      Do&apos;st bilan jonli 1v1 (Realtime)
+                    </h4>
+                    <p className="text-xs text-muted-foreground mt-0.5">
+                      Xona yarating va kodni do&apos;stingizga yuboring — ikkalangizga bir xil savollar va jonli ball chiqadi.
+                    </p>
+                  </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <Button variant="default" onClick={handleCreateLiveRoom}>
+                      <Plus className="h-4 w-4" />
+                      Xona yaratish
+                    </Button>
+                    <div className="flex gap-2">
+                      <Input
+                        value={joinRoomInput}
+                        onChange={(e) => setJoinRoomInput(e.target.value.toUpperCase())}
+                        placeholder="Kod (masalan: K7M4P2)"
+                        maxLength={8}
+                        className="uppercase"
+                      />
+                      <Button variant="outline" onClick={handleJoinLiveRoom}>
+                        Kirish
+                      </Button>
+                    </div>
+                  </div>
+                </div>
               </>
             ) : (
               <div className="py-10 text-center space-y-4">
