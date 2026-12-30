@@ -88,9 +88,10 @@ export function ArenaClient({
   const [duelQuestions, setDuelQuestions] = useState<15 | 20 | 25>(15);
   const [duelSubject, setDuelSubject] = useState("Mixed");
   const [searching, setSearching] = useState(false);
-  const [searchRange, setSearchRange] = useState(60);
+  const [searchRange, setSearchRange] = useState(100);
   const [activeQuestions, setActiveQuestions] = useState<ArenaQuestion[] | null>(null);
   const [loadingMatch, setLoadingMatch] = useState(false);
+  const [autoStartPending, setAutoStartPending] = useState(false);
 
   // Jonli 1v1 xona (Supabase Realtime)
   const [liveRoomCode, setLiveRoomCode] = useState<string | null>(null);
@@ -129,7 +130,7 @@ export function ArenaClient({
     setTimeout(() => setToast(null), 3200);
   };
 
-  // Realtime subscription for incoming invitations & group updates
+  // Realtime subscription for incoming invitations
   useEffect(() => {
     const supabase = createClient();
     const channel = supabase
@@ -153,15 +154,110 @@ export function ArenaClient({
     };
   }, [profile.user_id]);
 
-  // Expand matchmaking search window while queued
+  // Helper: transition matched user straight into the live room
+  const enterMatchedRoom = (row: {
+    room_code: string;
+    opponent_name?: string | null;
+    is_host?: boolean;
+  }) => {
+    setSearching(false);
+    setTab("duel");
+    const hostFlag = Boolean(row.is_host);
+    setIsLiveHost(hostFlag);
+    setLiveRoomCode(row.room_code);
+    if (hostFlag) {
+      setAutoStartPending(true);
+    }
+    showToast(
+      row.opponent_name
+        ? `Raqib topildi: ${row.opponent_name}! O'yin boshlanmoqda...`
+        : "Raqib topildi! O'yin boshlanmoqda..."
+    );
+  };
+
+  // Realtime subscription for automatic matchmaking (arena_queue)
   useEffect(() => {
     if (!searching) return;
-    setSearchRange(60);
-    const id = setInterval(() => {
-      setSearchRange((prev) => Math.min(400, prev + 40));
-    }, 3000);
+
+    const supabase = createClient();
+    const channel = supabase
+      .channel(`arena-queue-${profile.user_id}`)
+      .on(
+        "postgres_changes",
+        {
+          event: "*",
+          schema: "public",
+          table: "arena_queue",
+          filter: `user_id=eq.${profile.user_id}`,
+        },
+        (payload) => {
+          const row = payload.new as {
+            status?: string;
+            room_code?: string | null;
+            opponent_name?: string | null;
+            is_host?: boolean;
+          };
+          if (row?.status === "matched" && row.room_code) {
+            enterMatchedRoom({
+              room_code: row.room_code,
+              opponent_name: row.opponent_name,
+              is_host: row.is_host,
+            });
+          }
+        }
+      )
+      .subscribe();
+
+    return () => {
+      supabase.removeChannel(channel);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [searching, profile.user_id]);
+
+  // Expand rating range every 4s & re-check server queue
+  useEffect(() => {
+    if (!searching) return;
+    let nextRange = 100;
+    setSearchRange(100);
+
+    const id = setInterval(async () => {
+      nextRange = Math.min(500, nextRange + 50);
+      setSearchRange(nextRange);
+
+      try {
+        const res = await fetch("/api/arena/matchmaking", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            username: profile.username || "O'yinchi",
+            subject: duelSubject,
+            questionCount: duelQuestions,
+            rating: profile.rating,
+            ratingRange: nextRange,
+          }),
+        });
+        const json = await res.json();
+        if (res.ok && json?.status === "matched" && json.room_code) {
+          enterMatchedRoom(json);
+        }
+      } catch {
+        // Ignore transient poll errors; Realtime listener remains active
+      }
+    }, 4000);
+
     return () => clearInterval(id);
-  }, [searching]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [searching, duelSubject, duelQuestions, profile.rating, profile.username]);
+
+  // Host auto-starts the match once connected to the matched live room
+  useEffect(() => {
+    if (!autoStartPending || !isLiveHost || !liveRoomCode || !liveRoom.connected) {
+      return;
+    }
+    setAutoStartPending(false);
+    void handleStartLiveMatch();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autoStartPending, isLiveHost, liveRoomCode, liveRoom.connected]);
 
   const progress = useMemo(() => getLeagueProgress(profile.rating), [profile.rating]);
   const totalMatches = profile.wins + profile.losses + profile.draws;
@@ -174,6 +270,46 @@ export function ArenaClient({
     profile.total_answered > 0
       ? `${(profile.total_response_ms / profile.total_answered / 1000).toFixed(1)}s`
       : "—";
+
+  const handleFindOpponent = async () => {
+    setLoadingMatch(true);
+    setTab("duel");
+    try {
+      const res = await fetch("/api/arena/matchmaking", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          username: profile.username || "O'yinchi",
+          subject: duelSubject,
+          questionCount: duelQuestions,
+          rating: profile.rating,
+          ratingRange: 100,
+        }),
+      });
+      const json = await res.json();
+      if (!res.ok || json.error) {
+        return showToast(json.error || "Matchmaking xatosi", "err");
+      }
+      if (json.status === "matched" && json.room_code) {
+        enterMatchedRoom(json);
+      } else {
+        setSearching(true);
+      }
+    } catch {
+      showToast("Server bilan aloqa xatosi", "err");
+    } finally {
+      setLoadingMatch(false);
+    }
+  };
+
+  const handleCancelSearch = async () => {
+    setSearching(false);
+    try {
+      await fetch("/api/arena/matchmaking", { method: "DELETE" });
+    } catch {
+      // Ignore cleanup error
+    }
+  };
 
   const handleCreateGroup = async () => {
     if (!groupName.trim()) return showToast("Enter a group name", "err");
@@ -340,6 +476,7 @@ export function ArenaClient({
   const handleExitLiveRoom = () => {
     setLiveRoomCode(null);
     setIsLiveHost(false);
+    setAutoStartPending(false);
   };
 
   const shareLiveRoomInvite = (code: string) => {
@@ -458,10 +595,8 @@ export function ArenaClient({
                 <Button
                   size="lg"
                   variant="outline"
-                  onClick={() => {
-                    setTab("duel");
-                    setSearching(true);
-                  }}
+                  disabled={loadingMatch}
+                  onClick={handleFindOpponent}
                   className="w-full"
                 >
                   <Radar className="h-4 w-4" />
@@ -731,21 +866,33 @@ export function ArenaClient({
                   <span>Timer: <strong className="text-foreground">15s / question</strong></span>
                 </div>
 
-                <Button
-                  size="lg"
-                  className="w-full"
-                  disabled={loadingMatch}
-                  onClick={handleStartArenaMatch}
-                >
-                  <Radar className="h-4 w-4" />
-                  {loadingMatch ? "Savollar tayyorlanmoqda..." : "O'yinni boshlash (Yakka mashq)"}
-                </Button>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <Button
+                    size="lg"
+                    className="w-full"
+                    disabled={loadingMatch}
+                    onClick={handleFindOpponent}
+                  >
+                    <Radar className="h-4 w-4" />
+                    {loadingMatch ? "Qidirilmoqda..." : "Onlayn raqib topish (Auto 1v1)"}
+                  </Button>
+                  <Button
+                    size="lg"
+                    variant="outline"
+                    className="w-full"
+                    disabled={loadingMatch}
+                    onClick={handleStartArenaMatch}
+                  >
+                    <Swords className="h-4 w-4" />
+                    Yakka mashq
+                  </Button>
+                </div>
 
                 <div className="rounded-xl border border-primary/30 bg-primary/5 p-4 space-y-3">
                   <div>
                     <h4 className="text-sm font-extrabold flex items-center gap-2">
                       <Users className="h-4 w-4 text-primary" />
-                      Do&apos;st bilan jonli 1v1 (Realtime)
+                      Do&apos;st bilan jonli 1v1 (Kod bilan)
                     </h4>
                     <p className="text-xs text-muted-foreground mt-0.5">
                       Xona yarating va kodni do&apos;stingizga yuboring — ikkalangizga bir xil savollar va jonli ball chiqadi.
@@ -777,14 +924,21 @@ export function ArenaClient({
                   <Swords className="h-7 w-7 text-primary" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-extrabold">Searching for an online opponent…</h3>
+                  <h3 className="text-lg font-extrabold">Onlayn raqib qidirilmoqda…</h3>
                   <p className="text-sm text-muted-foreground mt-1">
-                    Rating range: <strong className="text-foreground tabular-nums">±{searchRange} RP</strong> around {profile.rating} RP ({duelQuestions}Q • {duelSubject})
+                    Reyting oralig&apos;i:{" "}
+                    <strong className="text-foreground tabular-nums">±{searchRange} RP</strong>{" "}
+                    ({profile.rating} RP atrofida • {duelQuestions} savol • {duelSubject})
                   </p>
                 </div>
-                <Button variant="outline" onClick={() => setSearching(false)}>
-                  Cancel Matchmaking
-                </Button>
+                <div className="flex items-center justify-center gap-2">
+                  <Button variant="outline" onClick={handleCancelSearch}>
+                    Bekor qilish
+                  </Button>
+                  <Button variant="ghost" onClick={handleStartArenaMatch}>
+                    Yakka boshlash
+                  </Button>
+                </div>
               </div>
             )}
           </CardContent>
